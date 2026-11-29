@@ -275,3 +275,4 @@ GSC query data to pick keywords instead of guessing. See SETUP_LOOP.md.
 - `New York Times Photoshop 2027 / Photoshop IA metadonnees / C2PA photographes presse / etiquette IA photo` — FILLED: new-york-times-photoshop-2027-ia-photographes (actu 25/11/2026, FR + EN). Source The Verge 24/11.
 - `Google My Channel brevet / videos IA personnalisees / chaine TV generee par IA / avatar spectateur` — FILLED: google-my-channel-brevet-videos-ia-personnalisees (actu 26/11/2026, FR + EN). Sources Patentlyze 20/11, The Verge 25/11.
 - `Fincher IA Cliff Booth / Fincher intelligence artificielle doublage / recaler les levres IA / postsynchronisation IA` — FILLED: fincher-ia-cliff-booth-doublage-levres (actu 28/11/2026, FR + EN). Source Variety 25/11.
+- `Comfy Desktop 1.2 / ComfyUI sans nodes / apps ComfyUI / installer ComfyUI facilement` — FILLED: comfy-desktop-1-2-apps-sans-nodes (actu 29/11/2026, FR + EN). Source blog officiel de Comfy 23/11.

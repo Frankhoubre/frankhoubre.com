@@ -9,6 +9,10 @@
 - Images : hero Nano Banana 2 (createur devant sa tele), 3 captures (Patentlyze, encadre, The Verge), schema FR/EN.
 - Liens entrants FR + EN depuis chaine-youtube-cinema-ia-retour-experience.
 
+## Run precedent : 2026-11-29 (run CLOUD, routine 5 blogs : article d'actualite comfy-desktop-1-2-apps-sans-nodes FR + EN)
+
+- Actu 23/11 (blog officiel de Comfy) : Comfy Desktop 1.2, six apps sans graphe (Remove Background, SDR to HDR, Product Ads, Extend the Picture, Character Swap, Product Swap), gratuites en local avec modeles ouverts, credits pour modeles partenaires ; installation en un clic, dossiers partages, snapshot avant mise a jour. 3 captures (billet, liste des apps, comfy.org/download), schema FR/EN, hero NB2, liens entrants FR + EN depuis comfyui-guide-video-createurs-debutants.
+
 ## Run precedent : 2026-11-28 (run CLOUD, routine 5 blogs : article d'actualite fincher-ia-cliff-booth-doublage-levres FR + EN)
 
 - Actu 25/11 (Variety, podcast The Big Picture) : Fincher a utilise l'IA sur Cliff Booth pour nettoyer les dialogues et recaler les levres ; 5 % de postsynchro classique ; entretien avant les accusations d'images generees. 3 captures, schema FR/EN, hero NB2, liens entrants depuis l'article Harari.

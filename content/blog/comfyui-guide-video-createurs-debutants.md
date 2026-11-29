@@ -10,6 +10,8 @@ thumbnail: "/images/blog/comfyui-guide-video-createurs-debutants/hero.webp"
 
 Tu ouvres ComfyUI pour la première fois et tu vois un graphe de nodes qui ressemble à un cockpit d’avion. Tu cliques, ça casse. Tu changes un node, toute la chaîne dérive. Tu importes un workflow trouvé en ligne, il manque des dépendances, et tu perds une heure sans générer une image utile. *C’est l’expérience normale au début.*
 
+**Mise à jour du 29 novembre 2026 :** Comfy Desktop 1.2 installe ComfyUI en un clic et ajoute six apps qui se lancent sans ouvrir de graphe. Je t'explique tout dans [mon article sur Comfy Desktop 1.2](/blog/comfy-desktop-1-2-apps-sans-nodes).
+
 Here’s the thing: ComfyUI n’est pas compliqué parce qu’il est mauvais. Il est exigeant parce qu’il est puissant. Si tu apprends sa logique de graphes, tu gagnes un contrôle que les interfaces simplifiées ne donnent pas. Et ce contrôle change tout pour un créateur vidéo.
 
 Ce guide est conçu pour les débutants complets qui veulent produire vite et proprement: installation stable, workflow minimal viable, itérations utiles, et passage vers des pipelines plus avancés sans casser la cohérence.

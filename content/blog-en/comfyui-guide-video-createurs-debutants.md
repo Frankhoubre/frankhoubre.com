@@ -10,6 +10,8 @@ thumbnail: "/images/blog/comfyui-guide-video-createurs-debutants/hero.webp"
 
 You open ComfyUI for the first time and you see a node graph that looks like an airplane cockpit. You click, it breaks. You change a node, the whole chain drifts. You import a workflow found online, dependencies are missing, and you lose an hour without generating a useful image. *That is the normal experience at the start.*
 
+**Update, 29 November 2026:** Comfy Desktop 1.2 installs ComfyUI in one click and adds six apps that run without opening a graph. I cover it in [my article on Comfy Desktop 1.2](/blog/comfy-desktop-1-2-apps-sans-nodes).
+
 Here's the thing: ComfyUI is not complicated because it is bad. It is demanding because it is powerful. If you learn its graph logic, you gain a control that simplified interfaces do not give. And that control changes everything for a video creator.
 
 This guide is designed for complete beginners who want to produce fast and cleanly: stable installation, minimal viable workflow, useful iterations, and a move toward more advanced pipelines without breaking consistency.
