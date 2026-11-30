@@ -10,6 +10,8 @@ excerpt: "Field method to upscale an old short film to 4K with AI, preserve the 
 
 You shot a short film three years ago. You launch your master on a modern screen. And there it stings. The faces bleed, the edges shimmer, the night flats collapse into macroblocks, and your favorite shot looks like a compressed video out of an old phone. You tell yourself the AI will fix everything in one click. It is precisely there that many ruin their film.
 
+**Update, 30 November 2026:** Prime Video applies the same logic to more than 60 MGM classics, taken to HD with AI and then reviewed by people. I cover it in [my article on Prime Video](/blog/prime-video-ia-classiques-mgm-hd).
+
 I am going to be direct. 4K video upscaling with AI does not forgive shortcuts. If you throw a bad source file into a too-aggressive preset, you restore nothing. You manufacture an HD version of your defects. I made this mistake on a night sequence shot with a light camera, and I lost two days fixing halos I had created myself.
 
 The good news is that there is a clear method. You are going to learn to do a clean technical audit, to choose a robust workflow, to set the parameters that really count, then to validate your result like a pro who prepares a real distribution. The goal is simple: get a credible, textured, cinematographic render, with no plastic effect that screams "AI processing".

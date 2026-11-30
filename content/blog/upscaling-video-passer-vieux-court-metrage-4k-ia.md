@@ -10,6 +10,8 @@ excerpt: "Méthode de terrain pour upscaler un vieux court-métrage en 4K avec l
 
 Tu as tourné un court-métrage il y a trois ans. Tu lances ton master sur un écran moderne. Et là ça pique. Les visages bavent, les contours scintillent, les aplats de nuit s’effondrent en macroblocs, et ton plan préféré ressemble à une vidéo compressée sortie d’un vieux téléphone. Tu te dis que l’IA va tout réparer en un clic. C’est précisément là que beaucoup ruinent leur film.
 
+**Mise à jour du 30 novembre 2026 :** Prime Video applique la même logique à plus de 60 classiques MGM, passés en HD avec l'IA puis revus par des humains. Je l'explique dans [mon article sur Prime Video](/blog/prime-video-ia-classiques-mgm-hd).
+
 Je vais être direct. L’upscaling vidéo 4K avec l’IA ne pardonne pas les raccourcis. Si tu balances un mauvais fichier source dans un preset trop agressif, tu ne restaures rien. Tu fabriques une version HD de tes défauts. J’ai fait cette erreur sur une séquence nocturne tournée en caméra légère, et j’ai perdu deux jours à corriger des halos que j’avais moi-même créés.
 
 La bonne nouvelle, c’est qu’il existe une méthode claire. Tu vas apprendre à faire un audit technique propre, à choisir un workflow robuste, à régler les paramètres qui comptent vraiment, puis à valider ton résultat comme un pro qui prépare une diffusion réelle. L’objectif est simple: obtenir un rendu crédible, texturé, cinématographique, sans cet effet plastique qui crie "traitement IA".

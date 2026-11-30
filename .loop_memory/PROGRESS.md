@@ -9,6 +9,10 @@
 - Images : hero Nano Banana 2 (createur devant sa tele), 3 captures (Patentlyze, encadre, The Verge), schema FR/EN.
 - Liens entrants FR + EN depuis chaine-youtube-cinema-ia-retour-experience.
 
+## Run precedent : 2026-11-30 (run CLOUD, routine 5 blogs : article d'actualite prime-video-ia-classiques-mgm-hd FR + EN)
+
+- Actu 25/11 (communique Amazon) : Prime Video passe plus de 60 films et series MGM de la SD a la HD avec plusieurs modeles IA sur AWS (nettoyage, agrandissement en deux passes, style et couleurs gardes, grain remis), relecture humaine de chaque titre ; TechRepublic 27/11 sur les zones d'ombre (source SD ou film, resolution). 3 captures (Amazon x2, TechRepublic), schema FR/EN, hero NB2, liens entrants FR + EN depuis upscaling-video-passer-vieux-court-metrage-4k-ia.
+
 ## Run precedent : 2026-11-29 (run CLOUD, routine 5 blogs : article d'actualite comfy-desktop-1-2-apps-sans-nodes FR + EN)
 
 - Actu 23/11 (blog officiel de Comfy) : Comfy Desktop 1.2, six apps sans graphe (Remove Background, SDR to HDR, Product Ads, Extend the Picture, Character Swap, Product Swap), gratuites en local avec modeles ouverts, credits pour modeles partenaires ; installation en un clic, dossiers partages, snapshot avant mise a jour. 3 captures (billet, liste des apps, comfy.org/download), schema FR/EN, hero NB2, liens entrants FR + EN depuis comfyui-guide-video-createurs-debutants.
