@@ -13,6 +13,8 @@ On November 2, 2026, Runway released Runway Dev plugins for three coding agents:
 
 ![A maker at her desk at night watches code on her laptop next to a monitor showing a product video of a speckled ceramic vase turning on a turntable, the same vase sitting by kraft shipping boxes](/images/blog/runway-dev-plugin-claude-code-codex-cursor/hero.webp)
 
+> **Update, December 1, 2026:** Anthropic is delaying the training of its next model by at least six weeks. [What it means for creators](/blog/anthropic-retarde-prochain-modele-limite-vitesse).
+
 ## What Runway launched on November 2
 
 The announcement fits in one line on [Runway's blog](https://runway.com/news/developers/runway-dev-plugins-for-coding-agents): "Today, we're launching Runway Dev plugins for Claude Code, Codex and Cursor." The plugin is called `runway-api`. It combines two pieces:

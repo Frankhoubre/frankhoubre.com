@@ -11,6 +11,7 @@ Categories: tutoriels 191, actualite 78, business 31, comparatifs 28, analyses 2
 
 | Date | Category | Slug | Title |
 | --- | --- | --- | --- |
+| 2026-12-01 | actualite | `anthropic-retarde-prochain-modele-limite-vitesse` | Anthropic retarde son prochain modèle et veut freiner l'IA |
 | 2026-11-30 | actualite | `prime-video-ia-classiques-mgm-hd` | Prime Video passe 60 classiques MGM en HD avec l'IA |
 | 2026-11-29 | actualite | `comfy-desktop-1-2-apps-sans-nodes` | Comfy Desktop 1.2 : ComfyUI sans nodes, avec six apps |
 | 2026-11-28 | actualite | `fincher-ia-cliff-booth-doublage-levres` | Fincher et l'IA sur Cliff Booth : dialogues et lèvres recalés |
@@ -396,6 +397,7 @@ Categories: tutoriels 181, actualite 39, comparatifs 23, business 21, analyses 1
 
 | Date | Category | Slug | Title |
 | --- | --- | --- | --- |
+| 2026-12-01 | actualite | `anthropic-retarde-prochain-modele-limite-vitesse` | Anthropic delays its next model and calls for an AI speed limit |
 | 2026-11-30 | actualite | `prime-video-ia-classiques-mgm-hd` | Prime Video uses AI to bring 60 MGM classics to HD |
 | 2026-11-29 | actualite | `comfy-desktop-1-2-apps-sans-nodes` | Comfy Desktop 1.2: ComfyUI without nodes, with six apps |
 | 2026-11-28 | actualite | `fincher-ia-cliff-booth-doublage-levres` | Fincher's AI on Cliff Booth: cleaned-up dialogue and fixed lips |

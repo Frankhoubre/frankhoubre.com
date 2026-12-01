@@ -9,6 +9,10 @@
 - Images : hero Nano Banana 2 (createur devant sa tele), 3 captures (Patentlyze, encadre, The Verge), schema FR/EN.
 - Liens entrants FR + EN depuis chaine-youtube-cinema-ia-retour-experience.
 
+## Run precedent : 2026-12-01 (run CLOUD, routine 5 blogs : article d'actualite anthropic-retarde-prochain-modele-limite-vitesse FR + EN)
+
+- Essai de Dario Amodei « We Must Pace the Frontier, Part 2 » (novembre 2026, publie le 30/11 selon Bloomberg) : 5 principes de loi (evaluations de risques, tests, evaluateurs integres, limite de vitesse 60-90 jours, rythme encadre) ; Anthropic s'impose 14 jours ; pre-entrainement du prochain modele repousse de novembre a janvier (au moins 6 semaines), plus de 100 ingenieurs de plus vers la securite. Angle createurs : ne pas planifier sur une date de sortie. Liens entrants FR (claude-code-createurs-video-guide) et EN (runway-dev-plugin-claude-code-codex-cursor).
+
 ## Run precedent : 2026-11-30 (run CLOUD, routine 5 blogs : article d'actualite prime-video-ia-classiques-mgm-hd FR + EN)
 
 - Actu 25/11 (communique Amazon) : Prime Video passe plus de 60 films et series MGM de la SD a la HD avec plusieurs modeles IA sur AWS (nettoyage, agrandissement en deux passes, style et couleurs gardes, grain remis), relecture humaine de chaque titre ; TechRepublic 27/11 sur les zones d'ombre (source SD ou film, resolution). 3 captures (Amazon x2, TechRepublic), schema FR/EN, hero NB2, liens entrants FR + EN depuis upscaling-video-passer-vieux-court-metrage-4k-ia.

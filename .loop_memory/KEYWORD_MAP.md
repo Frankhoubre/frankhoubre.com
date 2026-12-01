@@ -277,3 +277,4 @@ GSC query data to pick keywords instead of guessing. See SETUP_LOOP.md.
 - `Fincher IA Cliff Booth / Fincher intelligence artificielle doublage / recaler les levres IA / postsynchronisation IA` — FILLED: fincher-ia-cliff-booth-doublage-levres (actu 28/11/2026, FR + EN). Source Variety 25/11.
 - `Comfy Desktop 1.2 / ComfyUI sans nodes / apps ComfyUI / installer ComfyUI facilement` — FILLED: comfy-desktop-1-2-apps-sans-nodes (actu 29/11/2026, FR + EN). Source blog officiel de Comfy 23/11.
 - `Prime Video IA HD / films MGM en HD / upscaling IA classiques / restauration IA streaming` — FILLED: prime-video-ia-classiques-mgm-hd (actu 30/11/2026, FR + EN). Sources Amazon 25/11, TechRepublic 27/11.
+- `Anthropic retard modele / limite de vitesse IA / pace the frontier / loi IA Amodei` — FILLED: anthropic-retarde-prochain-modele-limite-vitesse (actu 01/12/2026, FR + EN). Source : essai darioamodei.com (novembre 2026), Bloomberg 30/11.

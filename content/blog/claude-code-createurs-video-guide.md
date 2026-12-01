@@ -16,6 +16,8 @@ Claude Code est un agent IA qui opère dans votre environnement local : il lit v
 
 Voici comment je l'utilise, ce que ça coûte, et ce que j'en pense honnêtement.
 
+> **Mise à jour du 1er décembre 2026 :** Anthropic repousse d'au moins six semaines l'entraînement de son prochain modèle. [Ce que ça change pour toi](/blog/anthropic-retarde-prochain-modele-limite-vitesse).
+
 ## Ce que Claude Code fait que les autres outils ne font pas
 
 La différence fondamentale avec un chatbot, c'est le contexte local. Claude Code tourne dans votre terminal, dans votre répertoire de projet. Il voit vos fichiers. Il peut lire le contenu d'un document, l'analyser, proposer une modification, et l'appliquer. Le tout sans que vous copiiez-colliez quoi que ce soit.
