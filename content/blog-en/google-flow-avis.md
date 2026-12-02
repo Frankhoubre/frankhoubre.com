@@ -35,6 +35,8 @@ The best place to learn how to shoot with AI without paying. Once your project r
 
 </Verdict>
 
+> **Update, December 2, 2026:** Google is retiring Veo 3.1 Fast, Veo 3.1 Quality and Omni Flash 1.1 from Flow on December 5. [What stays and what to do before then](/blog/google-flow-veo-31-fast-quality-retires-5-decembre).
+
 ## What Google Flow is in October 2026
 
 Google calls Flow an AI creative studio built with its advanced generative models. It launched at Google I/O 2025 for filmmakers, then got relaunched at I/O on May 19, 2026 with an agent, custom tools, the Gemini Omni model and an Android beta app. The address moved too: the old labs.google page now redirects to [flow.google.com](https://flow.google.com/).

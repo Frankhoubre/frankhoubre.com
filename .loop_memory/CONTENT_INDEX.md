@@ -691,3 +691,5 @@ Categories: tutoriels 181, actualite 39, comparatifs 23, business 21, analyses 1
 | 2026-03-30 | tutoriels | `prompt-chatgpt` | ChatGPT Prompt: Essential, but What Is It? |
 | 2026-03-30 | tutoriels | `screenweaver-ai-ecriture-scenario-storyboard` | ScreenWeaver: From Screenplay to Storyboard Without Losing the Film's Soul (Studio Guide) |
 | 2026-03-29 | tutoriels | `dzine-ia` | Dzine: the AI That Creates Consistent Characters and Animated Films |
+| 2026-12-02 | actualite | `google-flow-veo-31-fast-quality-retires-5-decembre` | Veo 3.1 Fast et Quality quittent Google Flow le 5 décembre |
+| 2026-12-02 | actualite | `google-flow-veo-31-fast-quality-retires-5-decembre` | Veo 3.1 Fast and Quality leave Google Flow on December 5 |

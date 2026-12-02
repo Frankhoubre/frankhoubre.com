@@ -9,6 +9,10 @@
 - Images : hero Nano Banana 2 (createur devant sa tele), 3 captures (Patentlyze, encadre, The Verge), schema FR/EN.
 - Liens entrants FR + EN depuis chaine-youtube-cinema-ia-retour-experience.
 
+## Run precedent : 2026-12-02 (run CLOUD, routine 5 blogs : article d'actualite google-flow-veo-31-fast-quality-retires-5-decembre FR + EN)
+
+- Aide Google Flow (consultee le 02/12) : Veo 3.1 Fast, Veo 3.1 Quality et Omni Flash 1.1 retires de Flow le 05/12/2026 ; restent Omni Flash 1.2 (prolonger et agrandir reserves aux abonnes, mode 360p a un tiers du prix) et Veo 3.1 Lite (720p, 4/6/8 s, ni retouche ni prolongation) ; Veo Extend retire le 05/11 ; non-abonnes parfois bloques en video vers 14-17 h UTC. Liens entrants depuis google-flow-avis FR + EN.
+
 ## Run precedent : 2026-12-01 (run CLOUD, routine 5 blogs : article d'actualite anthropic-retarde-prochain-modele-limite-vitesse FR + EN)
 
 - Essai de Dario Amodei « We Must Pace the Frontier, Part 2 » (novembre 2026, publie le 30/11 selon Bloomberg) : 5 principes de loi (evaluations de risques, tests, evaluateurs integres, limite de vitesse 60-90 jours, rythme encadre) ; Anthropic s'impose 14 jours ; pre-entrainement du prochain modele repousse de novembre a janvier (au moins 6 semaines), plus de 100 ingenieurs de plus vers la securite. Angle createurs : ne pas planifier sur une date de sortie. Liens entrants FR (claude-code-createurs-video-guide) et EN (runway-dev-plugin-claude-code-codex-cursor).
