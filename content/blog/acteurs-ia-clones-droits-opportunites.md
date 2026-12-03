@@ -19,6 +19,8 @@ Et de l'autre côté, il y a nous. Les gens qui fabriquent des films avec de l'I
 
 Les deux côtés tiennent dans le même dossier. La loi française protège plus de choses qu'on ne le croit depuis l'été 2026, les contrats américains imposent déjà leurs règles à des productions tournées en Europe, et il existe un marché où un comédien licencie sa voix au lieu de la subir. Commençons par le vocabulaire, parce que c'est là que les discussions dérapent.
 
+> **Mise à jour du 3 décembre 2026 :** un film recréant Monsieur Val Kilmer par l'IA, avec l'accord de ses enfants, sortira en 2027. [Ce que les réalisateurs ont annoncé](/blog/val-kilmer-ia-as-deep-as-the-grave-2027).
+
 ## Clone numérique : trois objets qu'on confond en permanence
 
 Quand quelqu'un dit « clone IA », il peut parler de trois choses qui n'ont ni le même régime juridique ni la même valeur économique. Tant que la discussion ne tranche pas laquelle est sur la table, personne ne négocie la même chose.

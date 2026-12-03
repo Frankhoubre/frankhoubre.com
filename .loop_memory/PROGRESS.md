@@ -9,6 +9,10 @@
 - Images : hero Nano Banana 2 (createur devant sa tele), 3 captures (Patentlyze, encadre, The Verge), schema FR/EN.
 - Liens entrants FR + EN depuis chaine-youtube-cinema-ia-retour-experience.
 
+## Run precedent : 2026-12-03 (run CLOUD, routine 5 blogs : article d'actualite val-kilmer-ia-as-deep-as-the-grave-2027 FR + EN)
+
+- Reuters (02/12, conference Reuters NEXT, lu via wtvbam.com) : As Deep as the Grave (Coerte et John Voorhees) avec un Val Kilmer genere par IA sortira en 2027, montage d'une version de 4 h 30, benediction de ses enfants ; News9 (03/12) : role du pere Fintan, succession remuneree, photos d'archives. Site officiel du film injoignable. Lien entrant depuis acteurs-ia-clones-droits-opportunites (FR + EN).
+
 ## Run precedent : 2026-12-02 (run CLOUD, routine 5 blogs : article d'actualite google-flow-veo-31-fast-quality-retires-5-decembre FR + EN)
 
 - Aide Google Flow (consultee le 02/12) : Veo 3.1 Fast, Veo 3.1 Quality et Omni Flash 1.1 retires de Flow le 05/12/2026 ; restent Omni Flash 1.2 (prolonger et agrandir reserves aux abonnes, mode 360p a un tiers du prix) et Veo 3.1 Lite (720p, 4/6/8 s, ni retouche ni prolongation) ; Veo Extend retire le 05/11 ; non-abonnes parfois bloques en video vers 14-17 h UTC. Liens entrants depuis google-flow-avis FR + EN.

@@ -279,3 +279,4 @@ GSC query data to pick keywords instead of guessing. See SETUP_LOOP.md.
 - `Prime Video IA HD / films MGM en HD / upscaling IA classiques / restauration IA streaming` — FILLED: prime-video-ia-classiques-mgm-hd (actu 30/11/2026, FR + EN). Sources Amazon 25/11, TechRepublic 27/11.
 - `Anthropic retard modele / limite de vitesse IA / pace the frontier / loi IA Amodei` — FILLED: anthropic-retarde-prochain-modele-limite-vitesse (actu 01/12/2026, FR + EN). Source : essai darioamodei.com (novembre 2026), Bloomberg 30/11.
 - `Veo 3.1 retire Flow / Google Flow 5 decembre / Omni Flash 1.2 / Veo 3.1 Lite` : FILLED: google-flow-veo-31-fast-quality-retires-5-decembre (actu 02/12/2026, FR + EN). Source : aide Google Flow consultee le 02/12.
+- `Val Kilmer IA / As Deep as the Grave / acteur decede IA` : FILLED: val-kilmer-ia-as-deep-as-the-grave-2027 (actu 03/12/2026, FR + EN). Sources : Reuters 02/12 (via wtvbam.com), News9 03/12.

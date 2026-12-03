@@ -19,6 +19,8 @@ Then there is the other side. Us, the people who build films with AI and need a 
 
 Both sides sit in the same file. French law protects more than most people think since summer 2026, American contracts already push their rules onto productions shot in Europe, and there is a real market where performers license a voice instead of having it taken. Start with the vocabulary, because that is where negotiations go sideways.
 
+> **Update, December 3, 2026:** a film recreating Mr. Val Kilmer with AI, with his children's consent, is due in 2027. [What the filmmakers announced](/blog/val-kilmer-ia-as-deep-as-the-grave-2027).
+
 ## Three things people call a digital clone
 
 When someone says "AI clone", they could mean three objects with different legal status and very different money attached. Until the conversation names which one is on the table, nobody is negotiating the same deal.

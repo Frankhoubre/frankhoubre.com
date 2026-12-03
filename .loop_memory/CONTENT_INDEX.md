@@ -693,3 +693,5 @@ Categories: tutoriels 181, actualite 39, comparatifs 23, business 21, analyses 1
 | 2026-03-29 | tutoriels | `dzine-ia` | Dzine: the AI That Creates Consistent Characters and Animated Films |
 | 2026-12-02 | actualite | `google-flow-veo-31-fast-quality-retires-5-decembre` | Veo 3.1 Fast et Quality quittent Google Flow le 5 décembre |
 | 2026-12-02 | actualite | `google-flow-veo-31-fast-quality-retires-5-decembre` | Veo 3.1 Fast and Quality leave Google Flow on December 5 |
+| 2026-12-03 | actualite | `val-kilmer-ia-as-deep-as-the-grave-2027` | Val Kilmer recréé par l'IA : As Deep as the Grave sortira en 2027 |
+| 2026-12-03 | actualite | `val-kilmer-ia-as-deep-as-the-grave-2027` | Val Kilmer recreated by AI: As Deep as the Grave is due in 2027 |
