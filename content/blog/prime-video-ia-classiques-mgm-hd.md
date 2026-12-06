@@ -59,6 +59,8 @@ Mais un communiqué ne vaut pas une comparaison. Tant qu'Amazon ne montre pas d'
 - **Garde ton original.** Une version agrandie ne remplace jamais la source. Mon [test de Topaz Video AI](/blog/topaz-video-ai-test-avis-restauration-video) montre bien les limites de l'exercice.
 - **Dis-le quand tu le fais.** Comme pour [les lèvres recalées de Fincher](/blog/fincher-ia-cliff-booth-doublage-levres), mieux vaut annoncer une restauration par IA que la faire découvrir.
 
+> **Mise à jour du 6 décembre 2026 :** Netflix a présenté GlowNet, une IA qui transforme une image 8 bits compressée en matière HDR 16 bits pour la post-production. [Ce qu'elle fait, et ses limites](/blog/netflix-glownet-ia-hdr-images-basse-qualite).
+
 ## Ce qu'on ne sait pas
 
 - **De quelles sources** partent les versions HD : masters SD ou éléments film.

@@ -695,3 +695,5 @@ Categories: tutoriels 181, actualite 39, comparatifs 23, business 21, analyses 1
 | 2026-12-02 | actualite | `google-flow-veo-31-fast-quality-retires-5-decembre` | Veo 3.1 Fast and Quality leave Google Flow on December 5 |
 | 2026-12-03 | actualite | `val-kilmer-ia-as-deep-as-the-grave-2027` | Val Kilmer recréé par l'IA : As Deep as the Grave sortira en 2027 |
 | 2026-12-03 | actualite | `val-kilmer-ia-as-deep-as-the-grave-2027` | Val Kilmer recreated by AI: As Deep as the Grave is due in 2027 |
+| 2026-12-06 | actualite | `netflix-glownet-ia-hdr-images-basse-qualite` | GlowNet : l'IA de Netflix qui rend une image pourrie étalonnable |
+| 2026-12-06 | actualite | `netflix-glownet-ia-hdr-images-basse-qualite` | GlowNet: Netflix's AI that makes poor footage gradable |

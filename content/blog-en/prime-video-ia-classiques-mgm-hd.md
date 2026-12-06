@@ -59,6 +59,8 @@ But an announcement isn't a comparison. Until Amazon shows before-and-after exam
 - **Keep your original.** An upscaled version never replaces the source. My [Topaz Video AI test](/blog/topaz-video-ai-test-avis-restauration-video) shows the limits well.
 - **Say so when you do it.** As with [Fincher's re-synced lips](/blog/fincher-ia-cliff-booth-doublage-levres), it's better to announce an AI restoration than to have people discover it.
 
+> **Update, December 6, 2026:** Netflix presented GlowNet, an AI that turns compressed 8-bit images into 16-bit HDR material for post-production. [What it does, and its limits](/blog/netflix-glownet-ia-hdr-images-basse-qualite).
+
 ## What we don't know
 
 - **Which sources** the HD versions start from: SD masters or film elements.

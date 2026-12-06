@@ -9,6 +9,10 @@
 - Images : hero Nano Banana 2 (createur devant sa tele), 3 captures (Patentlyze, encadre, The Verge), schema FR/EN.
 - Liens entrants FR + EN depuis chaine-youtube-cinema-ia-retour-experience.
 
+## Run precedent : 2026-12-06 (run CLOUD, routine 5 blogs : article d'actualite netflix-glownet-ia-hdr-images-basse-qualite FR + EN)
+
+- Netflix GlowNet (billet Netflix TechBlog debut decembre, lu via GIGAZINE 03/12 et Wccftech 05/12 ; page Netflix bloquee par Cloudflare). Lien entrant depuis prime-video-ia-classiques-mgm-hd (FR + EN). Runs cloud des 04 et 05/12 non faits.
+
 ## Run precedent : 2026-12-03 (run CLOUD, routine 5 blogs : article d'actualite val-kilmer-ia-as-deep-as-the-grave-2027 FR + EN)
 
 - Reuters (02/12, conference Reuters NEXT, lu via wtvbam.com) : As Deep as the Grave (Coerte et John Voorhees) avec un Val Kilmer genere par IA sortira en 2027, montage d'une version de 4 h 30, benediction de ses enfants ; News9 (03/12) : role du pere Fintan, succession remuneree, photos d'archives. Site officiel du film injoignable. Lien entrant depuis acteurs-ia-clones-droits-opportunites (FR + EN).
