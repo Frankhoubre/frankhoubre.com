@@ -697,3 +697,5 @@ Categories: tutoriels 181, actualite 39, comparatifs 23, business 21, analyses 1
 | 2026-12-03 | actualite | `val-kilmer-ia-as-deep-as-the-grave-2027` | Val Kilmer recreated by AI: As Deep as the Grave is due in 2027 |
 | 2026-12-06 | actualite | `netflix-glownet-ia-hdr-images-basse-qualite` | GlowNet : l'IA de Netflix qui rend une image pourrie étalonnable |
 | 2026-12-06 | actualite | `netflix-glownet-ia-hdr-images-basse-qualite` | GlowNet: Netflix's AI that makes poor footage gradable |
+| 2026-12-07 | actualite | `micro-edits-cornell-adobe-ia-montage-coupes` | Micro-Edits : l'IA qui aide le monteur à la demi-seconde près |
+| 2026-12-07 | actualite | `micro-edits-cornell-adobe-ia-montage-coupes` | Micro-Edits: the AI that helps editors cut to the half second |

@@ -69,6 +69,8 @@ Pour l'étalonnage d'un film IA, mon guide pour [maîtriser le look couleur de t
 3. **Garde les bêtas pour un projet perso** : Generative Remove et l'AI Assistant, pas sur une livraison.
 4. **Note ce que tu ferais faire à un agent** dans ton montage. Quand la bêta MCP ouvrira en 2027, tu sauras quoi lui demander.
 
+> **Mise à jour du 7 décembre 2026 :** Cornell et Adobe Research ont présenté Micro-Edits, un outil de recherche qui propose les coupes fines d'une scène (rythme, point de vue, réaction) sans décider à la place du monteur. [Ce qu'il fait, et ce qu'il ne fait pas](/blog/micro-edits-cornell-adobe-ia-montage-coupes).
+
 ## Ce qu'on ne sait pas
 
 - **Le prix des intégrations MCP.** Adobe n'en donne aucun.

@@ -9,6 +9,10 @@
 - Images : hero Nano Banana 2 (createur devant sa tele), 3 captures (Patentlyze, encadre, The Verge), schema FR/EN.
 - Liens entrants FR + EN depuis chaine-youtube-cinema-ia-retour-experience.
 
+## Run precedent : 2026-12-07 (run CLOUD, routine 5 blogs : article d'actualite micro-edits-cornell-adobe-ia-montage-coupes FR + EN)
+
+- Micro-Edits (Cornell Chronicle 02/12, Tech Edition 05/12 ; Digital Trends bloque par verification anti-robot) : outil de recherche Cornell + Adobe Research pour les coupes fines, non public. Lien entrant depuis adobe-max-2026-premiere-ia-montage (FR + EN). Autres blogs le 07/12 : BD previsions WPP Media, SW microdramas en Chine, Imaginode Google Pillowfort, AI Studios defi micro-series Omnicom.
+
 ## Run precedent : 2026-12-06 (run CLOUD, routine 5 blogs : article d'actualite netflix-glownet-ia-hdr-images-basse-qualite FR + EN)
 
 - Netflix GlowNet (billet Netflix TechBlog debut decembre, lu via GIGAZINE 03/12 et Wccftech 05/12 ; page Netflix bloquee par Cloudflare). Lien entrant depuis prime-video-ia-classiques-mgm-hd (FR + EN). Runs cloud des 04 et 05/12 non faits.

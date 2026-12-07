@@ -69,6 +69,8 @@ For grading an AI film, my guide to [mastering the color look of your films](/en
 3. **Keep the betas for a personal project**: Generative Remove and the AI Assistant, not a delivery.
 4. **Write down what you would hand to an agent** in your edit. When the MCP beta opens in 2027, you will know what to ask it.
 
+> **Update, December 7, 2026:** Cornell and Adobe Research presented Micro-Edits, a research tool that suggests a scene's fine cuts (rhythm, view, reaction) without deciding for the editor. [What it does, and what it doesn't](/blog/micro-edits-cornell-adobe-ia-montage-coupes).
+
 ## What we don't know
 
 - **The price of the MCP integrations.** Adobe gives none.
