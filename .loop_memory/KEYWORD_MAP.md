@@ -282,3 +282,4 @@ GSC query data to pick keywords instead of guessing. See SETUP_LOOP.md.
 - `Val Kilmer IA / As Deep as the Grave / acteur decede IA` : FILLED: val-kilmer-ia-as-deep-as-the-grave-2027 (actu 03/12/2026, FR + EN). Sources : Reuters 02/12 (via wtvbam.com), News9 03/12.
 - `Netflix GlowNet / IA HDR 16 bits / image IA etalonnage ACES` : FILLED: netflix-glownet-ia-hdr-images-basse-qualite (actu 06/12/2026, FR + EN). Sources : GIGAZINE 03/12, Wccftech 05/12 (billet Netflix TechBlog bloque par Cloudflare).
 - `Micro-Edits Cornell Adobe / IA montage coupes fines / coupe avant clignement` : FILLED: micro-edits-cornell-adobe-ia-montage-coupes (actu 07/12/2026, FR + EN). Sources : Cornell Chronicle 02/12, Tech Edition 05/12.
+- `Vidu S3 / modeles video temps reel open weights / licence Europe exclue` : FILLED: vidu-s3-modeles-video-temps-reel-europe-exclue (actu 08/12/2026, FR + EN). Sources : fiche et licence Hugging Face (08/12), The Defiant 07/12, AI Weekly 08/12.

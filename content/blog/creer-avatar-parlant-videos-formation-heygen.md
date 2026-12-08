@@ -138,6 +138,8 @@ Le principal piège est d’industrialiser trop tôt sans standard qualité. Tu 
 
 {/* PUBLICATION DATE: 2026-04-18 */}
 
+> **Mise à jour du 8 décembre 2026 :** Shengshu a publié Vidu S3, des modèles d'avatar et de retouche vidéo en temps réel, mais sa licence exclut l'Union européenne. [Ce que ça change pour tes avatars](/blog/vidu-s3-modeles-video-temps-reel-europe-exclue).
+
 ## Approfondissement terrain
 
 **Créer un avatar parlant pour ses vidéos de formation avec HeyGen** : Ce chapitre prolonge l’angle « Guide complet pour créer un avatar HeyGen crédible, pédagogique et cohérent pour des vidéos de formation professionnelles. » pour le sujet réel derrière `creer-avatar-parlant-videos-formation-heygen`. L’objectif n’est pas d’empiler des adjectifs, mais d’installer une **boucle QA** courte que tu peux réutiliser sur chaque livrable : capture, note, compare, tranche, archive. La plupart des créateurs perdent du temps parce qu’ils mélangent trois variables en une session, puis blâment le modèle. Quand tu sépares lumière, composition, texture, intention, tu retrouves un diagnostic honnête et une progression mesurable.

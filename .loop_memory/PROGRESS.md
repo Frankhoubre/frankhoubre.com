@@ -9,6 +9,10 @@
 - Images : hero Nano Banana 2 (createur devant sa tele), 3 captures (Patentlyze, encadre, The Verge), schema FR/EN.
 - Liens entrants FR + EN depuis chaine-youtube-cinema-ia-retour-experience.
 
+## Run precedent : 2026-12-08 (run CLOUD, routine 5 blogs : article d'actualite vidu-s3-modeles-video-temps-reel-europe-exclue FR + EN)
+
+- Vidu S3 (fiche et licence Hugging Face lues le 08/12, The Defiant 07/12, AI Weekly 08/12) : licence excluant l'UE. Lien entrant depuis creer-avatar-parlant-videos-formation-heygen (FR + EN). Autres blogs le 08/12 : BD pubs Gemini, SW Kevin Feige et l'IA chez Marvel, Imaginode HappyWan, AI Studios valorisation Higgsfield.
+
 ## Run precedent : 2026-12-07 (run CLOUD, routine 5 blogs : article d'actualite micro-edits-cornell-adobe-ia-montage-coupes FR + EN)
 
 - Micro-Edits (Cornell Chronicle 02/12, Tech Edition 05/12 ; Digital Trends bloque par verification anti-robot) : outil de recherche Cornell + Adobe Research pour les coupes fines, non public. Lien entrant depuis adobe-max-2026-premiere-ia-montage (FR + EN). Autres blogs le 07/12 : BD previsions WPP Media, SW microdramas en Chine, Imaginode Google Pillowfort, AI Studios defi micro-series Omnicom.

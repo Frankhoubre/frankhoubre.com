@@ -134,6 +134,8 @@ The main trap is industrializing too early with no quality standard. You produce
 
 {/* PUBLICATION DATE: 2026-04-18 */}
 
+> **Update, December 8, 2026:** Shengshu released Vidu S3, real-time avatar and video editing models, but its license excludes the European Union. [What it means for your avatars](/blog/vidu-s3-modeles-video-temps-reel-europe-exclue).
+
 ## Field deep dive
 
 **Creating a talking avatar for your training videos with HeyGen**: This chapter extends the angle "A complete guide to create a credible, pedagogical and consistent HeyGen avatar for professional training videos." for the real subject behind `creer-avatar-parlant-videos-formation-heygen`. The goal is not to stack adjectives, but to install a short **QA loop** you can reuse on every deliverable: capture, note, compare, decide, archive. Most creators waste time because they mix three variables in one session, then blame the model. When you separate light, composition, texture, intention, you get back an honest diagnosis and measurable progress.

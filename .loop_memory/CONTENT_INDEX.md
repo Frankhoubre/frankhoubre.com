@@ -699,3 +699,5 @@ Categories: tutoriels 181, actualite 39, comparatifs 23, business 21, analyses 1
 | 2026-12-06 | actualite | `netflix-glownet-ia-hdr-images-basse-qualite` | GlowNet: Netflix's AI that makes poor footage gradable |
 | 2026-12-07 | actualite | `micro-edits-cornell-adobe-ia-montage-coupes` | Micro-Edits : l'IA qui aide le monteur à la demi-seconde près |
 | 2026-12-07 | actualite | `micro-edits-cornell-adobe-ia-montage-coupes` | Micro-Edits: the AI that helps editors cut to the half second |
+| 2026-12-08 | actualite | `vidu-s3-modeles-video-temps-reel-europe-exclue` | Vidu S3 : la vidéo IA temps réel ouverte, sauf en Europe |
+| 2026-12-08 | actualite | `vidu-s3-modeles-video-temps-reel-europe-exclue` | Vidu S3: open real-time video models, but not in Europe |
