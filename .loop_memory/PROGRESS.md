@@ -9,6 +9,10 @@
 - Images : hero Nano Banana 2 (createur devant sa tele), 3 captures (Patentlyze, encadre, The Verge), schema FR/EN.
 - Liens entrants FR + EN depuis chaine-youtube-cinema-ia-retour-experience.
 
+## Run precedent : 2026-12-09 (run CLOUD, routine 5 blogs : article d'actualite born-of-the-tide-film-anime-ia-kling FR + EN)
+
+- Born of the Tide (communique Kling AI via Media OutReach, DagangNews 09/12 ; seule source, presentee comme communique) : long metrage d'animation de 105 min, storyboards dessines + layouts 3D + generation Kling 3.0/4.0, 19 mois, en streaming en Chine depuis le 05/12. Personnes citees sans pronom dans la source : decrites par leur role. Lien entrant depuis disney-ozzy-fox-animaj-ia-animation (FR + EN). Autres blogs le 09/12 : BD Canva Cora, SW concours First-Look note par l'IA Knox, Imaginode sortie de Nano Banana 3, AI Studios connecteur MCP de Kapwing.
+
 ## Run precedent : 2026-12-08 (run CLOUD, routine 5 blogs : article d'actualite vidu-s3-modeles-video-temps-reel-europe-exclue FR + EN)
 
 - Vidu S3 (fiche et licence Hugging Face lues le 08/12, The Defiant 07/12, AI Weekly 08/12) : licence excluant l'UE. Lien entrant depuis creer-avatar-parlant-videos-formation-heygen (FR + EN). Autres blogs le 08/12 : BD pubs Gemini, SW Kevin Feige et l'IA chez Marvel, Imaginode HappyWan, AI Studios valorisation Higgsfield.

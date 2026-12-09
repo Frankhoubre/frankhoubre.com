@@ -62,6 +62,8 @@ Le vrai sujet n'est donc pas « IA ou pas IA ». C'est **où** on la met dans la
 2. **Garde les poses clés humaines.** Si tu animes avec l'IA, commence par les images qui portent l'émotion du plan, et laisse l'outil faire le reste. Pour choisir l'outil, mon comparatif des [meilleures IA pour l'animation en 2026](/blog/meilleure-ia-anime-2026) te fait gagner du temps.
 3. **Prépare ta réponse à « c'est de l'IA ? ».** Une phrase claire sur ce que l'IA a fait, et ce qu'elle n'a pas fait. Le public d'Ozzy Fox l'a demandée, et la série a d'abord été jugée sans elle.
 
+> **Mise à jour du 9 décembre 2026 :** un long métrage d'animation chinois de 105 minutes, Born of the Tide, a été fait avec Kling à partir de storyboards dessinés et de layouts 3D. [Comment l'IA y entre dans la chaîne](/blog/born-of-the-tide-film-anime-ia-kling).
+
 ## Ce qu'on ne sait pas
 
 - **La date exacte de sortie sur Disney+.** Bloomberg dit décembre, sans jour précis.

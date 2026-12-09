@@ -62,6 +62,8 @@ So the real question is not "AI or no AI". It is **where** it sits in the pipeli
 2. **Keep the key poses human.** If you animate with AI, start with the frames that carry the emotion of the shot, and let the tool do the rest. To pick a tool, my roundup of the [best AI tools for animation in 2026](/en/blog/meilleure-ia-anime-2026) saves you time.
 3. **Prepare your answer to "is this AI?".** One clear sentence on what AI did, and what it didn't. Ozzy Fox's audience asked for it, and the show was first judged without it.
 
+> **Update, December 9, 2026:** a 105-minute Chinese animated feature, Born of the Tide, was made with Kling from hand-drawn storyboards and 3D layouts. [Where AI enters its pipeline](/blog/born-of-the-tide-film-anime-ia-kling).
+
 ## What we don't know
 
 - **The exact Disney+ release date.** Bloomberg says December, without a day.
