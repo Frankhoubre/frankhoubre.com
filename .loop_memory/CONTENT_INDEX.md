@@ -703,3 +703,5 @@ Categories: tutoriels 181, actualite 39, comparatifs 23, business 21, analyses 1
 | 2026-12-08 | actualite | `vidu-s3-modeles-video-temps-reel-europe-exclue` | Vidu S3: open real-time video models, but not in Europe |
 | 2026-12-09 | actualite | `born-of-the-tide-film-anime-ia-kling` | Born of the Tide, 105 minutes d'animation faites avec Kling |
 | 2026-12-09 | actualite | `born-of-the-tide-film-anime-ia-kling` | Born of the Tide: a 105-minute animated film made with Kling |
+| 2026-12-10 | actualite | `goodwatch-trueshort-animation-ia-enfants` | Goodwatch, la plateforme d'animation IA pour enfants |
+| 2026-12-10 | actualite | `goodwatch-trueshort-animation-ia-enfants` | Goodwatch, an AI-made animation streamer for kids |

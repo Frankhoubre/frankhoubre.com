@@ -9,6 +9,10 @@
 - Images : hero Nano Banana 2 (createur devant sa tele), 3 captures (Patentlyze, encadre, The Verge), schema FR/EN.
 - Liens entrants FR + EN depuis chaine-youtube-cinema-ia-retour-experience.
 
+## Run precedent : 2026-12-10 (run CLOUD, routine 5 blogs : article d'actualite goodwatch-trueshort-animation-ia-enfants FR + EN)
+
+- Goodwatch de TrueShort (C21Media 09/12, site trueshort.com ; pas de site Goodwatch trouve) : streaming animation 2-12 ans sans pub, 100 episodes, 9 series, 7-10 min, 45 creatifs en pods, episode en 10 jours avec TrueStudios. Prix 14,99 $ cite par d'autres sites, non verifie a la source. Personnes designees par leur role (pas de pronom dans la source). Lien entrant depuis born-of-the-tide-film-anime-ia-kling (FR + EN). Autres blogs le 10/12 : BD agent Gemini et minis, SW sondage NRG Gen Z, Imaginode FLUX 3.1 Video, AI Studios Ideogram 4.6 Dev.
+
 ## Run precedent : 2026-12-09 (run CLOUD, routine 5 blogs : article d'actualite born-of-the-tide-film-anime-ia-kling FR + EN)
 
 - Born of the Tide (communique Kling AI via Media OutReach, DagangNews 09/12 ; seule source, presentee comme communique) : long metrage d'animation de 105 min, storyboards dessines + layouts 3D + generation Kling 3.0/4.0, 19 mois, en streaming en Chine depuis le 05/12. Personnes citees sans pronom dans la source : decrites par leur role. Lien entrant depuis disney-ozzy-fox-animaj-ia-animation (FR + EN). Autres blogs le 09/12 : BD Canva Cora, SW concours First-Look note par l'IA Knox, Imaginode sortie de Nano Banana 3, AI Studios connecteur MCP de Kapwing.

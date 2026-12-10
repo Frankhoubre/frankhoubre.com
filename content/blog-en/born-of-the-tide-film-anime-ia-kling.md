@@ -65,6 +65,8 @@ In practice, if you're preparing a short or a feature:
 2. **Lock your space.** A floor plan, a simple 3D mock-up or location photos are enough to keep the same places from one angle to the next.
 3. **Keep the good surprises, not all of them.** The release says some generations suggested an unexpected variation on the storyboard. The team only kept it when it served the character or the story.
 
+> **Update, December 10, 2026:** another hybrid animation pipeline, this time for kids' series: studio TrueShort launches Goodwatch, with 45 creatives shipping an episode in 10 days. I break down [what Goodwatch says about AI animation production](/blog/goodwatch-trueshort-animation-ia-enfants).
+
 ## What we don't know
 
 - **The exact share of AI on screen.** The release talks about generation from references, without saying what percentage of shots come from it.

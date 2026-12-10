@@ -65,6 +65,8 @@ Concrètement, si tu prépares un court ou un long :
 2. **Fixe ton espace.** Un plan au sol, une maquette 3D simple ou des photos de repérage suffisent pour garder les mêmes lieux d'un angle à l'autre.
 3. **Garde les bonnes surprises, pas toutes.** Le communiqué raconte que certaines générations proposaient une variante inattendue du storyboard. L'équipe ne la gardait que si elle servait le personnage ou l'histoire.
 
+> **Mise à jour du 10 décembre 2026 :** autre exemple de chaîne d'animation hybride, côté séries jeunesse cette fois : le studio TrueShort lance Goodwatch, avec 45 créatifs qui sortent un épisode en 10 jours. Je détaille [ce que Goodwatch dit de la production d'animation avec l'IA](/blog/goodwatch-trueshort-animation-ia-enfants).
+
 ## Ce qu'on ne sait pas
 
 - **La part exacte de l'IA à l'écran.** Le communiqué parle de génération à partir de références, sans dire quel pourcentage des plans en vient.
