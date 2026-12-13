@@ -2,7 +2,7 @@
 title: "Étiqueter l'original, pas l'IA : ce que dit le CTO d'Adobe"
 date: "2026-11-17"
 time: "09:00"
-dateModified: "2026-11-25"
+dateModified: "2026-12-13"
 category: "actualite"
 excerpt: "Pour Ely Greenfield (Adobe), l'étiquette « fait avec l'IA » ne voudra bientôt plus rien dire. Il veut marquer ce qui n'a pas été généré. Ce que ça change pour vous."
 thumbnail: "/images/blog/c2pa-etiqueter-originalite-pas-ia-adobe/hero.webp"
@@ -15,6 +15,8 @@ Il l'a dit à **Digital Trends**, dans un entretien exclusif mené pendant Adobe
 ![Un bureau de photographe le soir : un appareil photo hybride, un tirage de paysage de montagne encadré, et un ordinateur portable qui affiche la même photo avec un panneau de réglages, une main pointe vers l'écran](/images/blog/c2pa-etiqueter-originalite-pas-ia-adobe/hero.webp)
 
 *Mise à jour du 25 novembre 2026 : le New York Times demande à ses photographes d'éviter Photoshop 2027, de peur que les métadonnées C2PA marquent leurs photos comme générées par IA. [Ce que dit la consigne](/blog/new-york-times-photoshop-2027-ia-photographes).*
+
+*Mise à jour du 13 décembre 2026 : le détecteur SynthID de Google lit désormais les crédits C2PA en plus de son propre filigrane. [Ce qu'il voit, et ce qu'il ne voit pas](/blog/synthid-detector-c2pa-verifier-image-ia).*
 
 ## Ce que dit Ely Greenfield
 

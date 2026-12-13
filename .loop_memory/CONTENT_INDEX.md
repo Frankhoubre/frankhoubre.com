@@ -705,3 +705,5 @@ Categories: tutoriels 181, actualite 39, comparatifs 23, business 21, analyses 1
 | 2026-12-09 | actualite | `born-of-the-tide-film-anime-ia-kling` | Born of the Tide: a 105-minute animated film made with Kling |
 | 2026-12-10 | actualite | `goodwatch-trueshort-animation-ia-enfants` | Goodwatch, la plateforme d'animation IA pour enfants |
 | 2026-12-10 | actualite | `goodwatch-trueshort-animation-ia-enfants` | Goodwatch, an AI-made animation streamer for kids |
+| 2026-12-13 | actualite | `synthid-detector-c2pa-verifier-image-ia` | SynthID Detector lit maintenant les crédits C2PA |
+| 2026-12-13 | actualite | `synthid-detector-c2pa-verifier-image-ia` | Google's SynthID Detector now reads C2PA credentials |

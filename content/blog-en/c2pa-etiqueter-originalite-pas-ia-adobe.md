@@ -2,7 +2,7 @@
 title: "Label the original, not the AI: what Adobe's CTO says"
 date: "2026-11-17"
 time: "09:00"
-dateModified: "2026-11-25"
+dateModified: "2026-12-13"
 category: "actualite"
 excerpt: "For Adobe's Ely Greenfield, the \"made with AI\" label will soon mean nothing. He wants to mark what was not generated. What that changes for you."
 thumbnail: "/images/blog/c2pa-etiqueter-originalite-pas-ia-adobe/hero.webp"
@@ -15,6 +15,8 @@ He said so to **Digital Trends**, in an exclusive interview at Adobe MAX publish
 ![A photographer's desk at night: a mirrorless camera, a framed mountain landscape print, and a laptop showing the same photo with an adjustments panel, a hand pointing at the screen](/images/blog/c2pa-etiqueter-originalite-pas-ia-adobe/hero.webp)
 
 *Update, November 25, 2026: The New York Times is asking its photographers to avoid Photoshop 2027, fearing C2PA metadata will tag their photos as AI-generated. [What the rule says](/en/blog/new-york-times-photoshop-2027-ia-photographes).*
+
+*Update, December 13, 2026: Google's SynthID Detector now reads C2PA credentials on top of its own watermark. [What it can see, and what it can't](/blog/synthid-detector-c2pa-verifier-image-ia).*
 
 ## What Ely Greenfield says
 

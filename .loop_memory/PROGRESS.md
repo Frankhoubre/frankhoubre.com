@@ -9,6 +9,11 @@
 - Images : hero Nano Banana 2 (createur devant sa tele), 3 captures (Patentlyze, encadre, The Verge), schema FR/EN.
 - Liens entrants FR + EN depuis chaine-youtube-cinema-ia-retour-experience.
 
+## Run precedent : 2026-12-13 (run CLOUD, routine 5 blogs : article d'actualite synthid-detector-c2pa-verifier-image-ia FR + EN)
+
+- SynthID Detector lit les credits C2PA (blog.google 10/12, The Verge 11/12, auteur sans pronom connu donc non nomme). HeyGen nouveau partenaire SynthID, API Verify AI GA pour les images. Angle : ce que l'outil ne prouve pas, garder ses fichiers sources.
+- Images : hero Nano Banana 2, 2 captures (blog.google, The Verge), schema FR/EN. Liens entrants FR + EN depuis c2pa-etiqueter-originalite-pas-ia-adobe.
+
 ## Run precedent : 2026-12-10 (run CLOUD, routine 5 blogs : article d'actualite goodwatch-trueshort-animation-ia-enfants FR + EN)
 
 - Goodwatch de TrueShort (C21Media 09/12, site trueshort.com ; pas de site Goodwatch trouve) : streaming animation 2-12 ans sans pub, 100 episodes, 9 series, 7-10 min, 45 creatifs en pods, episode en 10 jours avec TrueStudios. Prix 14,99 $ cite par d'autres sites, non verifie a la source. Personnes designees par leur role (pas de pronom dans la source). Lien entrant depuis born-of-the-tide-film-anime-ia-kling (FR + EN). Autres blogs le 10/12 : BD agent Gemini et minis, SW sondage NRG Gen Z, Imaginode FLUX 3.1 Video, AI Studios Ideogram 4.6 Dev.
