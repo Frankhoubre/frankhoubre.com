@@ -286,3 +286,4 @@ GSC query data to pick keywords instead of guessing. See SETUP_LOOP.md.
 - `Born of the Tide / long metrage animation IA Kling / film anime IA 105 minutes` : FILLED: born-of-the-tide-film-anime-ia-kling (actu 09/12/2026, FR + EN). Source : communique Kling AI via Media OutReach (DagangNews 09/12), site kling.ai.
 - `Goodwatch / TrueShort streaming animation IA enfants / dessins animes IA` : FILLED: goodwatch-trueshort-animation-ia-enfants (actu 10/12/2026, FR + EN). Sources : C21Media 09/12, site trueshort.com.
 - `SynthID Detector C2PA / verifier image IA / detecteur IA Google` : FILLED: synthid-detector-c2pa-verifier-image-ia (actu 13/12/2026, FR + EN). Sources : blog.google 10/12, The Verge 11/12.
+- `Viking slop / video IA historique / films d epoque IA` : FILLED: viking-slop-videos-ia-histoire-fausse (actu 14/12/2026, FR + EN). Source : TechCrunch 13/12 (Mme Amanda Silberling).

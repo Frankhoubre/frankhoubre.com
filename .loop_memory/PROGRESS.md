@@ -9,6 +9,10 @@
 - Images : hero Nano Banana 2 (createur devant sa tele), 3 captures (Patentlyze, encadre, The Verge), schema FR/EN.
 - Liens entrants FR + EN depuis chaine-youtube-cinema-ia-retour-experience.
 
+## Run precedent : 2026-12-14 (run CLOUD, routine 5 blogs : article d'actualite viking-slop-videos-ia-histoire-fausse FR + EN)
+
+- TechCrunch 13/12 sur le Viking slop (Bjorn Bonebreaker 850 000+ auditeurs Spotify, ~500 000 abonnes TikTok), angle : pourquoi la video IA invente le passe, bible visuelle pour films d epoque. Specialistes cites decrits par leur role (aucun pronom dans la source). Liens entrants FR + EN depuis gerer-voix-off-narration-documentaire-ia.
+
 ## Run precedent : 2026-12-13 (run CLOUD, routine 5 blogs : article d'actualite synthid-detector-c2pa-verifier-image-ia FR + EN)
 
 - SynthID Detector lit les credits C2PA (blog.google 10/12, The Verge 11/12, auteur sans pronom connu donc non nomme). HeyGen nouveau partenaire SynthID, API Verify AI GA pour les images. Angle : ce que l'outil ne prouve pas, garder ses fichiers sources.

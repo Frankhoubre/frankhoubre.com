@@ -11,6 +11,8 @@ Tu as douze plans magnifiques, une musique qui tient la route, et une voix off q
 
 ![Studio voix off documentaire IA, waveform et script annoté sur écran](/images/blog/gerer-voix-off-narration-documentaire-ia/hero.webp)
 
+*Mise à jour du 14 décembre 2026 : la vague « Viking slop » sur TikTok rappelle qu'une vidéo IA d'époque invente le passé si personne ne fait la recherche. [Pourquoi, et comment l'éviter](/blog/viking-slop-videos-ia-histoire-fausse).*
+
 ## Pourquoi la VO documentaire casse avant l'image
 
 En documentaire, la voix off porte la structure. Elle dit ce que l'image ne montre pas, elle oriente l'interprétation, elle crée le lien entre les plans. Quand elle sonne faux, tout le film bascule en clip corporate, même si les visuels sont propres.

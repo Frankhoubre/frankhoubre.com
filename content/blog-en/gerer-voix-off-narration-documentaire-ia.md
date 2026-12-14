@@ -11,6 +11,8 @@ You have twelve gorgeous shots, a music that holds up, and a voice-over that sou
 
 ![AI documentary voice-over studio, waveform and annotated script on screen](/images/blog/gerer-voix-off-narration-documentaire-ia/hero.webp)
 
+*Update, December 14, 2026: the "Viking slop" wave on TikTok is a reminder that an AI period video invents the past when nobody does the research. [Why, and how to avoid it](/blog/viking-slop-videos-ia-histoire-fausse).*
+
 ## Why the documentary VO breaks before the image
 
 In documentary, the voice-over carries the structure. It says what the image does not show, it orients the interpretation, it creates the link between the shots. When it sounds false, the whole film tips into a corporate clip, even if the visuals are clean.
