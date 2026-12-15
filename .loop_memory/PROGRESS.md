@@ -9,6 +9,10 @@
 - Images : hero Nano Banana 2 (createur devant sa tele), 3 captures (Patentlyze, encadre, The Verge), schema FR/EN.
 - Liens entrants FR + EN depuis chaine-youtube-cinema-ia-retour-experience.
 
+## Run precedent : 2026-12-15 (run CLOUD, routine 5 blogs : article d'actualite pixverse-v7-video-ia-60-secondes FR + EN)
+
+- PixVerse V7 (15/12) : 60 s continues avec son en beta, 40 plans, 2K, reperes 0,1 s, 50 images/5 videos/5 audios, -75 % et x5 plus rapide selon PixVerse ; page modele "In Preview". Dirigeant non nomme (aucun pronom). 2 captures pixverse.ai, schema FR/EN, hero NB2. Liens entrants FR + EN depuis google-veo-3-brief-realisateur-plan-sequence.
+
 ## Run precedent : 2026-12-14 (run CLOUD, routine 5 blogs : article d'actualite viking-slop-videos-ia-histoire-fausse FR + EN)
 
 - TechCrunch 13/12 sur le Viking slop (Bjorn Bonebreaker 850 000+ auditeurs Spotify, ~500 000 abonnes TikTok), angle : pourquoi la video IA invente le passe, bible visuelle pour films d epoque. Specialistes cites decrits par leur role (aucun pronom dans la source). Liens entrants FR + EN depuis gerer-voix-off-narration-documentaire-ia.

@@ -22,6 +22,8 @@ ton flow, on la remplace.
 
 ![Plan hero réaliste pour google veo 3 : brief réalisateur pour un plan séquence crédible avec lumière cinématographique et textures naturelles](/images/blog/google-veo-3-brief-realisateur-plan-sequence/hero.webp)
 
+*Mise à jour du 15 décembre 2026 : PixVerse V7 promet jusqu'à 60 secondes d'un seul tenant, avec des repères de temps au dixième de seconde dans le prompt. La méthode de ce brief s'y applique directement. [Ce que PixVerse annonce](/blog/pixverse-v7-video-ia-60-secondes).*
+
 ## Diagnostic sans filtre
 
 Dans un plan séquence crédible avec Google Veo 3, les débutants se font piéger par l excès. Trop de mouvement, trop de

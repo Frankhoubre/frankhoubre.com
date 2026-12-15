@@ -709,3 +709,5 @@ Categories: tutoriels 181, actualite 39, comparatifs 23, business 21, analyses 1
 | 2026-12-13 | actualite | `synthid-detector-c2pa-verifier-image-ia` | Google's SynthID Detector now reads C2PA credentials |
 | 2026-12-14 | actualite | `viking-slop-videos-ia-histoire-fausse` | « Viking slop » : quand la vidéo IA réécrit l'histoire |
 | 2026-12-14 | actualite | `viking-slop-videos-ia-histoire-fausse` | "Viking slop": when AI video rewrites history |
+| 2026-12-15 | actualite | `pixverse-v7-video-ia-60-secondes` | PixVerse V7 : 60 secondes de vidéo IA d'un seul tenant |
+| 2026-12-15 | actualite | `pixverse-v7-video-ia-60-secondes` | PixVerse V7: 60 seconds of AI video in one take |

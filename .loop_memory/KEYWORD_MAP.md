@@ -287,3 +287,4 @@ GSC query data to pick keywords instead of guessing. See SETUP_LOOP.md.
 - `Goodwatch / TrueShort streaming animation IA enfants / dessins animes IA` : FILLED: goodwatch-trueshort-animation-ia-enfants (actu 10/12/2026, FR + EN). Sources : C21Media 09/12, site trueshort.com.
 - `SynthID Detector C2PA / verifier image IA / detecteur IA Google` : FILLED: synthid-detector-c2pa-verifier-image-ia (actu 13/12/2026, FR + EN). Sources : blog.google 10/12, The Verge 11/12.
 - `Viking slop / video IA historique / films d epoque IA` : FILLED: viking-slop-videos-ia-histoire-fausse (actu 14/12/2026, FR + EN). Source : TechCrunch 13/12 (Mme Amanda Silberling).
+- `PixVerse V7 / video IA 60 secondes / plan sequence IA long` : FILLED: pixverse-v7-video-ia-60-secondes (actu 15/12/2026, FR + EN). Source : communique PixVerse 15/12 (pixverse.ai, Business Wire).

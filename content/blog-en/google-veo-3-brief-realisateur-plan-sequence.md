@@ -16,6 +16,8 @@ You are going to find a direct tone, sometimes hard, because production is not t
 
 ![Realistic hero shot for Google Veo 3: a director's brief for a credible long take with cinematic light and natural textures](/images/blog/google-veo-3-brief-realisateur-plan-sequence/hero.webp)
 
+*Update, December 15, 2026: PixVerse V7 promises up to 60 seconds in one take, with timing cues to a tenth of a second in the prompt. The method in this brief applies directly. [What PixVerse announced](/blog/pixverse-v7-video-ia-60-secondes).*
+
 ## Unfiltered diagnosis
 
 In a credible long take with Google Veo 3, beginners get trapped by excess. Too much movement, too many promises, too much confidence in a single render. The result seems strong in a thumbnail, then collapses on long viewing. Visual credibility is not a wow effect, it is a repeated stability.
