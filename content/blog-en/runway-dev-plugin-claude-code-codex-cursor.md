@@ -13,6 +13,8 @@ On November 2, 2026, Runway released Runway Dev plugins for three coding agents:
 
 ![A maker at her desk at night watches code on her laptop next to a monitor showing a product video of a speckled ceramic vase turning on a turntable, the same vase sitting by kraft shipping boxes](/images/blog/runway-dev-plugin-claude-code-codex-cursor/hero.webp)
 
+*Update, December 16, 2026: after coding agents, agents that drive the screen. OpenAI launched Skydive in ChatGPT for Mac and Google opened free Computer Use in Gemini for Mac. [What it means for creators](/blog/chatgpt-skydive-gemini-mac-ia-pilote-ordinateur).*
+
 > **Update, December 1, 2026:** Anthropic is delaying the training of its next model by at least six weeks. [What it means for creators](/blog/anthropic-retarde-prochain-modele-limite-vitesse).
 
 ## What Runway launched on November 2

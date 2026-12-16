@@ -13,6 +13,8 @@ Le 2 novembre 2026, Runway a publié les plugins Runway Dev pour trois agents de
 
 ![Une créatrice installée à son bureau la nuit regarde le code ouvert sur son ordinateur portable, à côté d'un écran qui affiche la vidéo produit d'un vase en céramique mouchetée tournant sur un plateau, le même vase posé près de cartons d'expédition](/images/blog/runway-dev-plugin-claude-code-codex-cursor/hero.webp)
 
+*Mise à jour du 16 décembre 2026 : après les agents de code, les agents qui pilotent l'écran. OpenAI a lancé Skydive dans ChatGPT pour Mac et Google ouvre Computer Use gratuit sur Gemini Mac. [Ce que ça change pour un créateur](/blog/chatgpt-skydive-gemini-mac-ia-pilote-ordinateur).*
+
 ## Ce que Runway a lancé le 2 novembre
 
 L'annonce tient en une phrase sur [le blog de Runway](https://runway.com/news/developers/runway-dev-plugins-for-coding-agents) : « Today, we're launching Runway Dev plugins for Claude Code, Codex and Cursor. » Le plugin s'appelle `runway-api`. Il combine deux briques :

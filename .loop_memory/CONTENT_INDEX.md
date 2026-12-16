@@ -711,3 +711,5 @@ Categories: tutoriels 181, actualite 39, comparatifs 23, business 21, analyses 1
 | 2026-12-14 | actualite | `viking-slop-videos-ia-histoire-fausse` | "Viking slop": when AI video rewrites history |
 | 2026-12-15 | actualite | `pixverse-v7-video-ia-60-secondes` | PixVerse V7 : 60 secondes de vidéo IA d'un seul tenant |
 | 2026-12-15 | actualite | `pixverse-v7-video-ia-60-secondes` | PixVerse V7: 60 seconds of AI video in one take |
+| 2026-12-16 | actualite | `chatgpt-skydive-gemini-mac-ia-pilote-ordinateur` | ChatGPT Skydive et Gemini prennent la souris de ton Mac |
+| 2026-12-16 | actualite | `chatgpt-skydive-gemini-mac-ia-pilote-ordinateur` | ChatGPT Skydive and Gemini take over your Mac's mouse |

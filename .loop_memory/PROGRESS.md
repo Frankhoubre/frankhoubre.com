@@ -9,6 +9,10 @@
 - Images : hero Nano Banana 2 (createur devant sa tele), 3 captures (Patentlyze, encadre, The Verge), schema FR/EN.
 - Liens entrants FR + EN depuis chaine-youtube-cinema-ia-retour-experience.
 
+## Run precedent : 2026-12-16 (run CLOUD, routine 5 blogs : article d'actualite chatgpt-skydive-gemini-mac-ia-pilote-ordinateur FR + EN)
+
+- OpenAI Skydive (14/12) : ChatGPT macOS, video de l'ecran en direct, x17/x26, OSWorld 2.1 ~2 min vs 11, annotations (masques de fusion), Echap x2, Pro hors EEE/UK/Suisse + Business Premium. Gemini Mac (The Decoder 15/12) : Computer Use gratuit en arriere-plan, anglais, US/Inde/Japon/Coree. Auteur The Decoder non nomme dans le texte. 3 captures, schema FR/EN, hero NB2. Liens entrants FR + EN depuis runway-dev-plugin-claude-code-codex-cursor.
+
 ## Run precedent : 2026-12-15 (run CLOUD, routine 5 blogs : article d'actualite pixverse-v7-video-ia-60-secondes FR + EN)
 
 - PixVerse V7 (15/12) : 60 s continues avec son en beta, 40 plans, 2K, reperes 0,1 s, 50 images/5 videos/5 audios, -75 % et x5 plus rapide selon PixVerse ; page modele "In Preview". Dirigeant non nomme (aucun pronom). 2 captures pixverse.ai, schema FR/EN, hero NB2. Liens entrants FR + EN depuis google-veo-3-brief-realisateur-plan-sequence.
