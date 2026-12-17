@@ -4,7 +4,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { siteName, socialLinks } from "@/lib/site";
 import { getDictionary, localeFromPathname } from "@/lib/i18n";
-import { FORMATION_PROMO_URL } from "@/lib/formation-promo";
+import { FORMATION_PROMO_URL, isRessourcesPath } from "@/lib/formation-promo";
+import { SKOOL_URL } from "@/lib/funnel/config";
 import { Arrow } from "@/components/ui/Cta";
 
 /**
@@ -83,13 +84,23 @@ export function SiteFooter() {
 
             <div>
               <p className="meta border-b border-line pb-3">{ctaKicker}</p>
-              <Link href={FORMATION_PROMO_URL} className="group mt-4 block no-underline">
-                <span className="h-item block text-cream">{ctaLabel}</span>
-                <span className="mt-3 inline-flex items-center gap-2 text-fog transition-colors duration-200 group-hover:text-cream">
-                  <span className="meta">{locale === "en" ? "3 videos, 24 min" : "3 vidéos, 24 min"}</span>
-                  <Arrow />
-                </span>
-              </Link>
+              {isRessourcesPath(pathname) ? (
+                <a href={SKOOL_URL} target="_blank" rel="noopener noreferrer" className="group mt-4 block no-underline">
+                  <span className="h-item block text-cream">Rejoindre AI Studios sur Skool</span>
+                  <span className="mt-3 inline-flex items-center gap-2 text-fog transition-colors duration-200 group-hover:text-cream">
+                    <span className="meta">7 jours d&apos;essai gratuits, sans engagement</span>
+                    <Arrow />
+                  </span>
+                </a>
+              ) : (
+                <Link href={FORMATION_PROMO_URL} className="group mt-4 block no-underline">
+                  <span className="h-item block text-cream">{ctaLabel}</span>
+                  <span className="mt-3 inline-flex items-center gap-2 text-fog transition-colors duration-200 group-hover:text-cream">
+                    <span className="meta">{locale === "en" ? "3 videos, 24 min" : "3 vidéos, 24 min"}</span>
+                    <Arrow />
+                  </span>
+                </Link>
+              )}
               <nav aria-label="Legal" className="mt-8">
                 <ul className="space-y-2 text-xs pointer-coarse:space-y-0">
                   {legal.map((item) => (

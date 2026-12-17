@@ -3,6 +3,16 @@ import { FUNNEL_PATHS } from "@/lib/funnel/config";
 /** Page d'inscription à la formation gratuite (tunnel interne, ex-systeme.io). */
 export const FORMATION_PROMO_URL = FUNNEL_PATHS.optin;
 
+/**
+ * Pages ressources FR (là où mènent les DM ManyChat d'Instagram) : depuis le
+ * 17 déc. 2026, Frank n'y veut plus de demande d'email ni d'appel vers la
+ * formation gratuite. Le pied de page y renvoie vers AI Studios sur Skool
+ * (7 jours d'essai gratuits) et la fenêtre d'inscription ne s'y ouvre pas.
+ */
+export function isRessourcesPath(pathname: string | null): boolean {
+  return pathname === "/ressources" || (pathname?.startsWith("/ressources/") ?? false);
+}
+
 /** Emplacements d'où part un lien vers la formation depuis le blog. */
 export type FormationPlacement = "article-mid" | "article-end" | "listing" | "modal";
 

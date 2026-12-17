@@ -10,6 +10,7 @@ import {
   FORMATION_PROMO_STORAGE_KEY,
   formationHref,
   formationPromoTodayKey,
+  isRessourcesPath,
 } from "@/lib/formation-promo";
 import { localeFromPathname } from "@/lib/i18n";
 import { Arrow } from "@/components/ui/Cta";
@@ -95,7 +96,9 @@ function wasShownToday(): boolean {
  */
 export function FormationPromoModal() {
   const [open, setOpen] = useState(false);
-  const locale = localeFromPathname(usePathname());
+  const pathname = usePathname();
+  const locale = localeFromPathname(pathname);
+  const onRessources = isRessourcesPath(pathname);
   const c = MODAL_COPY[locale];
   const days = FORMATION_COPY[locale].end.days;
 
@@ -105,7 +108,7 @@ export function FormationPromoModal() {
   }, []);
 
   useEffect(() => {
-    if (wasShownToday() || alreadySubscribed()) return;
+    if (onRessources || wasShownToday() || alreadySubscribed()) return;
 
     const t = window.setTimeout(() => {
       setOpen(true);
@@ -113,7 +116,7 @@ export function FormationPromoModal() {
     }, DELAY_MS);
 
     return () => window.clearTimeout(t);
-  }, []);
+  }, [onRessources]);
 
   useEffect(() => {
     if (!open) return;
@@ -133,7 +136,7 @@ export function FormationPromoModal() {
     return () => window.removeEventListener("keydown", onKey);
   }, [open, dismiss]);
 
-  if (!open) return null;
+  if (!open || onRessources) return null;
 
   return (
     <div className="fixed inset-0 z-[var(--z-modal)] flex items-end justify-center p-3 sm:items-center sm:p-8">
