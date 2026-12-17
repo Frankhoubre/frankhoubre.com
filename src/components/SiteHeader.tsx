@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { FORMATION_PROMO_URL } from "@/lib/formation-promo";
+import { FORMATION_PROMO_URL, isRessourcesPath } from "@/lib/formation-promo";
+import { SKOOL_URL } from "@/lib/funnel/config";
 import { siteName } from "@/lib/site";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { getDictionary, localeFromPathname, withLocale } from "@/lib/i18n";
@@ -20,7 +21,11 @@ export function SiteHeader() {
   const dict = getDictionary(locale);
   const navItems = dict.nav;
   const homeHref = withLocale("/", locale);
-  const ctaLabel = locale === "en" ? "Free training" : "Formation gratuite";
+  // Sur les pages ressources FR, l'appel mène à AI Studios sur Skool (voir isRessourcesPath).
+  const onRessources = isRessourcesPath(pathname);
+  const ctaLabel = onRessources ? "Rejoindre AI Studios" : locale === "en" ? "Free training" : "Formation gratuite";
+  const ctaHref = onRessources ? SKOOL_URL : FORMATION_PROMO_URL;
+  const ctaExternal = onRessources ? { target: "_blank", rel: "noopener noreferrer" } : {};
   const tagline = locale === "en" ? "AI filmmaker" : "Réalisateur IA";
   const [firstName, ...restName] = siteName.split(" ");
   const lastName = restName.join(" ");
@@ -84,7 +89,7 @@ export function SiteHeader() {
           ))}
           <span className="ml-1 h-4 w-px bg-line-strong" aria-hidden />
           <LanguageSwitcher />
-          <Link href={FORMATION_PROMO_URL} className="btn btn-sm">
+          <Link href={ctaHref} {...ctaExternal} className="btn btn-sm">
             <span>{ctaLabel}</span>
             <Arrow />
           </Link>
@@ -150,7 +155,8 @@ export function SiteHeader() {
         </ul>
         <div className="container-x border-t border-line py-5">
           <Link
-            href={FORMATION_PROMO_URL}
+            href={ctaHref}
+            {...ctaExternal}
             onClick={() => setMenuOpen(false)}
             className="btn btn-primary w-full"
           >
