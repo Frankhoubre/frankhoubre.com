@@ -23,6 +23,7 @@ import {
 } from "@/lib/metadata";
 import { outilPages } from "@/lib/outils-metadata";
 import { baseUrl, blogCategories, person, siteName } from "@/lib/site";
+import { FORMATION_PROMO_URL } from "@/lib/formation-promo";
 
 export const revalidate = 3600;
 
@@ -311,7 +312,7 @@ export default function HomePage() {
         roles="Formateur IA, réalisateur IA et créateur vidéo."
         intro="J’aide les créateurs, indépendants, agences et marques à produire des images, vidéos et films IA crédibles, avec une vraie méthode de direction artistique et de production."
         facts={[`${allPosts.length} articles`, "30 distinctions dont 10 prix", "Ronces, VOIDBORN, Lost Garden"]}
-        primary={{ label: "Formation AI Studios", href: "https://www.skool.com/ai-studios", external: true }}
+        primary={{ label: "Recevoir la méthode gratuite", href: FORMATION_PROMO_URL }}
         secondary={{ label: "Voir les films IA", href: "#projets" }}
         image={homeHeroImages.portrait}
       />

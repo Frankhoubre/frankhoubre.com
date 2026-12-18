@@ -12,7 +12,8 @@ import { RelatedPosts } from "@/components/RelatedPosts";
 import { ArticleMobileToc } from "@/components/ArticleMobileToc";
 import { ArticleToc } from "@/components/ArticleToc";
 import { AffiliateDisclosure } from "@/components/article/AffiliateDisclosure";
-import { FormationCta } from "@/components/article/FormationCta";
+import { EnStudioToolsCta, FormationCta } from "@/components/article/FormationCta";
+import { StickyArticleCta } from "@/components/article/StickyArticleCta";
 import { ArticleShareButtons } from "@/components/ArticleShareButtons";
 import { ARTICLE_LABELS } from "@/components/article/labels";
 import {
@@ -233,7 +234,9 @@ export default async function EnBlogArticlePage({ params }: Props) {
               ) : null}
             </div>
 
-            <FormationCta locale="en" placement="article-end" className="mt-16" />
+            <EnStudioToolsCta slug={slug} />
+
+            <FormationCta locale="en" placement="article-end" className="mt-12" />
 
             <AuthorBox
               locale="en"
@@ -251,10 +254,18 @@ export default async function EnBlogArticlePage({ params }: Props) {
           <div className="mt-12 hidden xl:col-start-3 xl:mt-0 xl:block xl:justify-self-start">
             <div className="sticky top-28">
               <ArticleToc items={toc} label={ARTICLE_LABELS.en.toc} />
+              <EnStudioToolsCta slug={slug} compact />
             </div>
           </div>
         </div>
       </div>
+      <StickyArticleCta
+        href={`https://imaginode.ai/go/bl-home-a/${slug.toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 80) || "article"}`}
+        external
+        eyebrow="Imaginode · Multi-model canvas"
+        title="Compare image & video AI models side by side"
+        ctaLabel="Try now"
+      />
     </>
   );
 }

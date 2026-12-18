@@ -60,3 +60,116 @@ export function FormationCta({ locale = "fr", placement, className = "" }: Props
     </aside>
   );
 }
+
+/** Carte latérale compacte sous le sommaire (articles FR). */
+export function FormationSidebarCard() {
+  return (
+    <aside className="carte-noir mt-6 p-5" aria-label="Formation vidéo IA gratuite">
+      <p className="meta meta-strong">Méthode offerte · 3 vidéos</p>
+      <p className="mt-2.5 text-sm font-medium leading-snug text-cream">
+        De l’idée écrite au film IA crédible.
+      </p>
+      <p className="mt-2 text-xs leading-relaxed text-fog">
+        24 min pour poser le concept, le storyboard et le montage réel de Lost Garden.
+      </p>
+      <p className="mt-4">
+        <Link href={formationHref("article-mid")} className="btn btn-primary w-full justify-center py-2.5 text-xs">
+          <span>Recevoir la méthode</span>
+          <Arrow />
+        </Link>
+      </p>
+    </aside>
+  );
+}
+
+function goSlug(slug: string): string {
+  return slug.toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 80) || "article";
+}
+
+/** Passerelle vers les outils IA en anglais (Imaginode & ScreenWeaver) pour le trafic EN. */
+export function EnStudioToolsCta({ slug, compact = false }: { slug: string; compact?: boolean }) {
+  const cleanSlug = goSlug(slug);
+  const imaginodeHref = `https://imaginode.ai/go/bl-home-a/${cleanSlug}`;
+  const screenweaverHref = `https://www.screenweaver.ai/go/bl-home-a/${cleanSlug}`;
+
+  if (compact) {
+    return (
+      <aside className="carte-noir mt-6 p-5" aria-label="AI Studio tools">
+        <p className="meta meta-strong">Studio tools · English</p>
+        <p className="mt-2.5 text-sm font-medium leading-snug text-cream">
+          Run the workflow yourself.
+        </p>
+        <p className="mt-2 text-xs leading-relaxed text-fog">
+          Compare top image & video AI models on one node canvas in Imaginode, or turn scripts into storyboards in ScreenWeaver.
+        </p>
+        <div className="mt-4 flex flex-col gap-2">
+          <a
+            href={imaginodeHref}
+            target="_blank"
+            rel="noopener"
+            className="btn btn-primary w-full justify-center py-2.5 text-xs"
+          >
+            <span>Try Imaginode</span>
+            <Arrow />
+          </a>
+          <a
+            href={screenweaverHref}
+            target="_blank"
+            rel="noopener"
+            className="btn w-full justify-center py-2 text-xs"
+          >
+            <span>Open ScreenWeaver</span>
+            <Arrow />
+          </a>
+        </div>
+      </aside>
+    );
+  }
+
+  return (
+    <aside className="not-prose carte-noir mt-12 p-6 sm:p-8" aria-label="AI Studio tools">
+      <p className="meta meta-strong">Built by Frank Houbre · Available in English</p>
+      <h2 className="h-block mt-3 text-cream">
+        Put this workflow into practice <span className="or">today.</span>
+      </h2>
+      <div className="mt-6 grid gap-4 sm:grid-cols-2">
+        <div className="border border-line p-5">
+          <p className="meta">Node Canvas · Multi-model</p>
+          <p className="mt-2 font-medium text-cream">Imaginode</p>
+          <p className="mt-1.5 text-sm leading-relaxed text-fog">
+            Generate and compare images, videos and voices across leading models on one visual canvas.
+          </p>
+          <p className="mt-4">
+            <a
+              href={imaginodeHref}
+              target="_blank"
+              rel="noopener"
+              className="btn btn-primary w-full justify-center py-2.5 text-xs"
+            >
+              <span>Try Imaginode</span>
+              <Arrow />
+            </a>
+          </p>
+        </div>
+        <div className="border border-line p-5">
+          <p className="meta">Script to Storyboard</p>
+          <p className="mt-2 font-medium text-cream">ScreenWeaver</p>
+          <p className="mt-1.5 text-sm leading-relaxed text-fog">
+            Turn your script into shot lists, consistent characters and ready-to-render AI film scenes.
+          </p>
+          <p className="mt-4">
+            <a
+              href={screenweaverHref}
+              target="_blank"
+              rel="noopener"
+              className="btn w-full justify-center py-2.5 text-xs"
+            >
+              <span>Explore ScreenWeaver</span>
+              <Arrow />
+            </a>
+          </p>
+        </div>
+      </div>
+    </aside>
+  );
+}

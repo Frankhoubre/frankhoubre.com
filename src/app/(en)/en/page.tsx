@@ -148,7 +148,7 @@ export default function EnHomePage() {
         roles="AI filmmaker, AI trainer and creative director."
         intro="I help creators, freelancers, agencies and brands make AI images, videos and films that look believable, with a real method for art direction and production."
         facts={[`${posts.length} articles in English`, "30 distinctions, 10 of them awards", "Ronces, VOIDBORN, Lost Garden"]}
-        primary={{ label: "AI Studios training", href: "https://www.skool.com/ai-studios", external: true }}
+        primary={{ label: "Try Imaginode", href: "https://imaginode.ai?utm_source=frankhoubre-en&utm_medium=hero&utm_campaign=home", external: true }}
         secondary={{ label: "Read the blog", href: "/en/blog" }}
         image={{ src: homeHeroImages.portrait.src, alt: "Frank Houbre, AI filmmaker, smiling in his control room, microphone in hand, reaching out to the camera" }}
       />
