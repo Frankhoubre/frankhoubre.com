@@ -3,7 +3,7 @@ title: "Comment convaincre un client avec une vidéo IA (preuve, pas promesse)"
 date: "2026-04-23"
 category: "business"
 excerpt: "Pitch, démo, preuve sociale et cadre juridique: comment faire accepter une vidéo IA par un décideur sceptique sans baisser ton prix."
-thumbnail: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7"
+thumbnail: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1600&q=75"
 ---
 
 # Comment convaincre un client avec une vidéo IA (preuve, pas promesse)
@@ -14,7 +14,7 @@ Le client ne refuse pas toujours la technologie. Il refuse l'incertitude: incert
 
 Ce guide te donne une méthode terrain: diagnostic, démo orientée usage, packaging du risque, validation progressive, et gestion des objections sans te mettre à genoux commercialement.
 
-![Présentation client d'une vidéo IA sur grand écran avec storyboard et notes stratégiques](https://images.unsplash.com/photo-1556761175-5973dc0f32e7)
+![Présentation client d'une vidéo IA sur grand écran avec storyboard et notes stratégiques](https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1600&q=75)
 
 ## Le vrai obstacle: la peur de regretter
 
@@ -113,7 +113,7 @@ Explique pourquoi tu recommandes B pour leur usage.
 
 Cette honnêteté augmente la confiance plus qu'une démo unique "parfaite".
 
-![Comparaison deux versions vidéo IA sur timeline pour argumentaire client](https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d)
+![Comparaison deux versions vidéo IA sur timeline pour argumentaire client](https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1600&q=75)
 
 ## Son: l'argument silencieux qui conclut souvent la vente
 
@@ -287,7 +287,7 @@ Dans les deux heures, envoie:
 
 Ce mail devient la boussole du projet.
 
-![Email de recap et planning de validation après présentation vidéo IA client](https://images.unsplash.com/photo-1551434678-e076c223a692)
+![Email de recap et planning de validation après présentation vidéo IA client](https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1600&q=75)
 
 ## Mesure: comment savoir si tu as convaincu
 

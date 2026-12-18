@@ -3,7 +3,7 @@ title: "How to Convince a Client with an AI Video (Proof, Not Promise)"
 date: "2026-04-23"
 category: "business"
 excerpt: "Pitch, demo, social proof and legal framework: how to get an AI video accepted by a skeptical decision-maker without lowering your price."
-thumbnail: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7"
+thumbnail: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1600&q=75"
 ---
 
 # How to Convince a Client with an AI Video (Proof, Not Promise)
@@ -14,7 +14,7 @@ The client does not always refuse the technology. They refuse the uncertainty: u
 
 This guide gives you a field method: diagnosis, use-oriented demo, packaging the risk, progressive validation, and handling objections without dropping to your knees commercially.
 
-![Client presentation of an AI video on a big screen with a storyboard and strategic notes](https://images.unsplash.com/photo-1556761175-5973dc0f32e7)
+![Client presentation of an AI video on a big screen with a storyboard and strategic notes](https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1600&q=75)
 
 ## The real obstacle: the fear of regret
 
@@ -113,7 +113,7 @@ Explain why you recommend B for their use.
 
 This honesty increases the trust more than a single "perfect" demo.
 
-![Comparison of two AI video versions on a timeline for a client argument](https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d)
+![Comparison of two AI video versions on a timeline for a client argument](https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1600&q=75)
 
 ## Sound: the silent argument that often closes the sale
 
@@ -287,7 +287,7 @@ Within two hours, send:
 
 This email becomes the compass of the project.
 
-![Recap email and validation schedule after an AI video client presentation](https://images.unsplash.com/photo-1551434678-e076c223a692)
+![Recap email and validation schedule after an AI video client presentation](https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1600&q=75)
 
 ## Measurement: how to know if you convinced
 

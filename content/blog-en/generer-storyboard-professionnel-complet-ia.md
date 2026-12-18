@@ -4,7 +4,7 @@ date: "2026-04-17"
 dateModified: "2026-04-23"
 category: "tutoriels"
 excerpt: "A step-by-step masterclass to create a complete, coherent and production-ready AI storyboard, with no visual drift or unusable shots."
-thumbnail: "https://images.unsplash.com/photo-1497032205916-ac775f0649ae"
+thumbnail: "https://images.unsplash.com/photo-1497032205916-ac775f0649ae?auto=format&fit=crop&w=1600&q=75"
 ---
 
 # Generating a Complete Professional Storyboard With AI
@@ -13,7 +13,7 @@ You have a good script. You open your image tool. You generate thirty "cinema" f
 
 Let's be real. A professional storyboard is an execution document. It must guide the staging, the light, the edit, and the production. AI accelerates the making of frames, but it does not automatically bring a shot grammar. That grammar, it is you who lays it.
 
-![Director and DP analyzing a storyboard sequence on a studio screen](https://images.unsplash.com/photo-1497032205916-ac775f0649ae)
+![Director and DP analyzing a storyboard sequence on a studio screen](https://images.unsplash.com/photo-1497032205916-ac775f0649ae?auto=format&fit=crop&w=1600&q=75)
 
 ## The fundamentals of an AI storyboard that holds in production
 
@@ -49,7 +49,7 @@ Add explicit prohibitions: no smoothed skin, no artificial sharpness, no impossi
 
 > 💡 **Frank's Cut:** create a scene skeleton prompt, then change a single variable per shot. You locate the drift causes in a few minutes instead of correcting at random.
 
-![Printed storyboard wall with focal length, duration and shot function annotations](https://images.unsplash.com/photo-1478720568477-152d9b164e26)
+![Printed storyboard wall with focal length, duration and shot function annotations](https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1600&q=75)
 
 ### Step 3: annotate the storyboard like a shooting document
 
@@ -83,7 +83,7 @@ Mistake 4: "Instagrammable" but unusable storyboard. Correction: mandatory produ
 
 Mistake 5: too many complex shots at the start of the pipeline. Correction: priority to the narratively essential shots, simplification of the technical transitions.
 
-![Production team validating an annotated storyboard before moving to previsualization](https://images.unsplash.com/photo-1533750516457-a7f992034fec)
+![Production team validating an annotated storyboard before moving to previsualization](https://images.unsplash.com/photo-1533750516457-a7f992034fec?auto=format&fit=crop&w=1600&q=75)
 
 ## External references worth your time
 

@@ -3,7 +3,7 @@ title: "Comment se différencier sur le marché de l'IA créative (sans course a
 date: "2026-04-23"
 category: "business"
 excerpt: "Positionnement, preuve, style, process et niche: une stratégie réaliste pour sortir du bruit et attirer des clients qui paient."
-thumbnail: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d"
+thumbnail: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1600&q=75"
 ---
 
 # Comment se différencier sur le marché de l'IA créative (sans course au buzz)
@@ -14,7 +14,7 @@ Si tu veux attirer des clients sérieux, tu dois répondre à une question simpl
 
 Ce guide te donne une stratégie terrain: positionnement, preuve, méthode, style, niche, packaging, et erreurs qui te font ressembler à tout le monde.
 
-![Créatif différenciant son studio IA sur tableau blanc avec axes positionnement et preuve](https://images.unsplash.com/photo-1504384308090-c894fdcc538d)
+![Créatif différenciant son studio IA sur tableau blanc avec axes positionnement et preuve](https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1600&q=75)
 
 ## Le paradoxe du marché IA créatif
 
@@ -471,7 +471,7 @@ appétence, couleur maîtrisée, contexte d'usage.
 
 Ces micro-spécialisations rendent ton contenu plus recommandable.
 
-![Analytics et tableau de bord créatif pour mesurer leads qualifiés et réachat](https://images.unsplash.com/photo-1460925895917-afdab827c52f)
+![Analytics et tableau de bord créatif pour mesurer leads qualifiés et réachat](https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1600&q=75)
 
 ## Conclusion opérationnelle
 

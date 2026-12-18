@@ -15,7 +15,7 @@ import { Arrow } from "@/components/ui/Cta";
  * défile. Marque à gauche, navigation en capitales, bascule de langue et
  * un appel à l'action cadré à droite. Menu plein écran sur mobile.
  */
-export function SiteHeader() {
+export function SiteHeader({ enBlogSlugs }: { enBlogSlugs?: readonly string[] } = {}) {
   const pathname = usePathname();
   const locale = localeFromPathname(pathname);
   const dict = getDictionary(locale);
@@ -23,8 +23,8 @@ export function SiteHeader() {
   const homeHref = withLocale("/", locale);
   // Sur les pages ressources FR, l'appel mène à AI Studios sur Skool (voir isRessourcesPath).
   const onRessources = isRessourcesPath(pathname);
-  const ctaLabel = onRessources ? "Rejoindre AI Studios" : locale === "en" ? "Free training" : "Formation gratuite";
-  const ctaHref = onRessources ? SKOOL_URL : FORMATION_PROMO_URL;
+  const ctaLabel = onRessources ? "Rejoindre AI Studios" : locale === "en" ? "Viral AI Videos" : "Formation gratuite";
+  const ctaHref = onRessources ? SKOOL_URL : locale === "en" ? "/en/viral-ai-videos" : FORMATION_PROMO_URL;
   const ctaExternal = onRessources ? { target: "_blank", rel: "noopener noreferrer" } : {};
   const tagline = locale === "en" ? "AI filmmaker" : "Réalisateur IA";
   const [firstName, ...restName] = siteName.split(" ");
@@ -88,8 +88,8 @@ export function SiteHeader() {
             </Link>
           ))}
           <span className="ml-1 h-4 w-px bg-line-strong" aria-hidden />
-          <LanguageSwitcher />
-          <Link href={ctaHref} {...ctaExternal} className="btn btn-sm">
+          <LanguageSwitcher enBlogSlugs={enBlogSlugs} />
+          <Link href={ctaHref} {...ctaExternal} className="btn btn-primary btn-sm">
             <span>{ctaLabel}</span>
             <Arrow />
           </Link>
@@ -150,7 +150,7 @@ export function SiteHeader() {
             </li>
           ))}
           <li className="border-t border-line py-5">
-            <LanguageSwitcher onNavigate={() => setMenuOpen(false)} />
+            <LanguageSwitcher enBlogSlugs={enBlogSlugs} onNavigate={() => setMenuOpen(false)} />
           </li>
         </ul>
         <div className="container-x border-t border-line py-5">

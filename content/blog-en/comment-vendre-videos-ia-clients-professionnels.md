@@ -4,7 +4,7 @@ date: "2026-04-21"
 dateModified: "2026-04-23"
 category: "business"
 excerpt: "Packaging, proof, legal, and process: the field method to sell AI videos like a pro studio, not like a TikTok demo."
-thumbnail: "https://images.unsplash.com/photo-1552664730-d307ca884978"
+thumbnail: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1600&q=75"
 ---
 
 # How to Sell AI Videos to Clients (Without Looking Like a Tinkerer)
@@ -15,7 +15,7 @@ Selling an AI video is not selling an effect. It is selling a deliverable: goal,
 
 In this business masterclass, you are going to learn to transform your AI know-how into a buyable offer. We talk positioning, proof, packaging, RFPs, objections, and human-machine hybrid to stay credible.
 
-![Creative meeting with a storyboard and a video mockup to present an AI project to a client](https://images.unsplash.com/photo-1552664730-d307ca884978)
+![Creative meeting with a storyboard and a video mockup to present an AI project to a client](https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1600&q=75)
 
 ## The real product you sell (and it is not "AI")
 
@@ -109,7 +109,7 @@ Deliver numbered versions. V1 intention, V2 sequence, V3 finish. Each time, expl
 
 Named files, a simple readme, upload recommendations. The client must feel accompanied to the end.
 
-![Quote and video production schedule with client validation milestones](https://images.unsplash.com/photo-1454165804606-c3d57bc86b40)
+![Quote and video production schedule with client validation milestones](https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1600&q=75)
 
 ## Frequent objections and answers that do not sound hollow
 
@@ -199,7 +199,7 @@ Selling AI videos means selling modern production with guardrails. When you talk
 
 Your difference is not the model. Your difference is your method.
 
-![Professional video editing with a multi-layer timeline and client deliverable quality control](https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d)
+![Professional video editing with a multi-layer timeline and client deliverable quality control](https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1600&q=75)
 
 ## FAQ
 

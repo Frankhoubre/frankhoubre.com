@@ -38,23 +38,36 @@ const LOCALE_PAIRS: ReadonlyArray<readonly [string, string]> = [
 
 /**
  * Cible du sélecteur de langue : l'équivalent de la page courante dans l'autre
- * langue s'il existe, sinon l'accueil de l'autre langue.
+ * langue s'il existe (y compris les paires d'articles /blog/[slug] <-> /en/blog/[slug]),
+ * sinon l'accueil de l'autre langue.
  */
-export function switchLocalePath(pathname: string): string {
+export function switchLocalePath(pathname: string, enBlogSlugs?: ReadonlySet<string>): string {
   const locale = localeFromPathname(pathname);
   for (const [fr, en] of LOCALE_PAIRS) {
     if (locale === "fr" && pathname === fr) return en;
     if (locale === "en" && pathname === en) return fr;
+  }
+  if (locale === "en" && pathname.startsWith("/en/blog/")) {
+    const rest = pathname.slice("/en/blog/".length);
+    if (rest && !rest.includes("/") && rest !== "page" && rest !== "categorie") {
+      return `/blog/${rest}`;
+    }
+  }
+  if (locale === "fr" && pathname.startsWith("/blog/")) {
+    const rest = pathname.slice("/blog/".length);
+    if (rest && !rest.includes("/") && (!enBlogSlugs || enBlogSlugs.has(rest))) {
+      return `/en/blog/${rest}`;
+    }
   }
   return locale === "fr" ? "/en" : "/";
 }
 
 /** URL de la page courante dans la locale cible (la page elle-même si déjà
  * dans cette langue, sinon son équivalent via switchLocalePath). */
-export function localizedHref(pathname: string, target: Locale): string {
+export function localizedHref(pathname: string, target: Locale, enBlogSlugs?: ReadonlySet<string>): string {
   return target === localeFromPathname(pathname)
     ? pathname
-    : switchLocalePath(pathname);
+    : switchLocalePath(pathname, enBlogSlugs);
 }
 
 type NavItem = { label: string; href: string };

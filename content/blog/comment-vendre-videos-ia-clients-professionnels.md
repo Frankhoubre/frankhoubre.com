@@ -4,7 +4,7 @@ date: "2026-04-21"
 dateModified: "2026-04-23"
 category: "business"
 excerpt: "Packaging, preuve, juridique, et process: la méthode terrain pour vendre des vidéos IA comme un studio pro, pas comme une démo TikTok."
-thumbnail: "https://images.unsplash.com/photo-1552664730-d307ca884978"
+thumbnail: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1600&q=75"
 ---
 
 # Comment vendre des vidéos IA à des clients (sans passer pour un bricoleur)
@@ -15,7 +15,7 @@ Vendre une vidéo IA n’est pas vendre un effet. C’est vendre un livrable: ob
 
 Dans cette masterclass business, tu vas apprendre à transformer ton savoir-faire IA en offre achetable. On parle positionnement, preuve, packaging, appels d’offre, objections, et hybride humain-machine pour rester crédible. Pour t’inspirer d’une offre déjà structurée, regarde comment je présente mes [prestations vidéo IA](/prestation).
 
-![Réunion créative avec storyboard et maquette vidéo pour présenter un projet IA à un client](https://images.unsplash.com/photo-1552664730-d307ca884978)
+![Réunion créative avec storyboard et maquette vidéo pour présenter un projet IA à un client](https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1600&q=75)
 
 ## Le vrai produit que tu vends (et ce n’est pas “l’IA”)
 
@@ -109,7 +109,7 @@ Livre des versions numérotées. V1 intention, V2 séquence, V3 finition. À cha
 
 Fichiers nommés, readme simple, recommandations d’upload. Le client doit se sentir accompagné jusqu’au bout.
 
-![Devis et planning de production vidéo avec jalons de validation client](https://images.unsplash.com/photo-1454165804606-c3d57bc86b40)
+![Devis et planning de production vidéo avec jalons de validation client](https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1600&q=75)
 
 ## Objections fréquentes et réponses qui ne sonnent pas creux
 
@@ -203,7 +203,7 @@ Je décortique ce point directement en vidéo sur ma chaîne Business Dynamite.
 
 [Voir l'explication en vidéo](https://www.youtube.com/watch?v=KJbLaSGOPPk)
 
-![Montage vidéo professionnel avec timeline multicouche et contrôle qualité livrable client](https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d)
+![Montage vidéo professionnel avec timeline multicouche et contrôle qualité livrable client](https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1600&q=75)
 
 ## FAQ
 

@@ -3,6 +3,7 @@ import { AiReferralBeacon } from "@/components/AiReferralBeacon";
 import { FormationPromoModal } from "@/components/FormationPromoModal";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
+import { getAllEnPosts } from "@/lib/blog-en";
 import { fontVariables } from "@/lib/fonts";
 import type { Locale } from "@/lib/i18n";
 
@@ -16,10 +17,10 @@ type SiteShellProps = {
  * ((fr) et (en)) sert son propre <html lang> dès le HTML initial : plus de
  * correction côté client, les moteurs lisent la bonne langue au premier rendu.
  */
-// Le body porte la charte « régie de cinéma » (20 nov. 2026), commune à tout le site.
 export function SiteShell({ lang, children }: SiteShellProps) {
   const skipLabel =
     lang === "en" ? "Skip to main content" : "Aller au contenu principal";
+  const enBlogSlugs = lang === "fr" ? getAllEnPosts().map((p) => p.slug) : undefined;
 
   return (
     <html
@@ -38,7 +39,7 @@ export function SiteShell({ lang, children }: SiteShellProps) {
         <a href="#main-content" className="skip-link">
           {skipLabel}
         </a>
-        <SiteHeader />
+        <SiteHeader enBlogSlugs={enBlogSlugs} />
         <main id="main-content" className="relative z-10 flex-1">
           {children}
         </main>

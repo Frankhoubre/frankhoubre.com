@@ -4,7 +4,7 @@ date: "2026-04-21"
 dateModified: "2026-04-23"
 category: "business"
 excerpt: "Ranges, options, rush fees, and rights: how to build a credible price for an AI video delivered like a real agency project."
-thumbnail: "https://images.unsplash.com/photo-1554224155-6726b3ff858f"
+thumbnail: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1600&q=75"
 ---
 
 # How Much to Charge for a Professional AI Video (Price Grid and Traps)
@@ -15,7 +15,7 @@ Charging for a professional AI video means charging for a chain: brief, directio
 
 In this pricing masterclass, you will learn a simple grid, options that increase perceived value, and clauses that protect your time. We stay on the ground: small brands, scale-ups, partner agencies, not the "Hollywood rate" fantasy.
 
-![Spreadsheet and contract with a budget estimate for professional AI video production](https://images.unsplash.com/photo-1554224155-6726b3ff858f)
+![Spreadsheet and contract with a budget estimate for professional AI video production](https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1600&q=75)
 
 ## What your price must cover (beyond the tool credits)
 
@@ -153,7 +153,7 @@ The need is cadence and tests. The price is a subscription with a defined number
 
 The need is fast emotion. The risk is "fake". The price must include serious grading and sound, otherwise the video will not pass the internal committee.
 
-![Video quote review with budget items and license options](https://images.unsplash.com/photo-1450101499163-c8848c66ca85)
+![Video quote review with budget items and license options](https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1600&q=75)
 
 ## Negotiation: what you can give up without destroying yourself
 
@@ -216,7 +216,7 @@ Charging for an AI video means charging for a production with specific risks. Wh
 
 You do not need to be the cheapest. You need to be the clearest.
 
-![Post-production timeline with finishing steps included in an AI video quote](https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d)
+![Post-production timeline with finishing steps included in an AI video quote](https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1600&q=75)
 
 ## FAQ
 

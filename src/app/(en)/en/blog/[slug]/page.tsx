@@ -96,7 +96,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: titleAbsolute ?? `${title} | ${siteName}`,
       publishedTime: publishedIso(post.frontmatter),
       modifiedTime: modifiedIso(post.frontmatter),
-      ...(ogImage ? { images: [{ path: ogImage, ...ogImageSize(thumb) }] } : {}),
+      ...(ogImage
+        ? { images: [{ path: ogImage, alt: post.frontmatter.title, ...ogImageSize(thumb) }] }
+        : {}),
     },
     authors: [{ name: person.name, url: person.url }],
   });

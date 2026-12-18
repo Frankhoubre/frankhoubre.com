@@ -2083,64 +2083,68 @@
   /* numérotées. Aucun contour ni ombre dure autour d'un texte.           */
   /* ================================================================== */
   .theme-regie {
-    --bg: #050505;
-    --bg-2: #0a0a0a;
-    --surface: #0e0e0e;
-    --surface-2: #141414;
-    --fog: rgb(255 255 255 / 0.62);
-    --stone: rgb(255 255 255 / 0.82);
-    --cream: #ffffff;
-    /* Anciens noms d'accent : tout pointe sur le blanc. */
-    --amber: #ffffff;
-    --amber-soft: rgb(255 255 255 / 0.1);
-    --gold: #ffffff;
-    --gold-label: rgb(255 255 255 / 0.82);
-    --text: #ffffff;
-    --text-2: rgb(255 255 255 / 0.82);
-    --text-muted: rgb(255 255 255 / 0.62);
-    --text-dim: rgb(255 255 255 / 0.45);
-    --line-soft: rgb(255 255 255 / 0.07);
-    --line: rgb(255 255 255 / 0.16);
-    --line-strong: rgb(255 255 255 / 0.32);
-    --r-1: 0px;
-    --lueur: 0 0 14px rgb(255 255 255 / 0.95), 0 0 44px rgb(255 255 255 / 0.6), 0 0 90px rgb(255 255 255 / 0.35);
-    --lueur-2: 0 0 10px rgb(255 255 255 / 0.7), 0 0 30px rgb(255 255 255 / 0.35);
-    --lueur-3: 0 0 12px rgb(255 255 255 / 0.4);
-    --gold-glow: var(--lueur-2);
+    /* Direction « Cinéma / Studio moderne » : noir profond studio, surfaces
+       charbon nuancées, blanc chaud lisible, accent champagne discret, zéro
+       lueur blanche datée et zéro Bodoni compressé. */
+    --bg: #08080a;
+    --bg-2: #101013;
+    --surface: #16161b;
+    --surface-2: #1e1e24;
+    --fog: #9b9993;
+    --stone: #d6d4cd;
+    --cream: #f5f4f0;
+    --amber: #d4a878;
+    --amber-soft: rgb(212 168 120 / 0.14);
+    --gold: #d4a878;
+    --gold-label: #e5c39c;
+    --text: #f5f4f0;
+    --text-2: #d6d4cd;
+    --text-muted: #9b9993;
+    --text-dim: rgb(245 244 240 / 0.58);
+    --line-soft: rgb(255 255 255 / 0.06);
+    --line: rgb(255 255 255 / 0.11);
+    --line-strong: rgb(255 255 255 / 0.22);
+    --r-1: 6px;
+    --r-2: 10px;
+    --r-3: 14px;
+    --lueur: none;
+    --lueur-2: none;
+    --lueur-3: none;
+    --gold-glow: none;
     --font-serif: var(--font-title-text);
+    --font-mono: var(--font-tc);
 
-    /* Les utilitaires Tailwind lisent les --color-* résolues sur :root. */
-    --color-background: #050505;
-    --color-foreground: #ffffff;
-    --color-charcoal: #050505;
-    --color-graphite: #0e0e0e;
-    --color-fog: rgb(255 255 255 / 0.62);
-    --color-stone: rgb(255 255 255 / 0.82);
-    --color-cream: #ffffff;
-    --color-amber: #ffffff;
-    --color-line: rgb(255 255 255 / 0.16);
-    --color-line-strong: rgb(255 255 255 / 0.32);
-    --color-line-soft: rgb(255 255 255 / 0.07);
+    --color-background: #08080a;
+    --color-foreground: #f5f4f0;
+    --color-charcoal: #08080a;
+    --color-graphite: #16161b;
+    --color-fog: #9b9993;
+    --color-stone: #d6d4cd;
+    --color-cream: #f5f4f0;
+    --color-amber: #d4a878;
+    --color-line: rgb(255 255 255 / 0.11);
+    --color-line-strong: rgb(255 255 255 / 0.22);
+    --color-line-soft: rgb(255 255 255 / 0.06);
 
     position: relative;
     isolation: isolate;
-    background: #050505;
-    color: #fff;
+    background: #08080a;
+    color: #f5f4f0;
   }
 
-  /* Grain neutre sur toute la page, comme sur les visuels. */
+  /* Grain argentique ultra-discret pour la profondeur sans bruiter le texte. */
   .theme-regie::before {
     content: "";
     position: fixed;
     inset: 0;
     z-index: 60;
     pointer-events: none;
-    opacity: 0.1;
+    opacity: 0.035;
     mix-blend-mode: overlay;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23g)'/%3E%3C/svg%3E");
   }
 
-  /* --- Titres --------------------------------------------------------- */
+  /* --- Titres : studio contemporain, casse naturelle, lisibilité maximale --- */
 
   .theme-regie h1,
   .theme-regie h2,
@@ -2148,49 +2152,48 @@
   .theme-regie .h-block,
   .theme-regie .display,
   .theme-regie .titre {
-    font-family: var(--font-title), "Bodoni Moda", Didot, Georgia, serif;
-    font-weight: 800;
+    font-family: var(--font-title), "Inter Tight", Inter, system-ui, sans-serif;
+    font-weight: 600;
     font-style: normal;
-    text-transform: uppercase;
-    letter-spacing: 0;
-    word-spacing: 0.08em;
-    line-height: 0.96;
-    /* Même couleur que le texte : le trait épaissit les déliés, ce n'est pas un contour. */
-    -webkit-text-stroke: 0.014em currentColor;
+    text-transform: none;
+    letter-spacing: -0.028em;
+    word-spacing: normal;
+    line-height: 1.06;
+    -webkit-text-stroke: 0;
     text-shadow: none;
     text-wrap: balance;
   }
 
-  /* Corps moyens : la coupe « texte », aux déliés plus épais. */
   .theme-regie .h-block,
   .theme-regie .titre-texte {
-    font-family: var(--font-title-text), "Bodoni Moda", Didot, Georgia, serif;
+    font-family: var(--font-title), "Inter Tight", Inter, system-ui, sans-serif;
   }
 
   .theme-regie .display-xl {
-    font-size: clamp(3.4rem, 11vw, 11rem);
-    line-height: 0.88;
+    font-size: clamp(2.5rem, 6.4vw, 5.5rem);
+    line-height: 1.02;
   }
 
   .theme-regie .display-lg {
-    font-size: clamp(3rem, 8vw, 7.5rem);
-    line-height: 0.9;
+    font-size: clamp(2.15rem, 5vw, 4.25rem);
+    line-height: 1.04;
   }
 
   .theme-regie .display-md {
-    font-size: clamp(2.4rem, 5.5vw, 5rem);
+    font-size: clamp(1.85rem, 3.8vw, 3.1rem);
+    line-height: 1.08;
   }
 
   .theme-regie .h-section {
-    font-size: clamp(2.5rem, 5.4vw, 4.75rem);
+    font-size: clamp(1.9rem, 3.8vw, 3.25rem);
+    line-height: 1.08;
   }
 
   .theme-regie .h-block {
-    font-size: clamp(1.75rem, 2.9vw, 2.5rem);
-    line-height: 1;
+    font-size: clamp(1.35rem, 2.2vw, 1.95rem);
+    line-height: 1.16;
   }
 
-  /* Titres de fiches, questions : sans serif, casse normale, pour la lecture. */
   .theme-regie h3,
   .theme-regie h4,
   .theme-regie .h-item {
@@ -2206,57 +2209,55 @@
   .theme-regie h3.h-section,
   .theme-regie h3.titre,
   .theme-regie h3.titre-texte {
-    font-family: var(--font-title-text), "Bodoni Moda", Didot, Georgia, serif;
-    font-weight: 800;
-    letter-spacing: 0;
-    text-transform: uppercase;
-    -webkit-text-stroke: 0.014em currentColor;
+    font-family: var(--font-title), "Inter Tight", sans-serif;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    text-transform: none;
+    -webkit-text-stroke: 0;
   }
 
-  /* Mot clé : italique. La lueur forte est réservée au titre de page, elle
-     s'atténue sur les titres de section et s'efface presque sur les blocs. */
+  /* Accent éditorial en Instrument Serif italique champagne, sans lueur floue. */
   .theme-regie .or {
+    font-family: var(--font-title-text), Georgia, serif;
+    font-weight: 400;
     font-style: italic;
-    color: #fff;
-    text-shadow: var(--lueur-2);
+    letter-spacing: 0;
+    color: var(--gold-label);
+    text-shadow: none;
   }
 
   .theme-regie .h-block .or,
   .theme-regie h3 .or {
-    text-shadow: var(--lueur-3);
+    text-shadow: none;
   }
 
-  .theme-regie .lueur {
-    text-shadow: var(--lueur);
-  }
-
+  .theme-regie .lueur,
   .theme-regie .lueur-2 {
-    text-shadow: var(--lueur-2);
+    text-shadow: none;
   }
 
-  /* Chiffres mis en avant. */
   .theme-regie .num {
     font-family: var(--font-tc), "JetBrains Mono", ui-monospace, monospace;
     font-weight: 500;
-    letter-spacing: -0.02em;
-    line-height: 0.9;
-    color: #fff;
-    text-shadow: var(--lueur-2);
+    letter-spacing: -0.03em;
+    line-height: 1;
+    color: var(--cream);
+    text-shadow: none;
     font-variant-numeric: tabular-nums;
     -webkit-text-stroke: 0;
   }
 
-  /* --- Étiquettes, chiffres, filets ---------------------------------- */
+  /* --- Étiquettes, chiffres, filets (12 px minimum) -------------------- */
 
   .theme-regie .meta,
   .theme-regie .hero-notes li,
   .theme-regie .spec-label,
   .theme-regie .arrow-link {
-    font-family: var(--font-mono), "Space Mono", ui-monospace, monospace;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.14em;
-    line-height: 1.5;
+    font-family: var(--font-tc), "JetBrains Mono", ui-monospace, monospace;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    line-height: 1.45;
     text-transform: uppercase;
   }
 
@@ -2266,7 +2267,7 @@
 
   .theme-regie .meta-strong,
   .theme-regie .meta-amber {
-    color: #fff;
+    color: var(--gold-label);
   }
 
   .theme-regie time,
@@ -2275,7 +2276,7 @@
   .theme-regie .spec-value {
     font-family: var(--font-tc), "JetBrains Mono", ui-monospace, monospace;
     font-weight: 500;
-    letter-spacing: 0.04em;
+    letter-spacing: 0.03em;
     font-variant-numeric: tabular-nums;
   }
 
@@ -2284,77 +2285,70 @@
     text-transform: uppercase;
   }
 
-  /* Boutons texte posés dans une ligne d'étiquettes (« Copier le lien »). */
   .theme-regie .meta button {
     font: inherit;
     letter-spacing: inherit;
     text-transform: inherit;
   }
 
-  /* Filet à butée : un trait de 2 px fermé par une butée verticale. */
+  /* Filet studio fin et discret. */
   .filet {
     display: block;
     flex: none;
-    width: 6rem;
-    height: 16px;
-    background:
-      linear-gradient(#fff, #fff) left center / 100% 2px no-repeat,
-      linear-gradient(#fff, #fff) right center / 2px 100% no-repeat;
-    opacity: 0.85;
+    width: 3.5rem;
+    height: 1px;
+    background: linear-gradient(90deg, var(--amber), rgb(255 255 255 / 0.12));
+    opacity: 0.9;
   }
 
   .filet-court {
-    width: 3.5rem;
+    width: 2.25rem;
   }
 
   .filet-long {
-    width: min(26rem, 70%);
+    width: min(14rem, 48%);
   }
 
-  /* Coins de viseur, posés sur n'importe quel bloc en position relative. */
+  /* Repères de cadre très subtils sur les photogrammes, absents des cartes UI. */
   .viseur::before,
-  .theme-regie .frame-marks::before,
-  .theme-regie .carte-noir::before {
+  .theme-regie .frame-marks::before {
     content: "";
     display: block;
     position: absolute;
-    inset: 12px;
+    inset: 10px;
     z-index: 2;
     pointer-events: none;
-    opacity: 0.9;
+    opacity: 0.22;
     background:
-      linear-gradient(#fff, #fff) top left / 22px 2px no-repeat,
-      linear-gradient(#fff, #fff) top left / 2px 22px no-repeat,
-      linear-gradient(#fff, #fff) top right / 22px 2px no-repeat,
-      linear-gradient(#fff, #fff) top right / 2px 22px no-repeat,
-      linear-gradient(#fff, #fff) bottom left / 22px 2px no-repeat,
-      linear-gradient(#fff, #fff) bottom left / 2px 22px no-repeat,
-      linear-gradient(#fff, #fff) bottom right / 22px 2px no-repeat,
-      linear-gradient(#fff, #fff) bottom right / 2px 22px no-repeat;
+      linear-gradient(#fff, #fff) top left / 14px 1px no-repeat,
+      linear-gradient(#fff, #fff) top left / 1px 14px no-repeat,
+      linear-gradient(#fff, #fff) top right / 14px 1px no-repeat,
+      linear-gradient(#fff, #fff) top right / 1px 14px no-repeat,
+      linear-gradient(#fff, #fff) bottom left / 14px 1px no-repeat,
+      linear-gradient(#fff, #fff) bottom left / 1px 14px no-repeat,
+      linear-gradient(#fff, #fff) bottom right / 14px 1px no-repeat,
+      linear-gradient(#fff, #fff) bottom right / 1px 14px no-repeat;
   }
 
-  @media (max-width: 639px) {
-    .viseur::before,
-    .theme-regie .frame-marks::before,
-    .theme-regie .carte-noir::before {
-      inset: 8px;
-      background-size: 16px 2px, 2px 16px, 16px 2px, 2px 16px, 16px 2px, 2px 16px, 16px 2px, 2px 16px;
-    }
+  .theme-regie .carte-noir::before {
+    display: none;
   }
 
-  /* Numéro de vignette, façon pellicule : chiffres sur pastille noire. */
   .vig-num {
     position: absolute;
-    left: 8px;
-    top: 8px;
+    left: 10px;
+    top: 10px;
     z-index: 3;
-    padding: 1px 7px;
-    background: #000;
-    color: #fff;
+    padding: 2px 8px;
+    border-radius: 5px;
+    border: 1px solid rgb(255 255 255 / 0.14);
+    background: rgb(8 8 10 / 0.78);
+    backdrop-filter: blur(8px);
+    color: var(--cream);
     font-family: var(--font-tc), "JetBrains Mono", ui-monospace, monospace;
     font-size: 12px;
     font-weight: 500;
-    line-height: 1.5;
+    line-height: 1.4;
     letter-spacing: 0.04em;
   }
 
@@ -2363,94 +2357,102 @@
   .theme-regie .lede {
     font-family: var(--font-body), Inter, sans-serif;
     font-style: normal;
-    font-size: clamp(1.05rem, 1.5vw, 1.3rem);
-    line-height: 1.55;
-    color: rgb(255 255 255 / 0.82);
+    font-size: clamp(1.02rem, 1.35vw, 1.2rem);
+    line-height: 1.62;
+    color: var(--text-2);
   }
 
-  /* Citations : capitales Bodoni, jamais l'italique en minuscules (trop fin). */
+  /* Citations : Instrument Serif élégant, lisible, sans capitales forcées. */
   .theme-regie .serif {
-    font-family: var(--font-title-text), "Bodoni Moda", Didot, Georgia, serif;
-    font-weight: 800;
-    font-style: normal;
-    text-transform: uppercase;
+    font-family: var(--font-title-text), Georgia, serif;
+    font-weight: 400;
+    font-style: italic;
+    text-transform: none;
     letter-spacing: 0;
-    word-spacing: 0.08em;
-    -webkit-text-stroke: 0.014em currentColor;
-    color: #fff;
+    word-spacing: normal;
+    -webkit-text-stroke: 0;
+    color: var(--cream);
   }
 
-  /* --- Boutons --------------------------------------------------------- */
+  /* --- Boutons : finition studio contemporaine ------------------------ */
 
   .theme-regie .btn {
-    border-radius: 0;
-    border-color: rgb(255 255 255 / 0.7);
-    background: transparent;
-    font-family: var(--font-mono), "Space Mono", ui-monospace, monospace;
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    /* Les capitales machine sont larges : le libellé peut passer à la ligne. */
-    white-space: normal;
+    border-radius: 8px;
+    border-color: rgb(255 255 255 / 0.22);
+    background: rgb(255 255 255 / 0.03);
+    font-family: var(--font-body), Inter, system-ui, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: -0.005em;
+    text-transform: none;
+    white-space: nowrap;
     text-align: center;
-    line-height: 1.35;
-    padding-top: 0.7rem;
-    padding-bottom: 0.7rem;
+    line-height: 1.2;
+    padding: 0.72rem 1.35rem;
+    transition: background-color 180ms var(--ease), border-color 180ms var(--ease), color 180ms var(--ease), transform 160ms var(--ease);
   }
 
   .theme-regie .btn:not(.btn-primary):not(.btn-quiet):hover {
-    background: #fff;
-    border-color: #fff;
-    color: #050505;
+    background: rgb(255 255 255 / 0.09);
+    border-color: rgb(255 255 255 / 0.42);
+    color: #fff;
   }
 
   .theme-regie .btn-primary {
-    background: #fff;
-    border-color: #fff;
-    color: #050505;
-    box-shadow: 0 0 22px rgb(255 255 255 / 0.45), 0 0 60px rgb(255 255 255 / 0.2);
+    background: var(--cream);
+    border-color: var(--cream);
+    color: #08080a;
+    box-shadow: 0 1px 0 rgb(255 255 255 / 0.6) inset, 0 10px 26px -14px rgb(0 0 0 / 0.85);
+  }
+
+  .theme-regie .btn-primary::before,
+  .theme-regie .btn-primary::after {
+    display: none;
   }
 
   .theme-regie .btn-primary:hover,
   .theme-regie .btn-primary:focus-visible {
-    background: #fff;
-    border-color: #fff;
-    color: #050505;
-    box-shadow: 0 0 30px rgb(255 255 255 / 0.7), 0 0 80px rgb(255 255 255 / 0.3);
+    background: #ffffff;
+    border-color: #ffffff;
+    color: #08080a;
+    box-shadow: 0 12px 30px -14px rgb(255 255 255 / 0.28);
   }
 
   .theme-regie .btn-quiet {
     border-color: transparent;
+    background: transparent;
   }
 
   .theme-regie .btn-sm {
-    font-size: 11px;
+    font-size: 13px;
+    padding: 0.55rem 1rem;
   }
 
   .theme-regie .btn-lg {
-    font-size: 13px;
+    font-size: 14.5px;
+    padding: 0.82rem 1.5rem;
   }
 
   /* --- Champs, cartes, cadres ----------------------------------------- */
 
   .theme-regie .input {
-    border-radius: 0;
-    border-color: rgb(255 255 255 / 0.32);
-    background: #0a0a0a;
+    border-radius: 8px;
+    border-color: rgb(255 255 255 / 0.16);
+    background: var(--bg-2);
   }
 
   .theme-regie .input:focus {
-    border-color: #fff;
-    background: #0d0d0d;
-    box-shadow: 0 0 0 3px rgb(255 255 255 / 0.12);
+    border-color: var(--amber);
+    background: var(--surface);
+    box-shadow: 0 0 0 3px rgb(212 168 120 / 0.16);
   }
 
   .theme-regie .carte-noir {
     position: relative;
-    border: 1px solid rgb(255 255 255 / 0.3);
-    border-radius: 0;
-    background: rgb(8 8 8 / 0.94);
+    border: 1px solid rgb(255 255 255 / 0.12);
+    border-radius: 14px;
+    background: linear-gradient(180deg, rgb(22 22 27 / 0.92), rgb(14 14 18 / 0.96));
+    box-shadow: 0 24px 60px -28px rgb(0 0 0 / 0.85), inset 0 1px 0 rgb(255 255 255 / 0.06);
   }
 
   .theme-regie .carte-noir > * {
@@ -2460,149 +2462,156 @@
 
   .theme-regie .frame,
   .theme-regie .card {
-    border-radius: 0;
+    border-radius: 10px;
+    overflow: hidden;
   }
 
-  /* Pastille pleine : blanc sur noir inversé. */
   .theme-regie .chip-or {
     display: inline-flex;
     align-items: center;
-    padding: 0.35rem 0.8rem;
-    border-radius: 0;
-    background: #fff;
-    color: #050505;
-    font-family: var(--font-mono), "Space Mono", ui-monospace, monospace;
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+    background: var(--cream);
+    color: #08080a;
+    font-family: var(--font-body), Inter, sans-serif;
     font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-transform: none;
     line-height: 1.3;
-    box-shadow: 0 0 22px rgb(255 255 255 / 0.4);
+    box-shadow: none;
   }
 
   .theme-regie .chip-ligne {
     display: inline-flex;
     align-items: center;
-    padding: 0.35rem 0.8rem;
-    border: 1px solid rgb(255 255 255 / 0.32);
-    background: #050505;
-    font-family: var(--font-mono), "Space Mono", ui-monospace, monospace;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: #fff;
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+    border: 1px solid rgb(255 255 255 / 0.16);
+    background: rgb(255 255 255 / 0.04);
+    font-family: var(--font-body), Inter, sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    text-transform: none;
+    color: var(--cream);
   }
 
-  /* Tampon de garantie ou de gratuité. */
   .theme-regie .tampon {
     display: inline-block;
-    padding: 0.35rem 1rem 0.3rem;
-    border: 3px solid #fff;
-    font-family: var(--font-title-text), "Bodoni Moda", Didot, Georgia, serif;
-    font-weight: 800;
-    text-transform: uppercase;
-    line-height: 1;
-    color: #fff;
-    text-shadow: var(--lueur-2);
-    box-shadow: 0 0 22px rgb(255 255 255 / 0.3), inset 0 0 14px rgb(255 255 255 / 0.14);
+    padding: 0.4rem 1rem;
+    border: 1px solid var(--amber);
+    border-radius: 8px;
+    background: var(--amber-soft);
+    font-family: var(--font-title), "Inter Tight", sans-serif;
+    font-weight: 600;
+    text-transform: none;
+    line-height: 1.1;
+    color: var(--gold-label);
+    text-shadow: none;
+    box-shadow: none;
   }
 
-  /* Pas de lueur d'ambiance en fond : le noir reste neutre. */
   .theme-regie .glow {
     display: none;
   }
 
   .theme-regie .band,
   .theme-regie .band-navy {
-    background: #050505;
+    background: #08080a;
   }
 
   .theme-regie .scrim {
     background:
-      linear-gradient(90deg, rgb(5 5 5 / 0.94) 0%, rgb(5 5 5 / 0.72) 40%, rgb(5 5 5 / 0.3) 68%, rgb(5 5 5 / 0.15) 100%),
-      linear-gradient(180deg, rgb(5 5 5 / 0.5) 0%, rgb(5 5 5 / 0) 30%, rgb(5 5 5 / 1) 100%);
+      linear-gradient(90deg, rgb(8 8 10 / 0.94) 0%, rgb(8 8 10 / 0.72) 42%, rgb(8 8 10 / 0.32) 70%, rgb(8 8 10 / 0.16) 100%),
+      linear-gradient(180deg, rgb(8 8 10 / 0.45) 0%, rgb(8 8 10 / 0) 30%, rgb(8 8 10 / 1) 100%);
   }
 
   @media (max-width: 1023px) {
     .theme-regie .scrim {
-      background: linear-gradient(180deg, rgb(5 5 5 / 0.88) 0%, rgb(5 5 5 / 0.74) 50%, rgb(5 5 5 / 0.96) 100%);
+      background: linear-gradient(180deg, rgb(8 8 10 / 0.86) 0%, rgb(8 8 10 / 0.72) 50%, rgb(8 8 10 / 0.96) 100%);
     }
   }
 
   .theme-regie .badge {
-    border: 0;
-    border-radius: 0;
-    background: #000;
-    backdrop-filter: none;
-    -webkit-backdrop-filter: none;
-    font-family: var(--font-tc), "JetBrains Mono", ui-monospace, monospace;
-    font-size: 11px;
+    border: 1px solid rgb(255 255 255 / 0.14);
+    border-radius: 6px;
+    background: rgb(8 8 10 / 0.78);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    font-family: var(--font-body), Inter, sans-serif;
+    font-size: 12px;
     font-weight: 500;
-    letter-spacing: 0.06em;
+    letter-spacing: 0.01em;
   }
 
   .theme-regie a.badge:hover {
-    background: #fff;
-    color: #050505;
+    background: var(--cream);
+    color: #08080a;
   }
 
   .theme-regie .chip {
-    border-radius: 0;
-    font-family: var(--font-mono), "Space Mono", ui-monospace, monospace;
-    font-size: 10.5px;
-    font-weight: 700;
-    letter-spacing: 0.12em;
+    border-radius: 8px;
+    font-family: var(--font-body), Inter, sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
   }
 
   .theme-regie .chip.is-active,
   .theme-regie .chip[aria-current="page"],
   .theme-regie .chip[aria-pressed="true"] {
-    background: #fff;
-    border-color: #fff;
-    color: #050505;
+    background: var(--cream);
+    border-color: var(--cream);
+    color: #08080a;
   }
 
   /* --- En-tête --------------------------------------------------------- */
 
   .theme-regie .nav-link {
-    font-family: var(--font-mono), "Space Mono", ui-monospace, monospace;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: rgb(255 255 255 / 0.78);
+    font-family: var(--font-body), Inter, sans-serif;
+    font-size: 13.5px;
+    font-weight: 500;
+    letter-spacing: -0.005em;
+    text-transform: none;
+    color: var(--text-muted);
   }
 
   .theme-regie .nav-link::after {
-    height: 2px;
-    bottom: 0.3rem;
+    height: 1.5px;
+    bottom: 0.35rem;
+    background: var(--amber);
   }
 
   .theme-regie .nav-link:hover,
   .theme-regie .nav-link[aria-current="page"] {
-    color: #fff;
+    color: var(--cream);
   }
 
   .theme-regie .site-header .btn {
     white-space: nowrap;
   }
 
-  /* Marque : « FRANK HOUBRE », le nom en italique. */
+  /* Marque studio : « Frank Houbre », nom en Instrument Serif italique. */
   .marque {
-    font-family: var(--font-title-text), "Bodoni Moda", Didot, Georgia, serif;
-    font-weight: 800;
-    font-size: 1.5rem;
+    font-family: var(--font-title), "Inter Tight", sans-serif;
+    font-weight: 600;
+    font-size: 1.25rem;
     line-height: 1;
-    text-transform: uppercase;
-    word-spacing: 0.06em;
-    -webkit-text-stroke: 0.014em currentColor;
-    color: #fff;
+    letter-spacing: -0.02em;
+    text-transform: none;
+    -webkit-text-stroke: 0;
+    color: var(--cream);
     white-space: nowrap;
   }
 
   .marque em {
+    font-family: var(--font-title-text), Georgia, serif;
+    font-weight: 400;
     font-style: italic;
+    font-size: 1.38rem;
+    color: var(--gold-label);
   }
 
   .theme-regie .faq-item summary {
@@ -2611,30 +2620,29 @@
     letter-spacing: -0.015em;
   }
 
-  /* --- Hero d'accueil : portrait en régie à droite, nom à gauche ------ */
+  /* --- Hero d'accueil : studio moderne, mobile fold parfait ----------- */
 
   .theme-regie .hero {
-    min-height: min(100svh, 58rem);
+    min-height: min(94svh, 54rem);
   }
 
   .theme-regie .hero-media {
     inset: 0 0 0 auto;
-    width: min(78%, 70rem);
+    width: min(74%, 66rem);
   }
 
   .theme-regie .hero-media img {
     object-fit: cover;
-    /* Le visage reste à droite du nom à toutes les largeurs. */
-    object-position: 34% 20%;
-    filter: none;
-    -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgb(0 0 0 / 0.4) 12%, #000 34%);
-    mask-image: linear-gradient(90deg, transparent 0%, rgb(0 0 0 / 0.4) 12%, #000 34%);
+    object-position: 34% 18%;
+    filter: contrast(1.03) saturate(0.96);
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgb(0 0 0 / 0.45) 14%, #000 36%);
+    mask-image: linear-gradient(90deg, transparent 0%, rgb(0 0 0 / 0.45) 14%, #000 36%);
   }
 
   .theme-regie .hero-scrim {
     background:
-      linear-gradient(90deg, #050505 0%, rgb(5 5 5 / 0.8) 24%, rgb(5 5 5 / 0) 48%),
-      linear-gradient(0deg, #050505 0%, rgb(5 5 5 / 0) 24%);
+      linear-gradient(90deg, #08080a 0%, rgb(8 8 10 / 0.86) 28%, rgb(8 8 10 / 0.12) 54%, transparent 72%),
+      linear-gradient(0deg, #08080a 0%, rgb(8 8 10 / 0) 26%);
   }
 
   .theme-regie .hero-ui {
@@ -2642,77 +2650,83 @@
     flex-direction: column;
     justify-content: center;
     gap: 0;
-    padding-top: calc(var(--header-h) + 3rem);
-    padding-bottom: 5.5rem;
+    padding-top: calc(var(--header-h) + 2.5rem);
+    padding-bottom: 5rem;
   }
 
   .theme-regie .hero-copy {
-    max-width: 44rem;
+    max-width: 40rem;
     padding-top: 0;
     align-self: stretch;
   }
 
   .theme-regie .hero-copy h1 {
-    margin-top: 1.25rem;
+    margin-top: 1.1rem;
     -webkit-text-stroke: 0;
   }
 
   .theme-regie .hero-name {
     display: block;
-    font-size: clamp(4.6rem, 11.2vw, 10.25rem);
-    line-height: 0.86;
-    letter-spacing: 0;
-    text-transform: uppercase;
-    -webkit-text-stroke: 0.014em currentColor;
+    font-family: var(--font-title), "Inter Tight", sans-serif;
+    font-weight: 600;
+    font-size: clamp(3.2rem, 7.2vw, 6.25rem);
+    line-height: 0.96;
+    letter-spacing: -0.035em;
+    text-transform: none;
+    -webkit-text-stroke: 0;
   }
 
   .theme-regie .hero-name em {
-    display: block;
+    display: inline;
+    font-family: var(--font-title-text), Georgia, serif;
+    font-weight: 400;
     font-style: italic;
-    text-shadow: var(--lueur);
+    font-size: 1.08em;
+    color: var(--gold-label);
+    text-shadow: none;
   }
 
   .theme-regie .hero-roles {
     display: block;
-    max-width: none;
-    margin-top: 2.1rem;
-    font-family: var(--font-mono), "Space Mono", ui-monospace, monospace;
-    font-size: clamp(0.78rem, 1.15vw, 1rem);
-    font-weight: 700;
+    max-width: 34rem;
+    margin-top: 1.25rem;
+    font-family: var(--font-body), Inter, sans-serif;
+    font-size: clamp(0.95rem, 1.3vw, 1.15rem);
+    font-weight: 500;
     font-style: normal;
-    letter-spacing: 0.14em;
-    line-height: 1.7;
-    word-spacing: 0;
-    text-transform: uppercase;
-    color: #fff;
+    letter-spacing: -0.01em;
+    line-height: 1.45;
+    text-transform: none;
+    color: var(--cream);
     text-shadow: none;
     -webkit-text-stroke: 0;
   }
 
   .theme-regie .hero-intro {
-    max-width: 30rem;
-    margin-top: 1.6rem;
-    font-size: 1.1rem;
-    line-height: 1.6;
-    color: rgb(255 255 255 / 0.76);
+    max-width: 31rem;
+    margin-top: 1.1rem;
+    font-size: 1.025rem;
+    line-height: 1.62;
+    color: var(--text-2);
   }
 
   .theme-regie .hero-actions {
-    margin-top: 2.2rem;
+    margin-top: 1.75rem;
     justify-content: flex-start;
+    gap: 0.85rem;
   }
 
   .hero-ligne {
     position: absolute;
     left: 0;
     right: 0;
-    bottom: 1.9rem;
+    bottom: 1.6rem;
     z-index: 6;
-    color: rgb(255 255 255 / 0.8);
+    color: var(--text-muted);
     font-family: var(--font-tc), "JetBrains Mono", ui-monospace, monospace;
-    font-size: 12.5px;
+    font-size: 12px;
     font-weight: 500;
-    letter-spacing: 0.04em;
+    letter-spacing: 0.05em;
     text-transform: uppercase;
   }
 
@@ -2721,19 +2735,21 @@
       min-height: 0;
     }
 
+    /* Mobile fold calibré : portrait compact (~195 px à 375 px) pour garder
+       titre, promesse et CTA principal entièrement au-dessus de la ligne de flottaison. */
     .theme-regie .hero-media {
       position: relative;
       inset: auto;
       width: 100%;
-      height: min(30rem, 86vw);
+      height: clamp(11.5rem, 48vw, 18rem);
       margin-top: var(--header-h);
       flex: none;
     }
 
     .theme-regie .hero-media img {
-      object-position: 62% 12%;
-      -webkit-mask-image: linear-gradient(0deg, transparent 0%, #000 40%);
-      mask-image: linear-gradient(0deg, transparent 0%, #000 40%);
+      object-position: 60% 14%;
+      -webkit-mask-image: linear-gradient(0deg, transparent 0%, #000 36%);
+      mask-image: linear-gradient(0deg, transparent 0%, #000 36%);
     }
 
     .theme-regie .hero-scrim {
@@ -2742,30 +2758,41 @@
 
     .theme-regie .hero-ui {
       justify-content: flex-start;
-      margin-top: -2.4rem;
+      margin-top: -1.75rem;
       padding-top: 0;
-      padding-bottom: 1.5rem;
+      padding-bottom: 1.25rem;
     }
 
     .theme-regie .hero-name {
-      font-size: clamp(4.25rem, 23vw, 8.5rem);
+      font-size: clamp(2.4rem, 11vw, 3.8rem);
+      line-height: 1;
     }
 
     .theme-regie .hero-roles {
-      margin-top: 1.4rem;
+      margin-top: 0.65rem;
+      font-size: 0.9375rem;
     }
 
     .theme-regie .hero-intro {
-      font-size: 1rem;
-      margin-top: 1.3rem;
+      font-size: 0.9375rem;
+      line-height: 1.52;
+      margin-top: 0.75rem;
+    }
+
+    .theme-regie .hero-actions {
+      margin-top: 1.15rem;
+    }
+
+    .theme-regie .hero-actions .btn {
+      width: 100%;
     }
 
     .hero-ligne {
       position: relative;
       bottom: auto;
-      padding-bottom: 2rem;
-      font-size: 11px;
-      line-height: 1.9;
+      padding-bottom: 1.75rem;
+      font-size: 12px;
+      line-height: 1.7;
     }
   }
 
@@ -2802,7 +2829,7 @@
   .theme-regie .prose-cinema pre,
   .theme-regie .prose-cinema .table-wrap,
   .theme-regie .code-copy {
-    border-radius: 0;
+    border-radius: 8px;
   }
 
   .theme-regie .prose-cinema pre,
@@ -2909,12 +2936,12 @@
     }
   }
 
-  /* En-tête fixe : assez opaque pour que le texte qui défile dessous ne se
-     lise plus à travers. */
+  /* En-tête fixe : verre studio translucide propre. */
   .theme-regie .site-header.is-solid {
-    background: #050505;
-    backdrop-filter: none;
-    -webkit-backdrop-filter: none;
+    background: rgb(8 8 10 / 0.86);
+    backdrop-filter: blur(16px) saturate(130%);
+    -webkit-backdrop-filter: blur(16px) saturate(130%);
+    border-bottom: 1px solid rgb(255 255 255 / 0.08);
   }
 
   /* Bloc de code avec bouton « Copier ». */
@@ -3032,37 +3059,32 @@
     text-wrap: pretty;
   }
 
-  /* Intertitres d'article : filet à butée, puis capitales Bodoni. */
+  /* Intertitres d'article : éditoriaux nets, zéro Bodoni serré en capitales. */
   .theme-regie .prose-cinema h2 {
-    font-family: var(--font-title-text), "Bodoni Moda", Didot, Georgia, serif;
-    font-size: clamp(1.9rem, 3.4vw, 2.75rem);
-    line-height: 1;
-    margin-top: 2.4em;
-    padding-top: 0;
-    border-top: 0;
+    font-family: var(--font-title), "Inter Tight", sans-serif;
+    font-weight: 600;
+    font-size: clamp(1.55rem, 2.6vw, 2.15rem);
+    letter-spacing: -0.025em;
+    line-height: 1.18;
+    text-transform: none;
+    margin-top: 2.6em;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--line);
   }
 
   .theme-regie .prose-cinema h2::before {
-    content: "";
-    display: block;
-    width: 6rem;
-    height: 16px;
-    margin-bottom: 1.1rem;
-    opacity: 0.85;
-    background:
-      linear-gradient(#fff, #fff) left center / 100% 2px no-repeat,
-      linear-gradient(#fff, #fff) right center / 2px 100% no-repeat;
+    display: none;
   }
 
   .theme-regie .prose-cinema h3 {
-    font-family: var(--font-title-text), "Bodoni Moda", Didot, Georgia, serif;
-    font-weight: 800;
-    font-size: clamp(1.45rem, 2.2vw, 1.8rem);
-    letter-spacing: 0;
-    word-spacing: 0.08em;
-    line-height: 1.05;
-    text-transform: uppercase;
-    -webkit-text-stroke: 0.014em currentColor;
+    font-family: var(--font-title), "Inter Tight", sans-serif;
+    font-weight: 600;
+    font-size: clamp(1.22rem, 1.8vw, 1.5rem);
+    letter-spacing: -0.015em;
+    word-spacing: normal;
+    line-height: 1.25;
+    text-transform: none;
+    -webkit-text-stroke: 0;
   }
 
   .theme-regie .prose-cinema h4 {
@@ -3085,7 +3107,7 @@
   /* Titre d'article : un cran moins serré que les titres de page, il se lit
      en entier et non comme un logo. */
   .theme-regie .article-title {
-    line-height: 0.98;
+    line-height: 1.1;
   }
 
   /* Fiches d'article : le titre prend la couleur d'accent au survol ou au

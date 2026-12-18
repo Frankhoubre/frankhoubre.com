@@ -4,7 +4,7 @@ date: "2026-04-21"
 dateModified: "2026-09-26"
 category: "business"
 excerpt: "Outbound, proof content, partnerships, and niches: a field method to fill your pipeline with clients who pay for serious production."
-thumbnail: "https://images.unsplash.com/photo-1522071820081-009f0129c71c"
+thumbnail: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=75"
 ---
 
 # How to Find Clients With AI Video (Acquisition With No Spam)
@@ -15,7 +15,7 @@ Finding clients means solving a distribution problem. You must choose who you se
 
 You are going to learn to build a target, a message, a proof portfolio, outbound and inbound channels, and agency partnerships. We will finish on the mistakes that make you look like a spam account.
 
-![Marketing team analyzing a funnel and video creatives for B2B client acquisition](https://images.unsplash.com/photo-1522071820081-009f0129c71c)
+![Marketing team analyzing a funnel and video creatives for B2B client acquisition](https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=75)
 
 ## Clarifying your target: three profiles that buy fast
 
@@ -183,7 +183,7 @@ Slow at the start, then it compounds.
 
 Long but cumulative.
 
-![Whiteboard with an acquisition funnel and outbound inbound channels for a video studio](https://images.unsplash.com/photo-1557804506-669a67965ba0)
+![Whiteboard with an acquisition funnel and outbound inbound channels for a video studio](https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1600&q=75)
 
 ## Ethics and reputation: do not burn your market
 

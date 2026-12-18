@@ -4,7 +4,7 @@ date: "2026-04-17"
 dateModified: "2026-04-23"
 category: "tutoriels"
 excerpt: "Masterclass pas à pas pour créer un storyboard IA complet, cohérent et prêt production, sans dérive visuelle ni plans inutilisables."
-thumbnail: "https://images.unsplash.com/photo-1497032205916-ac775f0649ae"
+thumbnail: "https://images.unsplash.com/photo-1497032205916-ac775f0649ae?auto=format&fit=crop&w=1600&q=75"
 ---
 
 # Générer un storyboard professionnel complet avec l'IA
@@ -13,7 +13,7 @@ Tu as un bon script. Tu ouvres ton outil image. Tu génères trente frames “ci
 
 Soyons clairs. Un storyboard professionnel est un document d’exécution. Il doit guider mise en scène, lumière, montage, et production. L’IA accélère la fabrication de cadres, mais elle n’apporte pas automatiquement une grammaire de plan. Cette grammaire, c’est toi qui la poses. Pour livrer ce document en PDF propre, notre [générateur de storyboard PDF](/outils/generateur-storyboard-pdf) assemble tes cases en quelques minutes.
 
-![Réalisateur et cheffe opératrice analysant une séquence storyboard sur écran de studio](https://images.unsplash.com/photo-1497032205916-ac775f0649ae)
+![Réalisateur et cheffe opératrice analysant une séquence storyboard sur écran de studio](https://images.unsplash.com/photo-1497032205916-ac775f0649ae?auto=format&fit=crop&w=1600&q=75)
 
 ## Les fondamentaux d'un storyboard IA qui tient en production
 
@@ -49,7 +49,7 @@ Ajoute des interdits explicites: pas de peau lissée, pas de netteté artificiel
 
 > 💡 **Frank's Cut:** crée un prompt squelette de scène, puis change une seule variable par plan. Tu localises les causes de dérive en quelques minutes au lieu de corriger au hasard.
 
-![Mur storyboard imprimé avec annotations de focales, durées et fonctions de plan](https://images.unsplash.com/photo-1478720568477-152d9b164e26)
+![Mur storyboard imprimé avec annotations de focales, durées et fonctions de plan](https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1600&q=75)
 
 ### Étape 3: annoter le storyboard comme un document de tournage
 
@@ -87,7 +87,7 @@ Je décortique ce point directement en vidéo sur ma chaîne Business Dynamite.
 
 [Voir l'explication en vidéo](https://www.youtube.com/watch?v=Jm_PEEWPTsY)
 
-![Équipe de production validant un storyboard annoté avant passage en prévisualisation](https://images.unsplash.com/photo-1533750516457-a7f992034fec)
+![Équipe de production validant un storyboard annoté avant passage en prévisualisation](https://images.unsplash.com/photo-1533750516457-a7f992034fec?auto=format&fit=crop&w=1600&q=75)
 
 ## Références externes qui valent ton temps
 

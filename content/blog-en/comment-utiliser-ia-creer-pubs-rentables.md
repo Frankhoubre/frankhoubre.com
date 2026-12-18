@@ -4,7 +4,7 @@ date: "2026-04-22"
 dateModified: "2026-04-23"
 category: "business"
 excerpt: "A creative and media method to produce AI ads that perform: angle, hooks, tests, budget and iterations."
-thumbnail: "https://images.unsplash.com/photo-1460925895917-afdab827c52f"
+thumbnail: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1600&q=75"
 ---
 
 # How to Use AI to Create Profitable Ads (Not Just Pretty Ones)
@@ -15,7 +15,7 @@ AI helps you produce faster, test more angles, and iterate without blowing up th
 
 This guide shows you how to build a profitability-oriented AI ads system: offer, hook, message, creative, tests, signal reading, and optimization loop.
 
-![Advertising analytics screen and conversion-oriented AI video creation timeline](https://images.unsplash.com/photo-1460925895917-afdab827c52f)
+![Advertising analytics screen and conversion-oriented AI video creation timeline](https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1600&q=75)
 
 ## What "profitable" really means
 
@@ -125,7 +125,7 @@ Same structure, differences on hook, proof, CTA.
 
 To accelerate the pure video generation block, you can lean on [our fast Pika text-to-video tutorial](/en/blog/pika-labs-tutoriel-generation-video-text-to-video-rapide) in the prototyping phases.
 
-![A/B ad variants edit with distinct hooks on a post-production screen](https://images.unsplash.com/photo-1498050108023-c5249f4df085)
+![A/B ad variants edit with distinct hooks on a post-production screen](https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1600&q=75)
 
 ## Table: creative mistakes that kill profitability
 

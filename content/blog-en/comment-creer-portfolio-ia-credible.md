@@ -133,7 +133,7 @@ Credible techniques:
 
 You do not need to be "less beautiful". You need to be "more believable".
 
-![Selection of consistent AI shots for a professional portfolio on a calibrated screen](https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d)
+![Selection of consistent AI shots for a professional portfolio on a calibrated screen](https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1600&q=75)
 
 ## Storyboard and pre-production: showing you think like a studio
 
@@ -224,7 +224,7 @@ Before: a vague message. After: an e-commerce page + a SaaS page.
 
 Before: few client projects. After: two documented internal cases + a clear process.
 
-![Printed moodboard and storyboard to present a studio portfolio approach](https://images.unsplash.com/photo-1522071820081-009f0129c71c)
+![Printed moodboard and storyboard to present a studio portfolio approach](https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=75)
 
 ## Measurement: how to know if your portfolio converts
 

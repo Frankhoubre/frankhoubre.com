@@ -4,7 +4,7 @@ date: "2026-04-21"
 dateModified: "2026-04-23"
 category: "business"
 excerpt: "Fourchettes, options, rush fees, et droits: comment construire un prix crédible pour une vidéo IA livrée comme un vrai projet agence."
-thumbnail: "https://images.unsplash.com/photo-1554224155-6726b3ff858f"
+thumbnail: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1600&q=75"
 ---
 
 # Combien facturer une vidéo IA professionnelle (grille de prix et pièges)
@@ -15,7 +15,7 @@ Facturer une vidéo IA professionnelle, c’est facturer une chaîne: brief, dir
 
 Dans cette masterclass pricing, tu vas apprendre une grille simple, des options qui augmentent la valeur perçue, et des clauses qui protègent ton temps. On reste sur du terrain: petites marques, scale-ups, agences partenaires, pas du fantasme “tarif Hollywood”. Pour estimer le coût réel d’un projet avant de poser ton prix, passe par notre [calculateur de budget de production IA](/outils/calculateur-budget-production-ia).
 
-![Tableur et contrat avec estimation de budget pour production vidéo IA professionnelle](https://images.unsplash.com/photo-1554224155-6726b3ff858f)
+![Tableur et contrat avec estimation de budget pour production vidéo IA professionnelle](https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1600&q=75)
 
 ## Ce que ton prix doit couvrir (au-delà des crédits outil)
 
@@ -155,7 +155,7 @@ Le besoin est cadence et tests. Le prix est un abonnement avec nombre de variati
 
 Le besoin est émotion vite. Le risque est “fake”. Le prix doit inclure étalo et son sérieux, sinon la vidéo ne passera pas le comité interne.
 
-![Révision de devis vidéo avec postes budgétaires et options de licence](https://images.unsplash.com/photo-1450101499163-c8848c66ca85)
+![Révision de devis vidéo avec postes budgétaires et options de licence](https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1600&q=75)
 
 ## Négociation: ce que tu peux céder sans te détruire
 
@@ -222,7 +222,7 @@ Je décortique ce point directement en vidéo sur ma chaîne Business Dynamite.
 
 [Voir l'explication en vidéo](https://www.youtube.com/watch?v=60RXHCo3d84)
 
-![Timeline post-production avec étapes de finition incluses dans un devis vidéo IA](https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d)
+![Timeline post-production avec étapes de finition incluses dans un devis vidéo IA](https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1600&q=75)
 
 ## FAQ
 

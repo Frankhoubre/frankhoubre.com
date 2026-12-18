@@ -12,7 +12,7 @@ You open your AI tool, you type an idea that is close to your heart, and in 20 s
 
 Here is the central point: AI does not write badly by nature. It simply amplifies your level of direction. If your framework is vague, it manufactures generic. If your framework is precise, it becomes a formidable co-author. This guide is built for complete beginners who want to write a real short film script with AI, with a set method, concrete parameters, robustness tests, and shootable decisions. You do not need to be a writer. You need to be a director, not a perfectionist at the start, but demanding at the end, with no exception.
 
-![Beginner screenwriter correcting an AI script in a realistic cinema studio](https://images.unsplash.com/photo-1485846234645-a62644f84728)
+![Beginner screenwriter correcting an AI script in a realistic cinema studio](https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1600&q=75)
 
 ## The concepts that change everything before writing a scene
 
@@ -68,7 +68,7 @@ Then add sensory micro-indications in the actions: the sound of a neon, a held b
 
 > 💡 **Frank's Cut:** when a dialogue sounds fake, first replace it with an action. If the scene holds without the sentence, delete the sentence for good.
 
-![Storyboard of narrative beats with conflict annotations and emotional shifts](https://images.unsplash.com/photo-1516035069371-29a1b244cc32)
+![Storyboard of narrative beats with conflict annotations and emotional shifts](https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1600&q=75)
 
 ### Step 4: real scenarios to train your level fast
 
@@ -112,7 +112,7 @@ Problem 7: **uniform tone** between all the characters. Fix: rewrite each scene 
 
 Problem 8: **dependence on AI for the structure** with no human validation. Fix: impose a twelve-hour break between the AI version and the re-read. Your brain spots the generic better when you come back fresh.
 
-![Minimalist film set with a cinema camera and imperfect natural light](https://images.unsplash.com/photo-1505685296765-3a2736de412f)
+![Minimalist film set with a cinema camera and imperfect natural light](https://images.unsplash.com/photo-1505685296765-3a2736de412f?auto=format&fit=crop&w=1600&q=75)
 
 If you are starting from an existing book rather than an original idea, the work upstream changes: you check the rights before writing, then you compress. That is the subject of the guide on [adapting a book into an AI film](/en/blog/adapter-livre-film-ia-methode-droits).
 

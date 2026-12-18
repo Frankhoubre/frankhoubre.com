@@ -4,7 +4,7 @@ date: "2026-04-21"
 dateModified: "2026-09-26"
 category: "business"
 excerpt: "Outbound, contenus preuve, partenariats, et niches: une méthode terrain pour remplir ton pipeline avec des clients qui paient une production sérieuse."
-thumbnail: "https://images.unsplash.com/photo-1522071820081-009f0129c71c"
+thumbnail: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=75"
 ---
 
 # Comment trouver des clients avec la vidéo IA (acquisition sans spam)
@@ -15,7 +15,7 @@ Trouver des clients, c’est résoudre un problème de distribution. Tu dois cho
 
 Tu vas apprendre à construire une cible, un message, un portfolio preuve, des canaux outbound et inbound, et des partenariats agences. On finira sur les erreurs qui te font passer pour un compte spam. Au moment de chiffrer ta première offre, appuie-toi sur notre [calculateur de budget de production IA](/outils/calculateur-budget-production-ia).
 
-![Équipe marketing analysant un funnel et des créations vidéo pour acquisition client B2B](https://images.unsplash.com/photo-1522071820081-009f0129c71c)
+![Équipe marketing analysant un funnel et des créations vidéo pour acquisition client B2B](https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=75)
 
 ## Clarifier ta cible: trois profils qui achètent vite
 
@@ -183,7 +183,7 @@ Lent au début, puis effet levier.
 
 Long mais cumulatif.
 
-![Tableau blanc avec funnel acquisition et canaux outbound inbound pour studio vidéo](https://images.unsplash.com/photo-1557804506-669a67965ba0)
+![Tableau blanc avec funnel acquisition et canaux outbound inbound pour studio vidéo](https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1600&q=75)
 
 ## Éthique et réputation: ne brûle pas ton marché
 

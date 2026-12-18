@@ -105,7 +105,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       publishedTime: publishedIso(post.frontmatter),
       modifiedTime: modifiedIso(post.frontmatter),
       ...(ogImage
-        ? { images: [{ path: ogImage, ...ogImageSize(thumb) }] }
+        ? { images: [{ path: ogImage, alt: post.frontmatter.title, ...ogImageSize(thumb) }] }
         : {}),
     },
     twitter: {

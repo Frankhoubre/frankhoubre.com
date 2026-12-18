@@ -35,11 +35,13 @@ export default function GlobalNotFound() {
           <div className="grid-12 items-end gap-y-10 py-16">
             <div className="col-span-12 lg:col-span-8">
               <p className="display text-[clamp(6rem,24vw,20rem)] leading-[0.85] text-cream/10">404</p>
-              <h1 className="h-section -mt-4 text-cream">Page introuvable.</h1>
+              <h1 className="h-section -mt-4 text-cream">Page introuvable · Page not found.</h1>
               <p className="mt-6 max-w-xl text-[15px] leading-relaxed text-fog">
-                L’adresse demandée n’existe pas ou a été déplacée. Les anciennes URL WordPress sont
-                redirigées automatiquement ; si vous arrivez ici, le contenu a probablement été fusionné
-                dans un article plus complet.
+                L’adresse demandée n’existe pas ou a été déplacée. Les anciennes URL sont
+                redirigées automatiquement ; retrouvez les guides et outils ci-contre.
+              </p>
+              <p className="mt-3 max-w-xl text-[14px] leading-relaxed text-fog/80" lang="en">
+                This page does not exist or has moved. Browse the English homepage or blog from the links on the right.
               </p>
             </div>
             <nav aria-label="Pages utiles" className="col-span-12 lg:col-span-4">

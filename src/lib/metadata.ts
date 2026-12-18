@@ -86,7 +86,10 @@ export function buildGraphJsonLd(...nodes: object[]) {
   };
 }
 
-function resolveOgImages(images?: OgImageInput[]) {
+function resolveOgImages(images: OgImageInput[] | undefined, isEn: boolean) {
+  const defaultAlt = isEn
+    ? "Frank Houbre, AI filmmaker and AI trainer"
+    : DEFAULT_OG_IMAGE.alt;
   const source = images?.length
     ? images
     : [
@@ -94,7 +97,7 @@ function resolveOgImages(images?: OgImageInput[]) {
           path: DEFAULT_OG_IMAGE.path,
           width: DEFAULT_OG_IMAGE.width,
           height: DEFAULT_OG_IMAGE.height,
-          alt: DEFAULT_OG_IMAGE.alt,
+          alt: defaultAlt,
         },
       ];
 
@@ -102,7 +105,7 @@ function resolveOgImages(images?: OgImageInput[]) {
     url: absoluteUrl(img.path),
     width: img.width ?? DEFAULT_OG_IMAGE.width,
     height: img.height ?? DEFAULT_OG_IMAGE.height,
-    alt: img.alt ?? DEFAULT_OG_IMAGE.alt,
+    alt: img.alt ?? defaultAlt,
   }));
 }
 
@@ -111,7 +114,7 @@ export function buildPageMetadata(opts: BuildPageMetadataOptions): Metadata {
   const isEn = opts.path === "/en" || opts.path.startsWith("/en/");
   const ogTitle = opts.openGraph?.title ?? `${opts.title} | ${siteName}`;
   const ogDescription = opts.openGraph?.description ?? opts.description;
-  const ogImages = resolveOgImages(opts.openGraph?.images);
+  const ogImages = resolveOgImages(opts.openGraph?.images, isEn);
   const twitterCard = opts.twitter?.card ?? "summary_large_image";
   const twitterTitle = opts.twitter?.title ?? ogTitle;
   const twitterDescription = opts.twitter?.description ?? opts.description;

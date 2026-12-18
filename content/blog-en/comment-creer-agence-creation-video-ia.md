@@ -4,7 +4,7 @@ date: "2026-04-22"
 dateModified: "2026-04-23"
 category: "business"
 excerpt: "Positioning, offers, process, staffing and profitability: the field guide to build a credible and scalable AI video agency."
-thumbnail: "https://images.unsplash.com/photo-1552664730-d307ca884978"
+thumbnail: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1600&q=75"
 ---
 
 # How to Build an AI Video Creation Agency (Without Operational Chaos)
@@ -15,7 +15,7 @@ Building an AI video creation agency in 2026 is not about stacking tools. It is 
 
 This guide is a field version, designed for the ambitious beginner. No "million in 30 days" dream. We talk acquisition, production, finance, team, QA, legal, and moving upmarket.
 
-![Creative team building an AI video production pipeline in a strategic meeting](https://images.unsplash.com/photo-1552664730-d307ca884978)
+![Creative team building an AI video production pipeline in a strategic meeting](https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1600&q=75)
 
 ## The real role of an AI video agency
 
@@ -98,7 +98,7 @@ Rhythm, grading, sound, multi-format exports.
 
 A fixed checklist before sending to the client.
 
-![Production manager controlling milestones, naming and video quality review](https://images.unsplash.com/photo-1454165804606-c3d57bc86b40)
+![Production manager controlling milestones, naming and video quality review](https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1600&q=75)
 
 ## Agency organization table: minimum viable roles
 
@@ -209,7 +209,7 @@ Often, the effective order is:
 
 Avoid recruiting too early on "visionary" profiles. First recruit on operational reliability.
 
-![Recruitment session of a micro video agency with a schedule and workflows](https://images.unsplash.com/photo-1521737604893-d14cc237f11d)
+![Recruitment session of a micro video agency with a schedule and workflows](https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1600&q=75)
 
 ## Agency KPIs: what you must measure each week
 

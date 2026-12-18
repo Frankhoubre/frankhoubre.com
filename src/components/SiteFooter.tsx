@@ -24,7 +24,9 @@ export function SiteFooter() {
     { label: dict.footer.privacy, href: "/politique-confidentialite" },
   ];
 
-  const ctaLabel = locale === "en" ? "Get the free training" : "Recevoir la formation gratuite";
+  const ctaHref = locale === "en" ? "/en/viral-ai-videos" : FORMATION_PROMO_URL;
+  const ctaLabel = locale === "en" ? "Viral AI Videos Playbook" : "Recevoir la formation gratuite";
+  const ctaSub = locale === "en" ? "Full English guide" : "3 vidéos, 24 min";
   const ctaKicker = locale === "en" ? "Next step" : "Prochaine étape";
 
   return (
@@ -93,10 +95,10 @@ export function SiteFooter() {
                   </span>
                 </a>
               ) : (
-                <Link href={FORMATION_PROMO_URL} className="group mt-4 block no-underline">
+                <Link href={ctaHref} className="group mt-4 block no-underline">
                   <span className="h-item block text-cream">{ctaLabel}</span>
                   <span className="mt-3 inline-flex items-center gap-2 text-fog transition-colors duration-200 group-hover:text-cream">
-                    <span className="meta">{locale === "en" ? "3 videos, 24 min" : "3 vidéos, 24 min"}</span>
+                    <span className="meta">{ctaSub}</span>
                     <Arrow />
                   </span>
                 </Link>

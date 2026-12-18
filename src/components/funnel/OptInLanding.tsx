@@ -61,25 +61,24 @@ export function OptInLanding({
       <FunnelBeacon event="optin_view" />
       <RevealObserver />
 
-      {/* Accroche, promesse, formulaire : tout tient dans le premier écran. */}
+      {/* Accroche, promesse, formulaire : compact sur mobile pour montrer l'email au-dessus de la ligne de flottaison. */}
       <CineHero base={homeHeroImages.base} reveal={homeHeroImages.reveal}>
-        <div className="container-x grid flex-1 gap-10 pb-12 pt-12 sm:pt-16 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:gap-16 lg:pb-16 lg:pt-16">
+        <div className="container-x grid flex-1 gap-6 pb-10 pt-6 sm:pt-12 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:gap-16 lg:pb-16 lg:pt-16">
           <div className="min-w-0">
-            <p className="meta meta-strong reveal">
+            <p className="meta meta-strong">
               formation offerte · 3 vidéos · {totalLabel} · sans carte bancaire
             </p>
             <h1
               id="hero-title"
-              className="reveal mt-6 text-[clamp(2.3rem,5.2vw,4.75rem)] leading-[0.98] text-cream"
-              data-delay="0.1"
+              className="mt-4 text-[clamp(1.85rem,5.2vw,4rem)] leading-[1.06] text-cream sm:mt-6"
             >
               {hero.title} <span className="or">{hero.titleEnd}</span>
             </h1>
-            <p className="lede reveal mt-8 max-w-xl" data-delay="0.2">
+            <p className="lede mt-4 max-w-xl sm:mt-6">
               {hero.lede}
             </p>
-            <p className="reveal mt-8 flex max-w-xl items-center gap-4 text-[15px] leading-snug text-stone" data-delay="0.3">
-              <span className="num text-[2.6rem]">{FUNNEL_AWARDS.length}</span>
+            <p className="mt-5 hidden max-w-xl items-center gap-4 text-[15px] leading-snug text-stone sm:flex sm:mt-8">
+              <span className="num text-[2.4rem]">{FUNNEL_AWARDS.length}</span>
               <span>
                 <span className="block font-semibold text-cream">festivals internationaux</span>
                 <span className="text-fog">{hero.proof}</span>
@@ -89,14 +88,13 @@ export function OptInLanding({
 
           <div
             id={FORM_ID}
-            className="carte-noir reveal min-w-0 scroll-mt-6 p-5 backdrop-blur-md sm:p-7"
-            data-delay="0.25"
+            className="carte-noir min-w-0 scroll-mt-6 p-5 backdrop-blur-md sm:p-7"
           >
             <p className="meta meta-strong">où envoyer vos accès ?</p>
-            <p className="h-block mt-3 text-cream">
+            <p className="h-block mt-2.5 text-cream">
               recevez les 3 vidéos, <span className="or">commencez la première</span> tout de suite.
             </p>
-            <div className="mt-6">
+            <div className="mt-5">
               <OptInForm />
             </div>
           </div>

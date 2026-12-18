@@ -2,7 +2,7 @@ import type { NextRequest } from "next/server";
 import { detectAiEngine } from "@/lib/ai-traffic";
 
 const BOT_UA =
-  /bot|crawl|spider|slurp|headless|lighthouse|pagespeed|preview|facebookexternalhit|embedly|quora|pinterest|vkshare|whatsapp|telegram|curl|wget|python-requests|httpclient/i;
+  /bot|crawl|spider|slurp|headless|lighthouse|pagespeed|inspectiontool|google-read-aloud|mediapartners|iframely|preview|facebookexternalhit|embedly|quora|pinterest|vkshare|whatsapp|telegram|curl|wget|python-requests|httpclient/i;
 
 export function looksLikeBot(userAgent: string | null): boolean {
   if (!userAgent) return true;

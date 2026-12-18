@@ -93,18 +93,12 @@ const linkGroups: LinkGroup[] = [
   {
     title: "Podcast - Génération IA",
     links: [
-      {
-        label: "Apple Podcasts",
-        href: "https://podcasts.apple.com/fr/podcast/g%C3%A9n%C3%A9ration-ia/id1860623296",
-        external: true,
-      },
       { label: "Spotify", href: "https://open.spotify.com/show/5o77sq1qCLUagS4p904zPT", external: true },
       {
         label: "Amazon Music",
         href: "https://music.amazon.com/podcasts/17e9bf14-6a59-4e63-84b6-51b032cd6fbe/g%C3%A9n%C3%A9ration-ia",
         external: true,
       },
-      { label: "Deezer", href: "https://www.deezer.com/fr/show/1002441922", external: true },
     ],
   },
   {

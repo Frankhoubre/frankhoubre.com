@@ -12,7 +12,7 @@ Tu ouvres ton outil IA, tu tapes une idée qui te tient au coeur, et en 20 secon
 
 Voici le point central : l’IA n’écrit pas mal par nature. Elle amplifie simplement ton niveau de direction. Si ton cadre est vague, elle fabrique du générique. Si ton cadre est précis, elle devient une co-autrice redoutable. Ce guide est construit pour les débutants complets qui veulent écrire un vrai scénario de court-métrage avec l’IA, avec une méthode de plateau, des paramètres concrets, des tests de solidité, et des décisions tournables. Tu n’as pas besoin d’être écrivain. Tu as besoin d’être directeur, pas perfectionniste au départ, mais exigeant à la fin, sans exception.
 
-![Scénariste débutant corrigeant un script IA dans un studio cinéma réaliste](https://images.unsplash.com/photo-1485846234645-a62644f84728)
+![Scénariste débutant corrigeant un script IA dans un studio cinéma réaliste](https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1600&q=75)
 
 ## Les concepts qui changent tout avant d'écrire une scène
 
@@ -68,7 +68,7 @@ Puis ajoute des micro-indications sensorielles dans les actions: son de néon, s
 
 > 💡 **Frank's Cut:** quand un dialogue sonne faux, remplace-le d’abord par une action. Si la scène tient sans la phrase, supprime définitivement la phrase.
 
-![Storyboard de beats narratifs avec annotations de conflit et bascules émotionnelles](https://images.unsplash.com/photo-1516035069371-29a1b244cc32)
+![Storyboard de beats narratifs avec annotations de conflit et bascules émotionnelles](https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1600&q=75)
 
 ### Étape 4: scénarios réels pour entraîner ton niveau rapidement
 
@@ -116,7 +116,7 @@ Je décortique ce point directement en vidéo sur ma chaîne Business Dynamite.
 
 [Voir l'explication en vidéo](https://www.youtube.com/watch?v=Jm_PEEWPTsY)
 
-![Plateau de tournage minimaliste avec caméra cinéma et lumière naturelle imparfaite](https://images.unsplash.com/photo-1505685296765-3a2736de412f)
+![Plateau de tournage minimaliste avec caméra cinéma et lumière naturelle imparfaite](https://images.unsplash.com/photo-1505685296765-3a2736de412f?auto=format&fit=crop&w=1600&q=75)
 
 Si ton point de départ est un livre existant plutôt qu'une idée originale, le travail en amont change : il faut vérifier les droits avant d'écrire, puis condenser. C'est le sujet du guide sur [comment adapter un livre en film IA](/blog/adapter-livre-film-ia-methode-droits).
 

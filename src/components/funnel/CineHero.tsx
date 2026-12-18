@@ -24,7 +24,7 @@ export function CineHero({ base, reveal, children, size = "full" }: Props) {
       aria-label="Introduction"
     >
       <div className="layer kenburns" aria-hidden={Boolean(reveal)}>
-        <Image src={base.src} alt={base.alt} fill priority sizes="100vw" />
+        <Image src={base.src} alt={base.alt} fill priority fetchPriority="high" sizes="100vw" />
       </div>
       {reveal ? (
         <div id={REVEAL_ID} className="hero-reveal" style={{ zIndex: 2 }}>

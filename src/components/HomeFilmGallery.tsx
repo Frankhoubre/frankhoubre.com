@@ -41,6 +41,7 @@ export function HomeFilmGallery({
           alt={index < row.length ? image.alt : ""}
           width={320}
           height={176}
+          sizes="(max-width: 640px) 200px, 288px"
           loading="lazy"
           className="h-full w-full object-cover"
         />

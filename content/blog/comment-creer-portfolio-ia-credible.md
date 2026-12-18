@@ -133,7 +133,7 @@ Techniques crédibles:
 
 Tu n'as pas besoin d'être "moins beau". Tu as besoin d'être "plus croyable".
 
-![Sélection de plans IA cohérents pour portfolio professionnel sur écran calibré](https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d)
+![Sélection de plans IA cohérents pour portfolio professionnel sur écran calibré](https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1600&q=75)
 
 ## Storyboard et préproduction: montrer que tu penses comme un studio
 
@@ -224,7 +224,7 @@ Avant: message flou. Après: page e-commerce + page SaaS.
 
 Avant: peu de projets clients. Après: deux cas internes documentés + process clair.
 
-![Moodboard et storyboard imprimés pour présenter une démarche portfolio studio](https://images.unsplash.com/photo-1522071820081-009f0129c71c)
+![Moodboard et storyboard imprimés pour présenter une démarche portfolio studio](https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=75)
 
 ## Mesure: comment savoir si ton portfolio convertit
 

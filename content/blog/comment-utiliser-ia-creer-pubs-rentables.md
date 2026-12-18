@@ -4,7 +4,7 @@ date: "2026-04-22"
 dateModified: "2026-04-23"
 category: "business"
 excerpt: "Méthode créative et media pour produire des publicités IA qui performent: angle, hooks, tests, budget et itérations."
-thumbnail: "https://images.unsplash.com/photo-1460925895917-afdab827c52f"
+thumbnail: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1600&q=75"
 ---
 
 # Comment utiliser l'IA pour créer des pubs rentables (et pas juste jolies)
@@ -15,7 +15,7 @@ L'IA t'aide à produire plus vite, tester plus d'angles, et itérer sans explose
 
 Ce guide te montre comment construire un système ads IA orienté rentabilité: offre, hook, message, créa, tests, lecture des signaux, et boucle d'optimisation.
 
-![Écran analytics publicitaire et timeline de création vidéo IA orientée conversion](https://images.unsplash.com/photo-1460925895917-afdab827c52f)
+![Écran analytics publicitaire et timeline de création vidéo IA orientée conversion](https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1600&q=75)
 
 ## Ce que "rentable" veut dire vraiment
 
@@ -125,7 +125,7 @@ Même structure, différences sur hook, preuve, CTA.
 
 Pour accélérer le bloc génération vidéo pur, tu peux t'appuyer sur [notre tutoriel Pika text-to-video rapide](/blog/pika-labs-tutoriel-generation-video-text-to-video-rapide) dans les phases de prototypage.
 
-![Montage de variantes publicitaires A/B avec hooks distincts sur écran de postproduction](https://images.unsplash.com/photo-1498050108023-c5249f4df085)
+![Montage de variantes publicitaires A/B avec hooks distincts sur écran de postproduction](https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1600&q=75)
 
 ## Tableau: erreurs créatives qui tuent la rentabilité
 

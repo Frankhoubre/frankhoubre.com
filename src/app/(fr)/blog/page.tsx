@@ -29,14 +29,8 @@ export const metadata: Metadata = buildPageMetadata({
   },
 });
 
-type PageProps = {
-  searchParams: Promise<{ q?: string }>;
-};
-
-export default async function BlogIndexPage({ searchParams }: PageProps) {
+export default function BlogIndexPage() {
   const posts = getAllPosts();
-  const { q } = await searchParams;
-  const initialSearch = typeof q === "string" ? q : "";
   const archivePages = Math.max(1, Math.ceil(posts.length / POSTS_PER_ARCHIVE_PAGE));
 
   const blogJsonLd = buildGraphJsonLd(
@@ -101,7 +95,6 @@ export default async function BlogIndexPage({ searchParams }: PageProps) {
           posts={posts.slice(0, POSTS_PER_PAGE).map(toPostSummary)}
           total={posts.length}
           gridLayout
-          initialSearch={initialSearch}
         />
 
         {/* Archives statiques : la liste ci-dessus est un composant client qui ne

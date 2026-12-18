@@ -1,5 +1,6 @@
 "use client";
 
+import { useMemo } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { localeFromPathname, localizedHref, type Locale } from "@/lib/i18n";
@@ -10,12 +11,22 @@ const ITEMS: { code: Locale; label: string }[] = [
 ];
 
 /**
- * Bascule de langue FR / EN : deux libellés en capitales séparés d'une
- * barre, l'actif en blanc chaud, l'autre en brume.
+ * Bascule de langue FR / EN : relie directement les pages et articles jumeaux
+ * quand la version traduite existe.
  */
-export function LanguageSwitcher({ onNavigate }: { onNavigate?: () => void }) {
+export function LanguageSwitcher({
+  onNavigate,
+  enBlogSlugs,
+}: {
+  onNavigate?: () => void;
+  enBlogSlugs?: readonly string[];
+}) {
   const pathname = usePathname();
   const current = localeFromPathname(pathname);
+  const slugSet = useMemo(
+    () => (enBlogSlugs ? new Set(enBlogSlugs) : undefined),
+    [enBlogSlugs],
+  );
 
   return (
     <div
@@ -34,7 +45,7 @@ export function LanguageSwitcher({ onNavigate }: { onNavigate?: () => void }) {
               </span>
             ) : (
               <Link
-                href={localizedHref(pathname, item.code)}
+                href={localizedHref(pathname, item.code, slugSet)}
                 onClick={onNavigate}
                 className="line-link tap tap-w text-fog hover:text-cream"
                 hrefLang={item.code}

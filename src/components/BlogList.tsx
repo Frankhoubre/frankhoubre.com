@@ -79,7 +79,17 @@ export function BlogList({
 
   useEffect(() => {
     setSearch(initialSearch);
-    if (initialSearch.trim()) loadIndex();
+    if (initialSearch.trim()) {
+      loadIndex();
+      return;
+    }
+    if (typeof window !== "undefined") {
+      const q = new URLSearchParams(window.location.search).get("q");
+      if (q && q.trim()) {
+        setSearch(q);
+        loadIndex();
+      }
+    }
   }, [initialSearch, loadIndex]);
 
   // Tant que rien n'a été filtré, la première page vient du HTML serveur.

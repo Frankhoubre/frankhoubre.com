@@ -4,7 +4,7 @@ date: "2026-04-22"
 dateModified: "2026-04-23"
 category: "business"
 excerpt: "Positionnement, pitch, droits, portfolio et process client: la méthode pour monétiser des visuels IA auprès de marques exigeantes."
-thumbnail: "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a"
+thumbnail: "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1600&q=75"
 ---
 
 # Comment vendre des visuels IA à des marques (sans être perçu low-cost)
@@ -15,7 +15,7 @@ Vendre des visuels IA à des marques, c'est vendre une direction artistique maî
 
 Ce guide te donne un protocole concret: niche, portfolio, offre, pricing, droits, gestion client et expansion vers des collaborations durables.
 
-![Directrice de marque évaluant des visuels IA sur moodboard produit](https://images.unsplash.com/photo-1520607162513-77705c0f0d4a)
+![Directrice de marque évaluant des visuels IA sur moodboard produit](https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1600&q=75)
 
 ## Ce qu'une marque achète vraiment
 
@@ -219,7 +219,7 @@ C'est:
 
 Une image impressionnante seule peut paraître fausse en série. La marque juge l'ensemble.
 
-![Étalonnage et retouche de visuels IA pour cohérence de campagne de marque](https://images.unsplash.com/photo-1492724441997-5dc865305da7)
+![Étalonnage et retouche de visuels IA pour cohérence de campagne de marque](https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=1600&q=75)
 
 ## Erreurs qui te font perdre des marques
 
@@ -498,7 +498,7 @@ Je décortique ce point directement en vidéo sur ma chaîne Business Dynamite.
 
 [Voir l'explication en vidéo](https://www.youtube.com/watch?v=60RXHCo3d84)
 
-![Présentation client de pack visuels IA avec déclinaisons campagne et guidelines](https://images.unsplash.com/photo-1553877522-43269d4ea984)
+![Présentation client de pack visuels IA avec déclinaisons campagne et guidelines](https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1600&q=75)
 
 ## FAQ
 

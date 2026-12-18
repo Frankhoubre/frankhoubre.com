@@ -4,7 +4,7 @@ date: "2026-04-22"
 dateModified: "2026-09-12"
 category: "business"
 excerpt: "Positionnement, offres, process, staffing et rentabilité: le guide terrain pour bâtir une agence vidéo IA crédible et scalable."
-thumbnail: "https://images.unsplash.com/photo-1552664730-d307ca884978"
+thumbnail: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1600&q=75"
 ---
 
 # Comment créer une agence de création vidéo IA (sans chaos opérationnel)
@@ -15,7 +15,7 @@ Créer une agence de création vidéo IA en 2026 ne consiste pas à empiler des 
 
 Ce guide est une version terrain, pensée pour débutant ambitieux. Pas de rêve "million en 30 jours". On parle acquisition, production, finance, équipe, QA, juridique, et montée en gamme.
 
-![Équipe créative construisant un pipeline de production vidéo IA en réunion stratégique](https://images.unsplash.com/photo-1552664730-d307ca884978)
+![Équipe créative construisant un pipeline de production vidéo IA en réunion stratégique](https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1600&q=75)
 
 ## Le rôle réel d'une agence vidéo IA
 
@@ -98,7 +98,7 @@ Rythme, étalo, son, exports multi-formats.
 
 Checklist fixe avant envoi client.
 
-![Responsable de production contrôlant jalons, naming et revue qualité vidéo](https://images.unsplash.com/photo-1454165804606-c3d57bc86b40)
+![Responsable de production contrôlant jalons, naming et revue qualité vidéo](https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1600&q=75)
 
 ## Tableau d'organisation agence: rôles minimum viables
 
@@ -211,7 +211,7 @@ Souvent, l'ordre efficace est:
 
 Évite de recruter trop tôt sur des profils "visionnaires". Recrute d'abord sur la fiabilité opérationnelle.
 
-![Session de recrutement d'une micro-agence vidéo avec planning et workflows](https://images.unsplash.com/photo-1521737604893-d14cc237f11d)
+![Session de recrutement d'une micro-agence vidéo avec planning et workflows](https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1600&q=75)
 
 ## KPI agence: ce que tu dois mesurer chaque semaine
 
