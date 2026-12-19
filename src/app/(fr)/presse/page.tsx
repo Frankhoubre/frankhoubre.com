@@ -122,6 +122,7 @@ const filmography: readonly FilmEntry[] = [
     siteUrl: "https://voidborn.fr/",
     tmdbUrl: "https://www.themoviedb.org/tv/307906-voidborn",
     thetvdbUrl: "https://thetvdb.com/series/voidborn",
+    imdbUrl: "https://www.imdb.com/title/tt39131154/",
   },
 ];
 
