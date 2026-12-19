@@ -12,6 +12,7 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "next typegen && tsc --noEmit",
+    "test": "node --test scripts/*.test.mjs",
     "sync:main": "bash scripts/safe-sync.sh main origin"
   },
   "dependencies": {
