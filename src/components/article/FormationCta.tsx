@@ -61,10 +61,10 @@ export function FormationCta({ locale = "fr", placement, className = "" }: Props
   );
 }
 
-/** Carte latérale compacte sous le sommaire (articles FR). */
+/** Carte latérale compacte au-dessus du sommaire (articles FR). */
 export function FormationSidebarCard() {
   return (
-    <aside className="carte-noir mt-6 p-5" aria-label="Formation vidéo IA gratuite">
+    <aside className="carte-noir mb-6 p-5" aria-label="Formation vidéo IA gratuite">
       <p className="meta meta-strong">Méthode offerte · 3 vidéos</p>
       <p className="mt-2.5 text-sm font-medium leading-snug text-cream">
         De l’idée écrite au film IA crédible.
@@ -77,6 +77,16 @@ export function FormationSidebarCard() {
           <span>Recevoir la méthode</span>
           <Arrow />
         </Link>
+      </p>
+      <p className="mt-3 text-center">
+        <a
+          href="https://formations.frankhoubre.com/catalogue?utm_source=frankhoubre&utm_medium=sidebar"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-xs text-stone underline decoration-line-strong underline-offset-4 transition hover:text-cream"
+        >
+          Voir le catalogue & packs →
+        </a>
       </p>
     </aside>
   );
@@ -94,7 +104,7 @@ export function EnStudioToolsCta({ slug, compact = false }: { slug: string; comp
 
   if (compact) {
     return (
-      <aside className="carte-noir mt-6 p-5" aria-label="AI Studio tools">
+      <aside className="carte-noir mb-6 p-5" aria-label="AI Studio tools">
         <p className="meta meta-strong">Studio tools · English</p>
         <p className="mt-2.5 text-sm font-medium leading-snug text-cream">
           Run the workflow yourself.

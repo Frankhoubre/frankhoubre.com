@@ -343,8 +343,8 @@ export default async function BlogArticlePage({ params }: Props) {
 
           <div className="mt-12 hidden xl:col-start-3 xl:mt-0 xl:block xl:justify-self-start">
             <div className="sticky top-28">
-              <ArticleToc items={toc} />
               <FormationSidebarCard />
+              <ArticleToc items={toc} />
               <ArticleSidebarSearch posts={sidebarPosts} currentSlug={slug} />
             </div>
           </div>

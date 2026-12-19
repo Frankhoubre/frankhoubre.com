@@ -24,7 +24,7 @@ export const revalidate = 3600;
 
 const enTitle = `${siteName} | AI Filmmaker, AI Trainer & Creative Director`;
 const enDescription =
-  "Frank Houbre teaches creators how to make AI images, videos and films that actually look cinematic. Tutorials, workflows and analysis, minus the plastic AI look.";
+  "Frank Houbre teaches creators how to make cinematic AI images, videos and films. Tutorials, real workflows and honest tool analysis.";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "AI filmmaking, image & video, done with a cinematic standard",
@@ -152,6 +152,67 @@ export default function EnHomePage() {
         secondary={{ label: "Read the blog", href: "/en/blog" }}
         image={{ src: homeHeroImages.portrait.src, alt: "Frank Houbre, AI filmmaker, smiling in his control room, microphone in hand, reaching out to the camera" }}
       />
+
+      {/* Studio Products & Training */}
+      <section className="section border-b border-line" aria-labelledby="studio-offers-en">
+        <div className="container-x">
+          <p className="meta"><span className="meta-strong">01B</span> &nbsp;/&nbsp; Studio products &amp; training</p>
+          <h2 id="studio-offers-en" className="h-section mt-4">
+            tools built for <span className="or">AI filmmakers.</span>
+          </h2>
+          <div className="mt-10 grid gap-5 md:grid-cols-3">
+            <article className="carte-noir flex flex-col p-6 sm:p-7">
+              <p className="meta meta-strong">Multi-model canvas</p>
+              <h3 className="h-item mt-4 text-cream">Imaginode</h3>
+              <p className="mt-3 flex-1 text-sm leading-relaxed text-fog">
+                Generate and compare top image, video and voice AI models on one node canvas with clear credit pricing.
+              </p>
+              <div className="mt-6">
+                <a
+                  href="https://imaginode.ai/go/bl-home-a/frankhoubre-en-home"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-primary w-full justify-center"
+                >
+                  <span>Try Imaginode</span>
+                  <span aria-hidden>→</span>
+                </a>
+              </div>
+            </article>
+            <article className="carte-noir flex flex-col p-6 sm:p-7">
+              <p className="meta meta-strong">Script to storyboard</p>
+              <h3 className="h-item mt-4 text-cream">ScreenWeaver</h3>
+              <p className="mt-3 flex-1 text-sm leading-relaxed text-fog">
+                Turn your script into shot lists, consistent characters and ready-to-render AI film scenes.
+              </p>
+              <div className="mt-6">
+                <a
+                  href="https://www.screenweaver.ai/go/bl-home-a/frankhoubre-en-home"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn w-full justify-center"
+                >
+                  <span>Explore ScreenWeaver</span>
+                  <span aria-hidden>→</span>
+                </a>
+              </div>
+            </article>
+            <article className="carte-noir flex flex-col p-6 sm:p-7">
+              <p className="meta meta-strong">English resource</p>
+              <h3 className="h-item mt-4 text-cream">Viral AI Videos</h3>
+              <p className="mt-3 flex-1 text-sm leading-relaxed text-fog">
+                Step-by-step creative frameworks and real examples for producing short-form AI videos that hold attention.
+              </p>
+              <div className="mt-6">
+                <Link href="/en/viral-ai-videos" className="btn w-full justify-center">
+                  <span>Open Viral AI Videos</span>
+                  <span aria-hidden>→</span>
+                </Link>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
 
       {/* 02 · The approach */}
       <section className="section" aria-labelledby="approach">

@@ -253,8 +253,8 @@ export default async function EnBlogArticlePage({ params }: Props) {
 
           <div className="mt-12 hidden xl:col-start-3 xl:mt-0 xl:block xl:justify-self-start">
             <div className="sticky top-28">
-              <ArticleToc items={toc} label={ARTICLE_LABELS.en.toc} />
               <EnStudioToolsCta slug={slug} compact />
+              <ArticleToc items={toc} label={ARTICLE_LABELS.en.toc} />
             </div>
           </div>
         </div>

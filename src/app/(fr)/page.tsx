@@ -327,6 +327,78 @@ export default function HomePage() {
         </section>
       ) : null}
 
+      {/* 01B · Nos offres & studios */}
+      <section className="section border-b border-line" aria-labelledby="offres-studio">
+        <div className="container-x">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <p className="meta"><span className="meta-strong">01B</span> &nbsp;/&nbsp; Nos offres &amp; studios</p>
+              <h2 id="offres-studio" className="h-section mt-4">
+                passer de l’inspiration <span className="or">à la production.</span>
+              </h2>
+            </div>
+          </div>
+          <div className="mt-10 grid gap-5 md:grid-cols-3">
+            <article className="carte-noir flex flex-col p-6 sm:p-7">
+              <p className="meta meta-strong">Gratuit · 3 vidéos · 24 min</p>
+              <h3 className="h-item mt-4 text-cream">Formation vidéo IA gratuite</h3>
+              <p className="mt-3 flex-1 text-sm leading-relaxed text-fog">
+                Poser votre idée en une phrase, valider votre storyboard et voir le vrai montage de Lost Garden.
+              </p>
+              <div className="mt-6">
+                <Cta href={FORMATION_PROMO_URL} className="w-full justify-center">
+                  Recevoir la méthode
+                </Cta>
+              </div>
+            </article>
+            <article className="carte-noir flex flex-col border-amber/35 p-6 sm:p-7">
+              <p className="meta meta-strong">Catalogue &amp; Packs</p>
+              <h3 className="h-item mt-4 text-cream">Studio Filmmaking IA</h3>
+              <p className="mt-3 flex-1 text-sm leading-relaxed text-fog">
+                Formations à l’unité, Packs Cursus complets et accès au Club Cinéma IA pour progresser de A à Z.
+              </p>
+              <div className="mt-6">
+                <a
+                  href="https://formations.frankhoubre.com/catalogue?utm_source=frankhoubre&utm_medium=home&utm_campaign=offers"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-primary w-full justify-center"
+                >
+                  <span>Voir les offres &amp; packs</span>
+                  <span aria-hidden>→</span>
+                </a>
+              </div>
+            </article>
+            <article className="carte-noir flex flex-col p-6 sm:p-7">
+              <p className="meta meta-strong">Outils IA du studio</p>
+              <h3 className="h-item mt-4 text-cream">Imaginode &amp; ScreenWeaver</h3>
+              <p className="mt-3 flex-1 text-sm leading-relaxed text-fog">
+                Comparez les modèles image et vidéo sur un canvas à nodes, ou passez du scénario au storyboard.
+              </p>
+              <div className="mt-6 flex flex-col gap-2">
+                <a
+                  href="https://imaginode.ai/go/bl-home-a/frankhoubre-home"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn w-full justify-center"
+                >
+                  <span>Essayer Imaginode</span>
+                  <span aria-hidden>→</span>
+                </a>
+                <a
+                  href="https://www.screenweaver.ai/go/bl-fr-a/frankhoubre-home"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-center text-xs text-stone underline decoration-line-strong underline-offset-4 transition hover:text-cream"
+                >
+                  Découvrir ScreenWeaver →
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
       {/* 02 · Positionnement */}
       <section className="section" aria-labelledby="positionnement">
         <div className="container-x">

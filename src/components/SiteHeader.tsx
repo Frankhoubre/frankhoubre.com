@@ -77,16 +77,28 @@ export function SiteHeader({ enBlogSlugs }: { enBlogSlugs?: readonly string[] } 
           className="hidden items-center gap-5 lg:flex xl:gap-7"
           aria-label={locale === "en" ? "Main navigation" : "Navigation principale"}
         >
-          {navItems.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              className="nav-link"
-              aria-current={isActive(item.href) ? "page" : undefined}
-            >
-              {item.label}
-            </Link>
-          ))}
+          {navItems.map((item) =>
+            item.href.startsWith("http") ? (
+              <a
+                key={item.href}
+                href={item.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="nav-link"
+              >
+                {item.label}
+              </a>
+            ) : (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="nav-link"
+                aria-current={isActive(item.href) ? "page" : undefined}
+              >
+                {item.label}
+              </Link>
+            ),
+          )}
           <span className="ml-1 h-4 w-px bg-line-strong" aria-hidden />
           <LanguageSwitcher enBlogSlugs={enBlogSlugs} />
           <Link href={ctaHref} {...ctaExternal} className="btn btn-primary btn-sm">
@@ -138,15 +150,28 @@ export function SiteHeader({ enBlogSlugs }: { enBlogSlugs?: readonly string[] } 
         <ul className="container-x flex-1 pt-6">
           {navItems.map((item, i) => (
             <li key={item.href} className="border-t border-line">
-              <Link
-                href={item.href}
-                onClick={() => setMenuOpen(false)}
-                className="flex items-baseline justify-between py-5 no-underline"
-                aria-current={isActive(item.href) ? "page" : undefined}
-              >
-                <span className="display text-[2rem] leading-none text-cream">{item.label}</span>
-                <span className="meta tabular">0{i + 1}</span>
-              </Link>
+              {item.href.startsWith("http") ? (
+                <a
+                  href={item.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setMenuOpen(false)}
+                  className="flex items-baseline justify-between py-5 no-underline"
+                >
+                  <span className="display text-[2rem] leading-none text-cream">{item.label}</span>
+                  <span className="meta tabular">0{i + 1}</span>
+                </a>
+              ) : (
+                <Link
+                  href={item.href}
+                  onClick={() => setMenuOpen(false)}
+                  className="flex items-baseline justify-between py-5 no-underline"
+                  aria-current={isActive(item.href) ? "page" : undefined}
+                >
+                  <span className="display text-[2rem] leading-none text-cream">{item.label}</span>
+                  <span className="meta tabular">0{i + 1}</span>
+                </Link>
+              )}
             </li>
           ))}
           <li className="border-t border-line py-5">

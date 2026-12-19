@@ -94,11 +94,11 @@ export const dictionaries: Record<Locale, Dictionary> = {
   fr: {
     nav: [
       { label: "Blog", href: "/blog" },
+      { label: "Formations", href: "https://formations.frankhoubre.com/catalogue?utm_source=frankhoubre&utm_medium=nav" },
       { label: "Outils", href: "/outils" },
       { label: "À propos", href: "/a-propos" },
       { label: "Prestation", href: "/prestation" },
       { label: "Contact", href: "/contact" },
-      { label: "Liens", href: "/liens" },
     ],
     switchTo: { label: "EN", href: "/en" },
     footer: {
