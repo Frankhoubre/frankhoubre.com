@@ -64,6 +64,9 @@ type FilmEntry = {
   logline: string;
   url?: string;
   siteUrl?: string;
+  tmdbUrl?: string;
+  thetvdbUrl?: string;
+  imdbUrl?: string;
 };
 
 const filmography: readonly FilmEntry[] = [
@@ -75,6 +78,9 @@ const filmography: readonly FilmEntry[] = [
     logline: "Un chevalier creux sans mémoire s’éveille sous terre avec une mission : retrouver Rose, l’enfant source, dans un monde souterrain de forêts bleues et de machines oubliées.",
     url: "https://filmfreeway.com/lost-garden-frank-houbre-screenweaver",
     siteUrl: "https://www.lostgarden.world",
+    tmdbUrl: "https://www.themoviedb.org/tv/325287-lost-garden",
+    thetvdbUrl: "https://thetvdb.com/series/lost-garden",
+    imdbUrl: "https://www.imdb.com/title/tt43459291/",
   },
   {
     title: "The Seam",
@@ -83,6 +89,8 @@ const filmography: readonly FilmEntry[] = [
     genre: "Court-métrage d’animation · Famille, fantasy",
     logline: "Dans un monde entièrement fait de tissu, un couturier solitaire découvre une ouverture donnant sur un ciel bleu et doit choisir entre la refermer ou laisser respirer son monde.",
     url: "https://filmfreeway.com/TheSeam826",
+    tmdbUrl: "https://www.themoviedb.org/movie/1886839-the-seam",
+    thetvdbUrl: "https://thetvdb.com/movies/378141-the-seam",
   },
   {
     title: "Ronces",
@@ -91,20 +99,29 @@ const filmography: readonly FilmEntry[] = [
     genre: "Court-métrage · Drame, dark fantasy",
     logline: "Une reine envoie son chevalier le plus aimé chercher une rose gardée par une liche, sans savoir qu’une simple demande aurait pu lui sauver la vie.",
     url: "https://filmfreeway.com/Ronces-screenweaver-ai-tool",
+    siteUrl: "https://www.businessdynamite.xyz/film-ia-ronces",
+    tmdbUrl: "https://www.themoviedb.org/movie/1886837-ronces",
+    thetvdbUrl: "https://thetvdb.com/movies/ronces",
   },
   {
     title: "OUT OF FRAME",
     year: "2026",
-    genre: "Court-métrage",
-    logline: "Court-métrage référencé sur le profil FilmFreeway officiel de Frank Houbre.",
+    genre: "Court-métrage · Science-fiction, drame",
+    logline: "Adam est un personnage de jeu vidéo qui vient de réaliser qu’il existe. Allez-vous éteindre la console ?",
+    siteUrl: "https://frankhoubre.com/out-of-frame-ai-movie",
+    tmdbUrl: "https://www.themoviedb.org/movie/1886842-out-of-frame",
+    thetvdbUrl: "https://thetvdb.com/movies/378142-out-of-frame",
   },
   {
     title: "VOIDBORN",
     year: "2025",
     runtime: "12 min 30 s",
-    genre: "Animation · Pilote (épisode 0)",
+    genre: "Série d’animation · Pilote (épisode 0)",
     logline: "Tous les sept ans, la Faille libère l’Abyssine. Quand sa sœur Leia revient vivante du septième niveau, Ethan doit affronter une vérité impossible. Dix prix internationaux dont trois aux Chroma Awards 2025.",
     url: "https://filmfreeway.com/VoidBorn-frank-houbre-realisateur-ia",
+    siteUrl: "https://voidborn.fr/",
+    tmdbUrl: "https://www.themoviedb.org/tv/307906-voidborn",
+    thetvdbUrl: "https://thetvdb.com/series/voidborn",
   },
 ];
 
@@ -173,17 +190,23 @@ const jsonLd = buildGraphJsonLd(
     "@type": "ItemList",
     name: "Filmographie de Frank Houbre",
     numberOfItems: filmography.length,
-    itemListElement: filmography.map((film, i) => ({
-      "@type": "ListItem",
-      position: i + 1,
-      item: {
-        "@type": film.title === "Lost Garden" ? "TVSeries" : "Movie",
+    itemListElement: filmography.map((film) => {
+      const sameAs = [film.url, film.tmdbUrl, film.thetvdbUrl, film.imdbUrl].filter(
+        (v): v is string => Boolean(v),
+      );
+      return {
+        "@type": film.title === "Lost Garden" || film.title === "VOIDBORN" ? "TVSeries" : "Movie",
         name: film.title,
         dateCreated: film.year,
         description: film.logline,
         director: { "@id": PERSON_ID },
-        ...(film.url ? { sameAs: film.url } : {}),
-      },
+        ...(film.siteUrl ? { url: film.siteUrl } : {}),
+        ...(sameAs.length ? { sameAs } : {}),
+      };
+    }).map((item, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      item,
     })),
   },
   buildBreadcrumbList([
@@ -335,16 +358,31 @@ export default function PressePage() {
                   </div>
                   <p className="meta mt-1 text-fog">{film.genre}</p>
                   <p className="mt-3 text-[15px] leading-relaxed text-stone">{film.logline}</p>
-                  {(film.url || film.siteUrl) && (
-                    <div className="mt-3 flex flex-wrap gap-4 text-sm">
-                      {film.url && (
-                        <a href={film.url} target="_blank" rel="noopener noreferrer" className="link">
-                          Fiche FilmFreeway ↗
-                        </a>
-                      )}
+                  {(film.url || film.siteUrl || film.tmdbUrl || film.thetvdbUrl || film.imdbUrl) && (
+                    <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm">
                       {film.siteUrl && (
                         <a href={film.siteUrl} target="_blank" rel="noopener noreferrer" className="link">
                           Site officiel ↗
+                        </a>
+                      )}
+                      {film.imdbUrl && (
+                        <a href={film.imdbUrl} target="_blank" rel="noopener noreferrer" className="link">
+                          IMDb ↗
+                        </a>
+                      )}
+                      {film.tmdbUrl && (
+                        <a href={film.tmdbUrl} target="_blank" rel="noopener noreferrer" className="link">
+                          TMDB ↗
+                        </a>
+                      )}
+                      {film.thetvdbUrl && (
+                        <a href={film.thetvdbUrl} target="_blank" rel="noopener noreferrer" className="link">
+                          TheTVDB ↗
+                        </a>
+                      )}
+                      {film.url && (
+                        <a href={film.url} target="_blank" rel="noopener noreferrer" className="link">
+                          FilmFreeway ↗
                         </a>
                       )}
                     </div>
@@ -378,7 +416,7 @@ export default function PressePage() {
                 <p className="mt-5 text-sm text-fog">
                   Fiches et profils publics :{" "}
                   {socialLinks
-                    .filter((s) => ["IMDb", "FilmFreeway", "Wikidata", "Lost Garden", "LinkedIn", "YouTube"].includes(s.label))
+                    .filter((s) => ["IMDb", "TMDB", "FilmFreeway", "Wikidata", "Lost Garden", "LinkedIn", "YouTube"].includes(s.label))
                     .map((s, i, arr) => (
                       <span key={s.href}>
                         <a href={s.href} target="_blank" rel="noopener noreferrer" className="link">

@@ -48,6 +48,7 @@ export const socialLinks = [
   { label: "Instagram", href: "https://www.instagram.com/frank.houbre/" },
   { label: "YouTube", href: "https://www.youtube.com/@BusinessDynamite" },
   { label: "IMDb", href: "https://www.imdb.com/name/nm17957426/" },
+  { label: "TMDB", href: "https://www.themoviedb.org/person/5867078-frank-houbre" },
   { label: "FilmFreeway", href: "https://filmfreeway.com/FrankHOUBRE" },
   { label: "Wikidata", href: "https://www.wikidata.org/wiki/Q139094807" },
   { label: "Lost Garden", href: "https://www.lostgarden.world" },
