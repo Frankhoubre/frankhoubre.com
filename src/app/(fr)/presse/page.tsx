@@ -52,9 +52,61 @@ const facts = [
   { label: "Fonction", value: "Formateur IA, réalisateur IA, entrepreneur" },
   { label: "Basé", value: "France (Paris, Strasbourg, distanciel)" },
   { label: "Projets", value: "AI Studios, ScreenWeaver, Business Dynamite" },
-  { label: "Films", value: "Ronces, VOIDBORN, Lost Garden" },
+  { label: "Films", value: "Lost Garden, The Seam, Ronces, OUT OF FRAME, VOIDBORN" },
   { label: "Langues", value: "Français, anglais" },
 ] as const;
+
+type FilmEntry = {
+  title: string;
+  year: string;
+  runtime?: string;
+  genre: string;
+  logline: string;
+  url?: string;
+  siteUrl?: string;
+};
+
+const filmography: readonly FilmEntry[] = [
+  {
+    title: "Lost Garden",
+    year: "2026",
+    runtime: "17 min (ép. 1)",
+    genre: "Série d’animation · Dark fantasy",
+    logline: "Un chevalier creux sans mémoire s’éveille sous terre avec une mission : retrouver Rose, l’enfant source, dans un monde souterrain de forêts bleues et de machines oubliées.",
+    url: "https://filmfreeway.com/lost-garden-frank-houbre-screenweaver",
+    siteUrl: "https://www.lostgarden.world",
+  },
+  {
+    title: "The Seam",
+    year: "2026",
+    runtime: "5 min 14 s",
+    genre: "Court-métrage d’animation · Famille, fantasy",
+    logline: "Dans un monde entièrement fait de tissu, un couturier solitaire découvre une ouverture donnant sur un ciel bleu et doit choisir entre la refermer ou laisser respirer son monde.",
+    url: "https://filmfreeway.com/TheSeam826",
+  },
+  {
+    title: "Ronces",
+    year: "2026",
+    runtime: "2 min 27 s",
+    genre: "Court-métrage · Drame, dark fantasy",
+    logline: "Une reine envoie son chevalier le plus aimé chercher une rose gardée par une liche, sans savoir qu’une simple demande aurait pu lui sauver la vie.",
+    url: "https://filmfreeway.com/Ronces-screenweaver-ai-tool",
+  },
+  {
+    title: "OUT OF FRAME",
+    year: "2026",
+    genre: "Court-métrage",
+    logline: "Court-métrage référencé sur le profil FilmFreeway officiel de Frank Houbre.",
+  },
+  {
+    title: "VOIDBORN",
+    year: "2025",
+    runtime: "12 min 30 s",
+    genre: "Animation · Pilote (épisode 0)",
+    logline: "Tous les sept ans, la Faille libère l’Abyssine. Quand sa sœur Leia revient vivante du septième niveau, Ethan doit affronter une vérité impossible. Dix prix internationaux dont trois aux Chroma Awards 2025.",
+    url: "https://filmfreeway.com/VoidBorn-frank-houbre-realisateur-ia",
+  },
+];
 
 const awards = [
   "Chroma Awards, première place (Silver)",
@@ -116,6 +168,23 @@ const jsonLd = buildGraphJsonLd(
     email: contactEmail,
     award: [...awards],
     sameAs: [...person.sameAs],
+  },
+  {
+    "@type": "ItemList",
+    name: "Filmographie de Frank Houbre",
+    numberOfItems: filmography.length,
+    itemListElement: filmography.map((film, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      item: {
+        "@type": film.title === "Lost Garden" ? "TVSeries" : "Movie",
+        name: film.title,
+        dateCreated: film.year,
+        description: film.logline,
+        director: { "@id": PERSON_ID },
+        ...(film.url ? { sameAs: film.url } : {}),
+      },
+    })),
   },
   buildBreadcrumbList([
     { name: "Accueil", path: "/" },
@@ -249,10 +318,41 @@ export default function PressePage() {
           </div>
         </section>
 
-        {/* Distinctions */}
+        {/* Distinctions et filmographie */}
         <section aria-labelledby="distinctions" className="section border-t border-line">
           <div className="container-x">
-            <SectionHeader index="03" kicker="Distinctions" id="distinctions" title="Films primés et sélections officielles" />
+            <SectionHeader index="03" kicker="Distinctions" id="distinctions" title="Filmographie, prix et sélections officielles" />
+
+            <div className="mt-12 grid gap-6 md:grid-cols-2">
+              {filmography.map((film) => (
+                <article key={film.title} className="border-t border-line pt-5">
+                  <div className="flex flex-wrap items-baseline justify-between gap-2">
+                    <h3 className="h-block text-cream">{film.title}</h3>
+                    <p className="meta tabular">
+                      {film.year}
+                      {film.runtime ? ` · ${film.runtime}` : ""}
+                    </p>
+                  </div>
+                  <p className="meta mt-1 text-fog">{film.genre}</p>
+                  <p className="mt-3 text-[15px] leading-relaxed text-stone">{film.logline}</p>
+                  {(film.url || film.siteUrl) && (
+                    <div className="mt-3 flex flex-wrap gap-4 text-sm">
+                      {film.url && (
+                        <a href={film.url} target="_blank" rel="noopener noreferrer" className="link">
+                          Fiche FilmFreeway ↗
+                        </a>
+                      )}
+                      {film.siteUrl && (
+                        <a href={film.siteUrl} target="_blank" rel="noopener noreferrer" className="link">
+                          Site officiel ↗
+                        </a>
+                      )}
+                    </div>
+                  )}
+                </article>
+              ))}
+            </div>
+
             <div className="mt-14 grid gap-12 lg:grid-cols-2 lg:gap-8">
               <div>
                 <p className="meta">Prix et distinctions</p>
@@ -276,9 +376,9 @@ export default function PressePage() {
                   ))}
                 </ol>
                 <p className="mt-5 text-sm text-fog">
-                  Fiche IMDb et profils publics :{" "}
+                  Fiches et profils publics :{" "}
                   {socialLinks
-                    .filter((s) => ["IMDb", "LinkedIn", "YouTube"].includes(s.label))
+                    .filter((s) => ["IMDb", "FilmFreeway", "Wikidata", "Lost Garden", "LinkedIn", "YouTube"].includes(s.label))
                     .map((s, i, arr) => (
                       <span key={s.href}>
                         <a href={s.href} target="_blank" rel="noopener noreferrer" className="link">
