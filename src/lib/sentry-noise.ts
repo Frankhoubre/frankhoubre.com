@@ -12,23 +12,44 @@
 export const SENTRY_IGNORE_ERRORS: (string | RegExp)[] = [
   /Failed to connect to MetaMask/i,
   /MetaMask extension not found/i,
+  // FRANKHOUBRE-3 (19 décembre 2026) : message de l'API chrome.runtime quand
+  // une extension ferme son canal avant de répondre. Pile limitée à
+  // app:///injectedScript.bundle.js, script injecté par une extension, le
+  // site n'envoie aucun message à une extension.
+  /A listener indicated an asynchronous response by returning true, but the message channel closed/i,
 ];
 
 // Fichiers injectés par des extensions : une pile qui ne passe que par eux
 // ne vient pas de notre code.
 const EXTENSION_FRAME =
-  /^(chrome|moz|safari(-web)?)-extension:\/\/|^app:\/\/\/scripts\/inpage\.js$|\/inpage\.js$/i;
+  /^(chrome|moz|safari(-web)?)-extension:\/\/|^app:\/\/\/scripts\/inpage\.js$|\/inpage\.js$|\/injectedScript\.bundle\.js$/i;
+
+// FRANKHOUBRE-2 (19 décembre 2026) : une extension wallet rejette une promesse
+// avec un objet (code 4900, « The provider is disconnected from all chains »)
+// sans pile côté page. Sentry le range dans extra.__serialized__, dont la pile
+// ne cite que chrome-extension://. On ne garde l'événement que si cette pile
+// passe aussi par autre chose qu'une extension.
+const EXTENSION_URL = /(chrome|moz|safari(-web)?)-extension:\/\//i;
+
+function isExtensionRejection(event: NoiseEvent): boolean {
+  const stack = event.extra?.__serialized__?.stack;
+  if (typeof stack !== "string" || !EXTENSION_URL.test(stack)) return false;
+  const locations = stack.split("\n").filter((line) => /^\s*at\s/.test(line));
+  return locations.length > 0 && locations.every((line) => EXTENSION_URL.test(line));
+}
 
 type Frame = { filename?: string };
 type NoiseEvent = {
   exception?: {
     values?: { value?: string; stacktrace?: { frames?: Frame[] } }[];
   };
+  extra?: { __serialized__?: { stack?: unknown } };
 };
 
 export function isBrowserNoise(event: NoiseEvent): boolean {
   const values = event.exception?.values ?? [];
   if (values.length === 0) return false;
+  if (isExtensionRejection(event)) return true;
   for (const v of values) {
     const message = v.value ?? "";
     if (SENTRY_IGNORE_ERRORS.some((p) => (typeof p === "string" ? message.includes(p) : p.test(message)))) {

@@ -31,6 +31,41 @@ test("une pile qui ne passe que par une extension est du bruit", () => {
   assert.equal(isBrowserNoise(event), true);
 });
 
+test("FRANKHOUBRE-3 : le canal de message fermé par une extension est du bruit", () => {
+  const event = {
+    exception: {
+      values: [
+        {
+          value:
+            "A listener indicated an asynchronous response by returning true, but the message channel closed before a response was received",
+          stacktrace: { frames: [{ filename: "app:///injectedScript.bundle.js" }] },
+        },
+      ],
+    },
+  };
+  assert.equal(isBrowserNoise(event), true);
+  const autre = { exception: { values: [{ value: "boom", stacktrace: { frames: [{ filename: "app:///injectedScript.bundle.js" }] } }] } };
+  assert.equal(isBrowserNoise(autre), true);
+});
+
+test("FRANKHOUBRE-2 : le rejet d'un wallet dont la pile n'est qu'extension est du bruit", () => {
+  const ext = "chrome-extension://hklhheigdmpoolooomdihmhlpjjdbklf/extensionServiceWorker.js";
+  const event = {
+    exception: { values: [{ value: "Object captured as promise rejection with keys: code, message, stack" }] },
+    extra: {
+      __serialized__: {
+        code: 4900,
+        message: "The provider is disconnected from all chains.",
+        stack: `Error: The provider is disconnected from all chains.\n    at getEthProviderError (${ext}:2:1)\n    at ${ext}:2:3`,
+      },
+    },
+  };
+  assert.equal(isBrowserNoise(event), true);
+  const notre = structuredClone(event);
+  notre.extra.__serialized__.stack = `Error: x\n    at f (${ext}:2:1)\n    at g (https://frankhoubre.com/_next/static/chunks/page.js:1:1)`;
+  assert.equal(isBrowserNoise(notre), false);
+});
+
 test("une erreur de nos bundles reste remontée", () => {
   const event = {
     exception: {
