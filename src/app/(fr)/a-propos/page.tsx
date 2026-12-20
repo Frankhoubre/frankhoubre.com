@@ -112,8 +112,9 @@ const timeline = [
   { year: "2014", label: "MyMusicTeacher", text: "Plateforme d’apprentissage musical en ligne. Médaille d’or au Concours Lépine, levée de 200 000 euros." },
   { year: "2018", label: "Business Dynamite", text: "Plateforme et chaîne YouTube dédiées à l’entrepreneuriat et aux outils numériques." },
   { year: "2023", label: "AI Studios", text: "Programme de formation pour créateurs : films, publicités et contenus visuels avec l’IA." },
-  { year: "2024", label: "ScreenWeaver", text: "Outil d’écriture qui relie scénario, storyboard et production visuelle." },
-  { year: "2025", label: "Ronces, VOIDBORN", text: "Films IA sélectionnés et primés dans des festivals internationaux." },
+  { year: "2024", label: "ScreenWeaver", text: "Plateforme de production de films IA (scénario, storyboard et réalisation visuelle) conçue pour produire des films et séries IA en solo." },
+  { year: "2025", label: "VOIDBORN", text: "Pilote de série d’animation IA (12 min 30 s) réalisé en solo, récompensé par 10 prix internationaux dont 3 aux Chroma Awards 2025." },
+  { year: "2026", label: "Lost Garden, The Seam, Ronces, OUT OF FRAME", text: "Série d’animation et courts-métrages IA produits en solo avec ScreenWeaver, référencés sur IMDb, TMDB et FilmFreeway." },
 ] as const;
 
 export default function AboutPage() {
@@ -147,6 +148,8 @@ export default function AboutPage() {
       "Vidéo IA",
       "Image IA",
       "Films IA",
+      "Production de films IA",
+      "ScreenWeaver",
       "Narration visuelle",
       "Storytelling",
       "Réalisation",
@@ -158,9 +161,28 @@ export default function AboutPage() {
     sameAs: [...person.sameAs],
   };
 
+  const screenWeaverJsonLd = {
+    "@type": "SoftwareApplication",
+    "@id": "https://screenweaver.ai/#software",
+    name: "ScreenWeaver",
+    url: "https://screenweaver.ai",
+    applicationCategory: "MultimediaApplication",
+    operatingSystem: "Web",
+    creator: { "@id": PERSON_ID },
+    description:
+      "Plateforme de création de films IA (scénario, storyboard et production visuelle) fondée par Frank Houbre et utilisée pour produire Lost Garden, The Seam et Ronces.",
+  };
+
   return (
     <>
-      <JsonLd data={buildGraphJsonLd(profilePageJsonLd, jsonLd, aboutBreadcrumbJsonLd)} />
+      <JsonLd
+        data={buildGraphJsonLd(
+          profilePageJsonLd,
+          jsonLd,
+          screenWeaverJsonLd,
+          aboutBreadcrumbJsonLd,
+        )}
+      />
 
       <article>
         <PageHeader

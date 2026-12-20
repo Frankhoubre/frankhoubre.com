@@ -40,12 +40,12 @@ export const metadata: Metadata = buildPageMetadata({
 });
 
 const shortBio =
-  "Frank Houbre est formateur IA et réalisateur IA français. Fondateur d’AI Studios, de ScreenWeaver et de Business Dynamite, il enseigne aux créateurs comment produire des images, vidéos et films IA avec une exigence de cinéma. Ses films Ronces et VOIDBORN ont été primés dans des festivals internationaux.";
+  "Frank Houbre est formateur IA, réalisateur IA et entrepreneur français. Fondateur d’AI Studios, de Business Dynamite et de ScreenWeaver, la plateforme qu’il utilise pour écrire, storyboarder et produire ses films IA en solo (Lost Garden, The Seam, Ronces), il a également réalisé le pilote animé primé VOIDBORN (10 prix internationaux).";
 
 const longBio = [
   "Frank Houbre commence par la musique et l’enseignement, puis fonde MyMusicTeacher en 2014, une plateforme d’apprentissage musical en ligne récompensée d’une médaille d’or au Concours Lépine. Il crée ensuite Business Dynamite, plateforme et chaîne YouTube dédiées à l’entrepreneuriat et aux outils numériques.",
-  "Avec l’arrivée de l’IA générative, il déplace son travail vers la création image et vidéo assistée par IA, avec une logique de réalisateur et de producteur : cadre, lumière, continuité, montage. Il fonde AI Studios, programme de formation pour créateurs, et conçoit ScreenWeaver, un outil d’écriture qui relie scénario, storyboard et production visuelle.",
-  "Ses films IA, Ronces (court film) et VOIDBORN (animé), ont été sélectionnés et récompensés dans plusieurs festivals internationaux dédiés à l’IA. Il partage ses méthodes sur frankhoubre.com, en français et en anglais.",
+  "Avec l’arrivée de l’IA générative, il déplace son travail vers la création image et vidéo assistée par IA, avec une logique de réalisateur et de producteur : cadre, lumière, continuité, montage. Il fonde AI Studios, programme de formation pour créateurs, et conçoit ScreenWeaver (screenweaver.ai), un environnement de production de films IA qui relie scénario, storyboard et réalisation visuelle.",
+  "Après VOIDBORN (2025, pilote animé de 12 min 30 s récompensé par 10 prix internationaux dont trois aux Chroma Awards 2025), il produit en solo avec ScreenWeaver la série d’animation Lost Garden (2026) et les courts-métrages The Seam (2026) et Ronces (2026), ainsi que OUT OF FRAME (2026). Il partage ses méthodes sur frankhoubre.com, en français et en anglais.",
 ];
 
 const facts = [
@@ -75,7 +75,7 @@ const filmography: readonly FilmEntry[] = [
     year: "2026",
     runtime: "17 min (ép. 1)",
     genre: "Série d’animation · Dark fantasy",
-    logline: "Un chevalier creux sans mémoire s’éveille sous terre avec une mission : retrouver Rose, l’enfant source, dans un monde souterrain de forêts bleues et de machines oubliées.",
+    logline: "Un chevalier creux sans mémoire s’éveille sous terre avec une mission : retrouver Rose, l’enfant source, dans un monde souterrain de forêts bleues et de machines oubliées. Produit en solo avec ScreenWeaver.",
     url: "https://filmfreeway.com/lost-garden-frank-houbre-screenweaver",
     siteUrl: "https://www.lostgarden.world",
     tmdbUrl: "https://www.themoviedb.org/tv/325287-lost-garden",
@@ -86,7 +86,7 @@ const filmography: readonly FilmEntry[] = [
     year: "2026",
     runtime: "5 min 14 s",
     genre: "Court-métrage d’animation · Famille, fantasy",
-    logline: "Dans un monde entièrement fait de tissu, un couturier solitaire découvre une ouverture donnant sur un ciel bleu et doit choisir entre la refermer ou laisser respirer son monde.",
+    logline: "Dans un monde entièrement fait de tissu, un couturier solitaire découvre une ouverture donnant sur un ciel bleu et doit choisir entre la refermer ou laisser respirer son monde. Produit en solo avec ScreenWeaver.",
     url: "https://filmfreeway.com/TheSeam826",
     tmdbUrl: "https://www.themoviedb.org/movie/1886839-the-seam",
     thetvdbUrl: "https://thetvdb.com/movies/378141-the-seam",
@@ -97,7 +97,7 @@ const filmography: readonly FilmEntry[] = [
     year: "2026",
     runtime: "2 min 27 s",
     genre: "Court-métrage · Drame, dark fantasy",
-    logline: "Une reine envoie son chevalier le plus aimé chercher une rose gardée par une liche, sans savoir qu’une simple demande aurait pu lui sauver la vie.",
+    logline: "Une reine envoie son chevalier le plus aimé chercher une rose gardée par une liche, sans savoir qu’une simple demande aurait pu lui sauver la vie. Produit en solo avec ScreenWeaver.",
     url: "https://filmfreeway.com/Ronces-screenweaver-ai-tool",
     siteUrl: "https://www.businessdynamite.xyz/film-ia-ronces",
     tmdbUrl: "https://www.themoviedb.org/movie/1886837-ronces",
@@ -187,6 +187,17 @@ const jsonLd = buildGraphJsonLd(
     sameAs: [...person.sameAs],
   },
   {
+    "@type": "SoftwareApplication",
+    "@id": "https://screenweaver.ai/#software",
+    name: "ScreenWeaver",
+    url: "https://screenweaver.ai",
+    applicationCategory: "MultimediaApplication",
+    operatingSystem: "Web",
+    creator: { "@id": PERSON_ID },
+    description:
+      "Plateforme de création de films IA (scénario, storyboard et production visuelle) fondée par Frank Houbre et utilisée pour produire Lost Garden, The Seam et Ronces.",
+  },
+  {
     "@type": "ItemList",
     name: "Filmographie de Frank Houbre",
     numberOfItems: filmography.length,
@@ -199,6 +210,7 @@ const jsonLd = buildGraphJsonLd(
         name: film.title,
         dateCreated: film.year,
         description: film.logline,
+        creator: { "@id": PERSON_ID },
         director: { "@id": PERSON_ID },
         ...(film.siteUrl ? { url: film.siteUrl } : {}),
         ...(sameAs.length ? { sameAs } : {}),

@@ -52,11 +52,22 @@ const jsonLd = buildGraphJsonLd(
     "@id": PERSON_ID,
     name: person.name,
     url: baseUrl,
-    jobTitle: "AI trainer, AI filmmaker and image & video creator",
+    jobTitle: "AI trainer, AI filmmaker and founder of ScreenWeaver",
     description:
-      "Frank Houbre is an AI video and image trainer, AI filmmaker and entrepreneur.",
+      "Frank Houbre is a French AI filmmaker, trainer, and entrepreneur. After directing the award-winning 2025 animated pilot VOIDBORN, he founded ScreenWeaver (screenweaver.ai), used to write, storyboard, and produce Lost Garden, The Seam, and Ronces solo, alongside OUT OF FRAME.",
     image: `${baseUrl}${person.image}`,
     sameAs: [...person.sameAs],
+  },
+  {
+    "@type": "SoftwareApplication",
+    "@id": "https://screenweaver.ai/#software",
+    name: "ScreenWeaver",
+    url: "https://screenweaver.ai",
+    applicationCategory: "MultimediaApplication",
+    operatingSystem: "Web",
+    creator: { "@id": PERSON_ID },
+    description:
+      "AI filmmaking workspace connecting screenwriting, storyboarding, and visual production, founded by Frank Houbre and used to produce Lost Garden, The Seam, and Ronces solo.",
   },
   buildBreadcrumbList([
     { name: "Home", path: "/en" },
@@ -107,6 +118,30 @@ export default function EnAboutPage() {
               videos and films, using a real language of filmmaking: light,
               framing, motion, editing and visual continuity. I reject generic,
               plastic, Midjourney-style output, and I teach from the trenches.
+            </p>
+            <p>
+              After directing the 2025 animated pilot <em>VOIDBORN</em> (winner
+              of 10 international awards including three at the 2025 Chroma
+              Awards), I built{" "}
+              <a
+                href="https://screenweaver.ai"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                ScreenWeaver
+              </a>{" "}
+              to connect screenwriting, storyboarding, and visual AI production
+              in one workspace. I used it to produce{" "}
+              <a
+                href="https://www.lostgarden.world"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Lost Garden
+              </a>
+              , <em>The Seam</em>, and <em>Ronces</em> solo. Full credits and
+              database links are listed in the{" "}
+              <Link href="/presse">press kit</Link>.
             </p>
             <p>
               New here? Start with{" "}
