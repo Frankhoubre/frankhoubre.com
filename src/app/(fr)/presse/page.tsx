@@ -91,6 +91,7 @@ const filmography: readonly FilmEntry[] = [
     url: "https://filmfreeway.com/TheSeam826",
     tmdbUrl: "https://www.themoviedb.org/movie/1886839-the-seam",
     thetvdbUrl: "https://thetvdb.com/movies/378141-the-seam",
+    imdbUrl: "https://www.imdb.com/title/tt53736710/",
   },
   {
     title: "Ronces",
@@ -102,6 +103,7 @@ const filmography: readonly FilmEntry[] = [
     siteUrl: "https://www.businessdynamite.xyz/film-ia-ronces",
     tmdbUrl: "https://www.themoviedb.org/movie/1886837-ronces",
     thetvdbUrl: "https://thetvdb.com/movies/ronces",
+    imdbUrl: "https://www.imdb.com/title/tt53736691/",
   },
   {
     title: "OUT OF FRAME",
