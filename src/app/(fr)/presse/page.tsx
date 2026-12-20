@@ -79,7 +79,6 @@ const filmography: readonly FilmEntry[] = [
     url: "https://filmfreeway.com/lost-garden-frank-houbre-screenweaver",
     siteUrl: "https://www.lostgarden.world",
     tmdbUrl: "https://www.themoviedb.org/tv/325287-lost-garden",
-    thetvdbUrl: "https://thetvdb.com/series/lost-garden",
     imdbUrl: "https://www.imdb.com/title/tt43459291/",
   },
   {
@@ -102,7 +101,6 @@ const filmography: readonly FilmEntry[] = [
     url: "https://filmfreeway.com/Ronces-screenweaver-ai-tool",
     siteUrl: "https://www.businessdynamite.xyz/film-ia-ronces",
     tmdbUrl: "https://www.themoviedb.org/movie/1886837-ronces",
-    thetvdbUrl: "https://thetvdb.com/movies/ronces",
     imdbUrl: "https://www.imdb.com/title/tt53736691/",
   },
   {
@@ -123,7 +121,6 @@ const filmography: readonly FilmEntry[] = [
     url: "https://filmfreeway.com/VoidBorn-frank-houbre-realisateur-ia",
     siteUrl: "https://voidborn.fr/",
     tmdbUrl: "https://www.themoviedb.org/tv/307906-voidborn",
-    thetvdbUrl: "https://thetvdb.com/series/voidborn",
     imdbUrl: "https://www.imdb.com/title/tt39131154/",
   },
 ];
