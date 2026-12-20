@@ -67,6 +67,8 @@ type FilmEntry = {
   tmdbUrl?: string;
   thetvdbUrl?: string;
   imdbUrl?: string;
+  wikidataUrl?: string;
+  letterboxdUrl?: string;
 };
 
 const filmography: readonly FilmEntry[] = [
@@ -80,6 +82,7 @@ const filmography: readonly FilmEntry[] = [
     siteUrl: "https://www.lostgarden.world",
     tmdbUrl: "https://www.themoviedb.org/tv/325287-lost-garden",
     imdbUrl: "https://www.imdb.com/title/tt43459291/",
+    wikidataUrl: "https://www.wikidata.org/wiki/Q140266760",
   },
   {
     title: "The Seam",
@@ -91,6 +94,8 @@ const filmography: readonly FilmEntry[] = [
     tmdbUrl: "https://www.themoviedb.org/movie/1886839-the-seam",
     thetvdbUrl: "https://thetvdb.com/movies/378141-the-seam",
     imdbUrl: "https://www.imdb.com/title/tt53736710/",
+    wikidataUrl: "https://www.wikidata.org/wiki/Q142843576",
+    letterboxdUrl: "https://letterboxd.com/film/the-seam-2026/",
   },
   {
     title: "Ronces",
@@ -102,6 +107,8 @@ const filmography: readonly FilmEntry[] = [
     siteUrl: "https://www.businessdynamite.xyz/film-ia-ronces",
     tmdbUrl: "https://www.themoviedb.org/movie/1886837-ronces",
     imdbUrl: "https://www.imdb.com/title/tt53736691/",
+    wikidataUrl: "https://www.wikidata.org/wiki/Q142843568",
+    letterboxdUrl: "https://letterboxd.com/film/ronces-2026/",
   },
   {
     title: "OUT OF FRAME",
@@ -111,6 +118,7 @@ const filmography: readonly FilmEntry[] = [
     siteUrl: "https://frankhoubre.com/out-of-frame-ai-movie",
     tmdbUrl: "https://www.themoviedb.org/movie/1886842-out-of-frame",
     thetvdbUrl: "https://thetvdb.com/movies/378142-out-of-frame",
+    letterboxdUrl: "https://letterboxd.com/film/out-of-frame-4/",
   },
   {
     title: "VOIDBORN",
@@ -122,6 +130,7 @@ const filmography: readonly FilmEntry[] = [
     siteUrl: "https://voidborn.fr/",
     tmdbUrl: "https://www.themoviedb.org/tv/307906-voidborn",
     imdbUrl: "https://www.imdb.com/title/tt39131154/",
+    wikidataUrl: "https://www.wikidata.org/wiki/Q142843552",
   },
 ];
 
@@ -202,7 +211,14 @@ const jsonLd = buildGraphJsonLd(
     name: "Filmographie de Frank Houbre",
     numberOfItems: filmography.length,
     itemListElement: filmography.map((film) => {
-      const sameAs = [film.url, film.tmdbUrl, film.thetvdbUrl, film.imdbUrl].filter(
+      const sameAs = [
+        film.url,
+        film.tmdbUrl,
+        film.thetvdbUrl,
+        film.imdbUrl,
+        film.wikidataUrl,
+        film.letterboxdUrl,
+      ].filter(
         (v): v is string => Boolean(v),
       );
       return {
@@ -370,7 +386,7 @@ export default function PressePage() {
                   </div>
                   <p className="meta mt-1 text-fog">{film.genre}</p>
                   <p className="mt-3 text-[15px] leading-relaxed text-stone">{film.logline}</p>
-                  {(film.url || film.siteUrl || film.tmdbUrl || film.thetvdbUrl || film.imdbUrl) && (
+                  {(film.url || film.siteUrl || film.tmdbUrl || film.thetvdbUrl || film.imdbUrl || film.wikidataUrl || film.letterboxdUrl) && (
                     <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm">
                       {film.siteUrl && (
                         <a href={film.siteUrl} target="_blank" rel="noopener noreferrer" className="link">
@@ -385,6 +401,16 @@ export default function PressePage() {
                       {film.tmdbUrl && (
                         <a href={film.tmdbUrl} target="_blank" rel="noopener noreferrer" className="link">
                           TMDB ↗
+                        </a>
+                      )}
+                      {film.letterboxdUrl && (
+                        <a href={film.letterboxdUrl} target="_blank" rel="noopener noreferrer" className="link">
+                          Letterboxd ↗
+                        </a>
+                      )}
+                      {film.wikidataUrl && (
+                        <a href={film.wikidataUrl} target="_blank" rel="noopener noreferrer" className="link">
+                          Wikidata ↗
                         </a>
                       )}
                       {film.thetvdbUrl && (

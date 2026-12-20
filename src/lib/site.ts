@@ -51,6 +51,7 @@ export const socialLinks = [
   { label: "TMDB", href: "https://www.themoviedb.org/person/5867078-frank-houbre" },
   { label: "FilmFreeway", href: "https://filmfreeway.com/FrankHOUBRE" },
   { label: "Wikidata", href: "https://www.wikidata.org/wiki/Q139094807" },
+  { label: "GitHub", href: "https://github.com/Frankhoubre" },
   { label: "Lost Garden", href: "https://www.lostgarden.world" },
   { label: "Imaginode", href: "https://imaginode.ai" },
   { label: "AI Studios", href: "https://www.skool.com/ai-studios" },
