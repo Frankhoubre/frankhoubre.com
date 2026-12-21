@@ -52,6 +52,8 @@ export const socialLinks = [
   { label: "FilmFreeway", href: "https://filmfreeway.com/FrankHOUBRE" },
   { label: "Wikidata", href: "https://www.wikidata.org/wiki/Q139094807" },
   { label: "GitHub", href: "https://github.com/Frankhoubre" },
+  { label: "DEV.to", href: "https://dev.to/shikishiki_38182cf4a65257" },
+  { label: "Open Library", href: "https://openlibrary.org/authors/OL10935911A/Frank_HOUBRE" },
   { label: "Lost Garden", href: "https://www.lostgarden.world" },
   { label: "Imaginode", href: "https://imaginode.ai" },
   { label: "AI Studios", href: "https://www.skool.com/ai-studios" },
