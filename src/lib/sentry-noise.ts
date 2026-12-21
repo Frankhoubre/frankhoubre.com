@@ -31,7 +31,17 @@ const EXTENSION_FRAME =
 // passe aussi par autre chose qu'une extension.
 const EXTENSION_URL = /(chrome|moz|safari(-web)?)-extension:\/\//i;
 
+// FRANKHOUBRE-4 (21 décembre 2026) : objet rejeté sans pile ({ code: -32603,
+// data, message: « Attempting to use a disconnected port object » }). Ce
+// message est celui de l'API chrome.runtime.Port quand une extension (ici un
+// wallet, code JSON-RPC -32603) écrit sur un port déjà fermé ; le site
+// n'ouvre aucun port vers une extension. Le message vit dans
+// extra.__serialized__, pas dans exception.value, d'où ce second filtre.
+const EXTENSION_REJECTION_MESSAGES: RegExp[] = [/Attempting to use a disconnected port object/i];
+
 function isExtensionRejection(event: NoiseEvent): boolean {
+  const message = event.extra?.__serialized__?.message;
+  if (typeof message === "string" && EXTENSION_REJECTION_MESSAGES.some((p) => p.test(message))) return true;
   const stack = event.extra?.__serialized__?.stack;
   if (typeof stack !== "string" || !EXTENSION_URL.test(stack)) return false;
   const locations = stack.split("\n").filter((line) => /^\s*at\s/.test(line));
@@ -43,7 +53,7 @@ type NoiseEvent = {
   exception?: {
     values?: { value?: string; stacktrace?: { frames?: Frame[] } }[];
   };
-  extra?: { __serialized__?: { stack?: unknown } };
+  extra?: { __serialized__?: { stack?: unknown; message?: unknown } };
 };
 
 export function isBrowserNoise(event: NoiseEvent): boolean {

@@ -66,6 +66,23 @@ test("FRANKHOUBRE-2 : le rejet d'un wallet dont la pile n'est qu'extension est d
   assert.equal(isBrowserNoise(notre), false);
 });
 
+test("FRANKHOUBRE-4 : le port d'extension déconnecté, rejeté sans pile, est du bruit", () => {
+  const event = {
+    exception: { values: [{ value: "Object captured as promise rejection with keys: code, data, message" }] },
+    extra: {
+      __serialized__: {
+        code: -32603,
+        data: { originalError: "[Object]" },
+        message: "Attempting to use a disconnected port object",
+      },
+    },
+  };
+  assert.equal(isBrowserNoise(event), true);
+  const notre = structuredClone(event);
+  notre.extra.__serialized__.message = "Échec du chargement du cours";
+  assert.equal(isBrowserNoise(notre), false);
+});
+
 test("une erreur de nos bundles reste remontée", () => {
   const event = {
     exception: {
