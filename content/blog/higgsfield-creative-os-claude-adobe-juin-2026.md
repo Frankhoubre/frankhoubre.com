@@ -4,6 +4,7 @@ date: "2026-06-20"
 category: "actualite"
 excerpt: "Le 6 juin 2026, Higgsfield annonce sa transformation en système d'exploitation créatif. Intégration Claude MCP, plugins Adobe et Figma, accès à Seedance 2.0. Ce que ça veut dire pour un créateur vidéo IA."
 thumbnail: "/images/blog/higgsfield-creative-os-claude-adobe-juin-2026/hero.webp"
+affiliate: true
 ---
 
 # Higgsfield devient un Creative OS : Claude, Adobe et Figma dans le même pipeline
@@ -70,7 +71,11 @@ Dans ce contexte, la valeur se déplace de la génération pure vers l'orchestra
 
 C'est aussi ce que fait Adobe avec Firefly, à sa manière : intégrer l'IA dans les outils que les créateurs utilisent déjà plutôt que les forcer à changer d'écosystème.
 
-Pour les créateurs indépendants, la question concrète est simple : est-ce que Higgsfield Central va remplacer les 4 onglets ouverts en permanence, ou ajouter un onglet de plus ? La réponse dépendra de la qualité de l'exécution des intégrations annoncées. Quatre mois plus tard, j'ai refait le point sur Cinema Studio 4.0, Popcorn et les vrais prix dans [mon avis Higgsfield de réalisateur](/blog/higgsfield-avis-realisateur).
+Pour les créateurs indépendants, la question concrète est simple : est-ce que Higgsfield Central va remplacer les 4 onglets ouverts en permanence, ou ajouter un onglet de plus ? La réponse dépendra de la qualité de l'exécution des intégrations annoncées. Quatre mois plus tard, j'ai refait le point sur Cinema Studio 4.0, Popcorn et les vrais prix dans [mon avis Higgsfield de réalisateur](/blog/higgsfield-avis-realisateur). Si tu veux tester la plateforme directement, tu peux [essayer Higgsfield](aff:higgsfield) (lien affilié).
+
+Et si ton objectif est de tenir un film entier du scénario au storyboard avant de lancer les plans vidéo, c'est précisément ce qu'on construit avec [ScreenWeaver](https://www.screenweaver.ai/fr) (je précise par transparence que j'en suis cofondateur).
+
+<CtaScreenWeaver titre="Ton scénario d'abord, tes plans ensuite" texte="Dans ScreenWeaver, l'écriture de scénario est gratuite, puis le découpage, le storyboard et la vidéo restent liés dans le même projet." destination="script" />
 
 Pour les accès à des modèles comparatifs, le [générateur de prompt cinéma](/outils/generateur-prompt-cinema) reste un bon point d'entrée pour préparer des briefs adaptés à n'importe quel moteur vidéo.
 

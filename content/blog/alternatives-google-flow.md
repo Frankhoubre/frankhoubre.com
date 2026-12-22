@@ -4,6 +4,7 @@ date: "2026-10-31"
 category: "comparatifs"
 excerpt: "Six alternatives à Google Flow pour sortir de Veo, écrire un scénario ou tenir un personnage : prix relevés le 31 octobre, limites, et quand rester sur Flow."
 thumbnail: "/images/blog/alternatives-google-flow/hero.webp"
+affiliate: true
 ---
 
 Tu as commencé sur Google Flow et tu tournes en rond ? Choisis la suite selon ce qui te bloque. Si tu veux d'autres moteurs que Veo (Kling, Seedance) sans multiplier les abonnements, regarde Higgsfield ou Runway. Si c'est Kling qui t'intéresse, son abonnement direct reste le moins cher. Si tu as besoin d'un scénario et d'un storyboard avant la vidéo, prends ScreenWeaver ou LTX Studio. Et si tu fais des essais courts sans budget, reste sur Flow : ses 50 crédits par jour n'ont pas d'équivalent.
@@ -73,7 +74,7 @@ Attention au palier d'entrée. Starter, à 19 € hors TVA par mois, donne 270 c
 
 L'« illimité » affiché en bannière est temporaire (7 jours sur certains modèles selon l'offre) et ne marche que sur higgsfield.ai, pas via le MCP ni Canvas : c'est écrit en bas de la page tarifs. Higgsfield reste un outil de plans. Pas de scénario, et Popcorn tient la cohérence sur 8 images au maximum. J'ai détaillé ses forces et ses limites dans [mon avis sur Higgsfield](/blog/higgsfield-avis-realisateur), et ce qu'on peut prendre à sa place pour un film entier dans [les alternatives à Higgsfield](/blog/alternatives-higgsfield-film).
 
-Pour quelqu'un qui sait déjà découper ses scènes et veut comparer les moteurs plan par plan, c'est la sortie la plus naturelle de Flow.
+Pour quelqu'un qui sait déjà découper ses scènes et veut comparer les moteurs plan par plan, c'est la sortie la plus naturelle de Flow : tu peux [essayer Higgsfield](aff:higgsfield) (lien affilié).
 
 ## Runway : retoucher autant que générer
 
@@ -150,7 +151,7 @@ Sources consultées le 31 octobre 2026 depuis la France, sans compte : aide Goog
 - Pas testé : aucune génération n'a été lancée dans ces outils pour cet article. Qualité d'image, vitesse et tenue des personnages ne sont pas jugées sur un test.
 - Hypothèse de calcul : trois générations par plan retenu pour le coût d'une minute dans Flow. Ton ratio peut être meilleur ou pire.
 - Non relevé : le détail du gratuit de Kling et de Higgsfield, la politique de remboursement de chaque outil, la grille de Dreamina (page tarifs bloquée par une connexion).
-- Conflit d'intérêts : l'auteur est cofondateur de ScreenWeaver. Aucun lien de cet article n'est affilié.
+- Conflit d'intérêts : l'auteur est cofondateur de ScreenWeaver. Un lien affilié vers Higgsfield est inclus dans cet article.
 
 </Methodologie>
 

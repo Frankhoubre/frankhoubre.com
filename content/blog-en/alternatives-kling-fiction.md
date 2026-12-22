@@ -5,6 +5,7 @@ dateModified: "2026-11-01"
 category: "comparatifs"
 excerpt: "Billing trouble, lost credits, one engine only: seven Kling AI alternatives sorted by type of shot, with prices checked on November 1, 2026."
 thumbnail: "/images/blog/alternatives-kling-fiction/hero.webp"
+affiliate: true
 ---
 
 Tired of Kling? First figure out whether your problem is the model or the checkout. If you like how Kling looks but its billing scares you, keep the model and pay someone else: Runway carries Kling 4.0, Higgsfield carries Kling 3.0. If you want a different engine, pick by shot. Seedance 2.5 for dialogue and faces that have to stay the same, MiniMax H3 (inside Hailuo) for acting on a tight budget, Vidu for 2D anime, Google Flow to try things for free. And if what's slipping away is the whole film, you need a tool that starts from the script.
@@ -71,7 +72,7 @@ The most direct way to use it on its own is Dreamina, CapCut's tool. On November
 
 Two caveats. Dreamina's pricing page is covered by a login window when you open it without an account, and I couldn't get a readable screenshot: the numbers above come from the page text, read the same day. And the promo display is confusing: on November 1 the page still advertised an offer that "Ends October 30!". Check the final price before you pay.
 
-Seedance is available elsewhere too: at Higgsfield, in Runway (Seedance 2.0 Pro), and in ScreenWeaver, where Seedance 2.5 is the default model. If you want Seedance plus other engines in one subscription, those are better entry points than Dreamina.
+Seedance is available elsewhere too: at [Higgsfield](aff:higgsfield) (affiliate link), in Runway (Seedance 2.0 Pro), and in ScreenWeaver, where Seedance 2.5 is the default model. If you want Seedance plus other engines in one subscription, those are better entry points than Dreamina.
 
 ## Hailuo and MiniMax H3: acting at the lowest price
 
@@ -153,7 +154,7 @@ Sources read on November 1, 2026 from France, without an account: pricing pages 
 - No screenshot: Dreamina's pricing page (login window on top) and Trustpilot (automated access blocked). Their numbers come from the page text, read the same day.
 - Not tested: no generation was run in these tools for this article. Image quality, speed and character consistency aren't judged on a test, except Seedance, which we use in production on Lost Garden.
 - Not checked: free tier details at Higgsfield, Dreamina and Hailuo, Hailuo's subscription prices (not shown without a login), Vidu Q4's cost above 540p.
-- Conflict of interest: the author is a co-founder of ScreenWeaver. No link in this article is an affiliate link.
+- Conflict of interest: the author is a co-founder of ScreenWeaver. This article contains an affiliate link to Higgsfield.
 
 </Methodology>
 

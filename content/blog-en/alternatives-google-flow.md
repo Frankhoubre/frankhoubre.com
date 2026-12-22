@@ -5,6 +5,7 @@ dateModified: "2026-10-31"
 category: "comparatifs"
 excerpt: "Six Google Flow alternatives for leaving Veo, writing a script or holding a character: prices checked October 31, limits, and when to stay on Flow."
 thumbnail: "/images/blog/alternatives-google-flow/hero.webp"
+affiliate: true
 ---
 
 Started on Google Flow and now going in circles? Pick your next tool based on what's actually blocking you. If you want other engines than Veo (Kling, Seedance) without stacking subscriptions, look at Higgsfield or Runway. If Kling is what you're after, its own plan is still the cheapest way in. If you need a script and a storyboard before any video, go with ScreenWeaver or LTX Studio. And if you're running short tests on no budget, stay on Flow: nobody else gives you 50 credits a day.
@@ -74,7 +75,7 @@ Watch the entry tier. Starter, at €19 a month before VAT, gives you 270 credit
 
 The "unlimited" in the banner is temporary (7 days on some models, depending on the plan) and only works on higgsfield.ai, not through MCP or Canvas. It's written at the bottom of the pricing page. Higgsfield is still a shot tool: no script, and Popcorn holds consistency across 8 images at most. I covered what it does well and where it stops in [my Higgsfield review](/en/blog/higgsfield-avis-realisateur), and what to use instead for a full film in [the Higgsfield alternatives](/en/blog/alternatives-higgsfield-film).
 
-If you already break your scenes down and want to compare engines shot by shot, this is the most natural step up from Flow.
+If you already break your scenes down and want to compare engines shot by shot, this is the most natural step up from Flow: you can [try Higgsfield](aff:higgsfield) (affiliate link).
 
 ## Runway: editing as much as generating
 
@@ -151,7 +152,7 @@ Sources checked on October 31, 2026 from France, without an account: Google Flow
 - Not tested: no generation was run in any of these tools for this article. Image quality, speed and character consistency are not judged from a test.
 - Calculation assumption: three generations per kept shot for the cost of a minute in Flow. Your ratio may be better or worse.
 - Not recorded: the details of Kling's and Higgsfield's free tiers, each tool's refund policy, and Dreamina's pricing (pricing page locked behind a sign-in).
-- Conflict of interest: the author co-founded ScreenWeaver. No link in this article is an affiliate link.
+- Conflict of interest: the author co-founded ScreenWeaver. This article contains an affiliate link to Higgsfield.
 
 </Methodology>
 

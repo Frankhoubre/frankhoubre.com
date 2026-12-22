@@ -4,6 +4,7 @@ date: "2026-11-01"
 category: "comparatifs"
 excerpt: "Facturation, crédits perdus, un seul moteur : sept alternatives à Kling AI classées par type de plan, avec les prix relevés le 1er novembre 2026."
 thumbnail: "/images/blog/alternatives-kling-fiction/hero.webp"
+affiliate: true
 ---
 
 Kling te fatigue ? Commence par te demander si c'est le modèle ou le guichet qui te pose problème. Si le rendu de Kling te plaît mais que la facturation te fait peur, garde le modèle et paie ailleurs : Runway propose Kling 4.0, Higgsfield propose Kling 3.0. Si tu veux un autre moteur, choisis selon le plan. Seedance 2.5 pour les dialogues et les visages qui doivent rester les mêmes, MiniMax H3 (dans Hailuo) pour le jeu d'acteur à petit prix, Vidu pour l'animé 2D, Google Flow pour essayer sans payer. Et si c'est le film entier qui t'échappe, il te faut un outil qui part du scénario.
@@ -70,7 +71,7 @@ Le chemin le plus direct pour l'utiliser seul, c'est Dreamina, l'outil de CapCut
 
 Deux réserves. La page tarifs de Dreamina est couverte par une fenêtre de connexion quand on l'ouvre sans compte, et je n'ai pas pu en faire une capture lisible : les chiffres ci-dessus viennent du texte de la page, lu le même jour. Et l'affichage des promotions est confus : le 1er novembre, la page annonçait encore une offre « Ends October 30! ». Vérifie le prix final avant de payer.
 
-Seedance existe aussi ailleurs : chez Higgsfield, dans Runway (Seedance 2.0 Pro), et dans ScreenWeaver où Seedance 2.5 est le modèle par défaut. Si tu veux Seedance et autre chose dans le même abonnement, ce sont de meilleures portes d'entrée que Dreamina.
+Seedance existe aussi ailleurs : chez [Higgsfield](aff:higgsfield) (lien affilié), dans Runway (Seedance 2.0 Pro), et dans ScreenWeaver où Seedance 2.5 est le modèle par défaut. Si tu veux Seedance et autre chose dans le même abonnement, ce sont de meilleures portes d'entrée que Dreamina.
 
 ## Hailuo et MiniMax H3 : le jeu d'acteur au meilleur prix
 
@@ -152,7 +153,7 @@ Sources consultées le 1er novembre 2026 depuis la France, sans compte : pages t
 - Pas de capture : la page tarifs de Dreamina (fenêtre de connexion par-dessus) et Trustpilot (accès automatisé bloqué). Leurs chiffres viennent du texte des pages, lu le même jour.
 - Pas testé : aucune génération n'a été lancée dans ces outils pour cet article. Qualité d'image, vitesse et tenue des personnages ne sont pas jugées sur un test, sauf Seedance, utilisé en production sur Lost Garden.
 - Non relevé : le détail des offres gratuites de Higgsfield, Dreamina et Hailuo, les prix des abonnements Hailuo (non affichés sans connexion), le coût de Vidu Q4 au-dessus de 540p.
-- Conflit d'intérêts : l'auteur est cofondateur de ScreenWeaver. Aucun lien de cet article n'est affilié.
+- Conflit d'intérêts : l'auteur est cofondateur de ScreenWeaver. Un lien affilié vers Higgsfield est inclus dans cet article.
 
 </Methodologie>
 

@@ -5,6 +5,7 @@ dateModified: "2026-10-12"
 category: "guides"
 excerpt: "Mon stack d'outils IA de créateur en 2026, étape par étape : ce que chaque outil fait pour moi, ce que je ne lui confie pas, et comment bâtir le tien."
 thumbnail: "/images/blog/stack-creatif-2026-outils-frank-houbre/hero.webp"
+affiliate: true
 ---
 
 # Stack outils IA créateur : ce que j'utilise en 2026
@@ -13,7 +14,7 @@ Tu as ouvert trois listes « les 50 meilleurs outils IA » cette semaine. Tu as 
 
 Alors voici l'inverse d'une liste : les outils qui tournent réellement chez moi, rangés dans l'ordre où un film se fabrique. Pour chacun, je te dis ce que je lui demande, ce que je refuse de lui confier, et pourquoi il a sa place. Tu peux tout vérifier, la même sélection est publique sur ma [page liens](/liens).
 
-Sur la page /liens, plusieurs liens sont affiliés. Si tu t'abonnes en passant par eux, je touche une commission. Dans cet article, je mets les adresses officielles, sans traçage. Garde quand même ton esprit critique : un créateur qui recommande un outil a toujours un intérêt, même quand il est sincère.
+Sur la page /liens, plusieurs liens sont affiliés. Si tu t'abonnes en passant par eux, je touche une commission. Dans cet article, seul le lien principal vers Higgsfield est affilié (je le signale entre parenthèses) ; les autres adresses pointent vers les sites officiels. Garde quand même ton esprit critique : un créateur qui recommande un outil a toujours un intérêt, même quand il est sincère.
 
 ![Technicien de tournage chargeant des flight cases étiquetées au gaffer dans un utilitaire de production sur un parking de gravier à l'heure bleue](/images/blog/stack-creatif-2026-outils-frank-houbre/hero.webp)
 
@@ -68,7 +69,7 @@ C'est l'étape où les créateurs empilent le plus d'abonnements, et celle où j
 
 ### Higgsfield, l'outil principal
 
-Sur ma page liens, Higgsfield porte une étiquette claire : outil principal pour générer des vidéos et des images au quotidien. La raison tient à son fonctionnement. Higgsfield réunit plusieurs modèles sous un même compte, ce qui me permet de choisir le moteur selon le plan sans multiplier les abonnements ni les interfaces.
+Sur ma page liens, [Higgsfield](aff:higgsfield) (lien affilié) porte une étiquette claire : outil principal pour générer des vidéos et des images au quotidien. La raison tient à son fonctionnement. Higgsfield réunit plusieurs modèles sous un même compte, ce qui me permet de choisir le moteur selon le plan sans multiplier les abonnements ni les interfaces.
 
 Ce point compte plus que le nom d'un modèle, parce que les modèles changent vite. En juin, quand Higgsfield s'est présenté comme [un « Creative OS » avec Claude, Adobe et Figma](/blog/higgsfield-creative-os-claude-adobe-juin-2026), la plateforme mettait en avant Seedance 2.0 et Cinema Studio 3.0. Le 11 octobre, sa page d'accueil affiche Seedance 2.5, Nano Banana 2.1 et Cinema Studio 4.0. Quatre mois, trois versions qui bougent. Si j'avais construit mon stack autour d'un modèle précis, je l'aurais refait trois fois.
 

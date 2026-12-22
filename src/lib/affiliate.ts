@@ -20,8 +20,8 @@ export const AFFILIATE_TOOLS: readonly AffiliateTool[] = [
   {
     id: "higgsfield",
     name: "Higgsfield",
-    url: "https://goto.higgsfield.ai/YRxK5O",
-    legacyUrls: ["https://higgsfield.ai/?fpr=frank70"],
+    url: "https://higgsfield.ai/?fpr=frank70",
+    legacyUrls: ["https://goto.higgsfield.ai/YRxK5O"],
   },
   { id: "flora", name: "Flora", url: "https://dub.florafauna.ai/frank-houbre" },
   { id: "heygen", name: "HeyGen", url: "https://www.heygen.com/?sid=rewardful&via=frank-houbre" },
