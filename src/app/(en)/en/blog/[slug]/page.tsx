@@ -14,6 +14,8 @@ import { ArticleToc } from "@/components/ArticleToc";
 import { AffiliateDisclosure } from "@/components/article/AffiliateDisclosure";
 import { EnStudioToolsCta, FormationCta } from "@/components/article/FormationCta";
 import { StickyArticleCta } from "@/components/article/StickyArticleCta";
+import { ContextualOfferFloat, ContextualOfferSidebarCard } from "@/components/article/ContextualOffer";
+import { resolveContextualOffer } from "@/lib/contextual-offer";
 import { ArticleShareButtons } from "@/components/ArticleShareButtons";
 import { ARTICLE_LABELS } from "@/components/article/labels";
 import {
@@ -129,6 +131,7 @@ export default async function EnBlogArticlePage({ params }: Props) {
   });
   const modified = realModifiedDate(post.frontmatter);
   const minutes = readingTimeMinutes(raw);
+  const contextualOffer = resolveContextualOffer({ slug, content: raw, locale: "en" });
   const dateFmt = new Intl.DateTimeFormat("en-US", {
     year: "numeric",
     month: "long",
@@ -253,19 +256,27 @@ export default async function EnBlogArticlePage({ params }: Props) {
 
           <div className="mt-12 hidden xl:col-start-3 xl:mt-0 xl:block xl:justify-self-start">
             <div className="sticky top-28">
-              <EnStudioToolsCta slug={slug} compact />
+              {contextualOffer ? (
+                <ContextualOfferSidebarCard offer={contextualOffer} />
+              ) : (
+                <EnStudioToolsCta slug={slug} compact />
+              )}
               <ArticleToc items={toc} label={ARTICLE_LABELS.en.toc} />
             </div>
           </div>
         </div>
       </div>
-      <StickyArticleCta
-        href={`https://imaginode.ai/go/bl-home-a/${slug.toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 80) || "article"}`}
-        external
-        eyebrow="Imaginode · Multi-model canvas"
-        title="Compare image & video AI models side by side"
-        ctaLabel="Try now"
-      />
+      {contextualOffer ? (
+        <ContextualOfferFloat offer={contextualOffer} authorImage={person.image} />
+      ) : (
+        <StickyArticleCta
+          href={`https://imaginode.ai/go/bl-home-a/${slug.toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 80) || "article"}`}
+          external
+          eyebrow="Imaginode · Multi-model canvas"
+          title="Compare image & video AI models side by side"
+          ctaLabel="Try now"
+        />
+      )}
     </>
   );
 }

@@ -39,6 +39,8 @@ import { modifiedIso, publishedIso, realModifiedDate } from "@/lib/article-dates
 import { AffiliateDisclosure } from "@/components/article/AffiliateDisclosure";
 import { FormationCta, FormationSidebarCard } from "@/components/article/FormationCta";
 import { StickyArticleCta } from "@/components/article/StickyArticleCta";
+import { ContextualOfferFloat, ContextualOfferSidebarCard } from "@/components/article/ContextualOffer";
+import { resolveContextualOffer } from "@/lib/contextual-offer";
 import { FORMATION_PROMO_URL } from "@/lib/formation-promo";
 import { ARTICLE_LABELS } from "@/components/article/labels";
 import { baseUrl, getCategoryLabel, person, siteName } from "@/lib/site";
@@ -214,6 +216,7 @@ export default async function BlogArticlePage({ params }: Props) {
     locale: "fr",
   });
   const minutes = readingTimeMinutes(raw);
+  const contextualOffer = resolveContextualOffer({ slug, content: raw, locale: "fr" });
   const related = getRelatedPosts(slug, 3);
   const shareUrl = `${baseUrl}/blog/${slug}`;
   // Seuls les articles récents partent dans le HTML : l'index complet de la
@@ -343,19 +346,27 @@ export default async function BlogArticlePage({ params }: Props) {
 
           <div className="mt-12 hidden xl:col-start-3 xl:mt-0 xl:block xl:justify-self-start">
             <div className="sticky top-28">
-              <FormationSidebarCard />
+              {contextualOffer ? (
+                <ContextualOfferSidebarCard offer={contextualOffer} />
+              ) : (
+                <FormationSidebarCard />
+              )}
               <ArticleToc items={toc} />
               <ArticleSidebarSearch posts={sidebarPosts} currentSlug={slug} />
             </div>
           </div>
         </div>
       </div>
-      <StickyArticleCta
-        href={FORMATION_PROMO_URL}
-        eyebrow="Méthode offerte · 3 vidéos"
-        title="De l’idée au film IA crédible"
-        ctaLabel="Recevoir"
-      />
+      {contextualOffer ? (
+        <ContextualOfferFloat offer={contextualOffer} authorImage={person.image} />
+      ) : (
+        <StickyArticleCta
+          href={FORMATION_PROMO_URL}
+          eyebrow="Méthode offerte · 3 vidéos"
+          title="De l’idée au film IA crédible"
+          ctaLabel="Recevoir"
+        />
+      )}
     </>
   );
 }

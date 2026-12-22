@@ -111,6 +111,7 @@ export function FormationPromoModal() {
     if (onRessources || wasShownToday() || alreadySubscribed()) return;
 
     const t = window.setTimeout(() => {
+      if (document.querySelector("[data-contextual-offer='1']")) return;
       setOpen(true);
       markShownToday();
     }, DELAY_MS);
