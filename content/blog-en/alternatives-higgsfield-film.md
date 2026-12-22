@@ -138,7 +138,7 @@ Look elsewhere if your credits go into shots you throw away because a character'
 | A test with no credit card | Google Flow | 50 credits a day |
 | One-off shots across lots of models | Higgsfield | The widest catalog |
 
-Nothing stops you from combining two tools: write and break down in one, shoot certain shots in the other. Just don't pay for two subscriptions that do the same job.
+Nothing stops you from combining two tools: write and break down in one, shoot certain shots in the other. Just don't pay for two subscriptions that do the same job. For head-to-head matchups, see [Higgsfield vs OpenArt](/en/blog/higgsfield-vs-openart) and [Google Flow vs Higgsfield](/en/blog/google-flow-vs-higgsfield).
 
 <Methodology date="2026-10-18">
 

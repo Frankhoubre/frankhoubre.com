@@ -74,7 +74,7 @@ Attention au palier d'entrée. Starter, à 19 € hors TVA par mois, donne 270 c
 
 L'« illimité » affiché en bannière est temporaire (7 jours sur certains modèles selon l'offre) et ne marche que sur higgsfield.ai, pas via le MCP ni Canvas : c'est écrit en bas de la page tarifs. Higgsfield reste un outil de plans. Pas de scénario, et Popcorn tient la cohérence sur 8 images au maximum. J'ai détaillé ses forces et ses limites dans [mon avis sur Higgsfield](/blog/higgsfield-avis-realisateur), et ce qu'on peut prendre à sa place pour un film entier dans [les alternatives à Higgsfield](/blog/alternatives-higgsfield-film).
 
-Pour quelqu'un qui sait déjà découper ses scènes et veut comparer les moteurs plan par plan, c'est la sortie la plus naturelle de Flow : tu peux [essayer Higgsfield](aff:higgsfield) (lien affilié).
+Pour quelqu'un qui sait déjà découper ses scènes et veut comparer les moteurs plan par plan, c'est la sortie la plus naturelle de Flow : tu peux [essayer Higgsfield](aff:higgsfield) (lien affilié) ou lire mon duel [Google Flow vs Higgsfield](/blog/google-flow-vs-higgsfield).
 
 ## Runway : retoucher autant que générer
 

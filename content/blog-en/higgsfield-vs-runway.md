@@ -166,7 +166,7 @@ Go with Runway if you work on footage that already exists, yours or a client's, 
 
 Nothing stops you from using both. Generating shots in an aggregator and polishing the best ones in Runway is a real workflow. For keeping characters consistent across shots, whatever the tool, read [how to keep the same character from shot to shot](/en/blog/garder-meme-personnage-video-ia).
 
-If Higgsfield fits your profile, you can [try Higgsfield](aff:higgsfield) (affiliate link). Runway's official site is [runway.com](https://runway.com/).
+If Higgsfield fits your profile, you can [try Higgsfield](aff:higgsfield) (affiliate link). Runway's official site is [runway.com](https://runway.com/). If you're weighing other platforms too, read [Higgsfield vs OpenArt](/en/blog/higgsfield-vs-openart) and [Google Flow vs Higgsfield](/en/blog/google-flow-vs-higgsfield).
 
 <Methodology date="2026-10-25">
 

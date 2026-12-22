@@ -137,7 +137,7 @@ Pars plutôt ailleurs si tes crédits partent dans des plans jetés parce que le
 | Un test sans carte bancaire | Google Flow | 50 crédits par jour |
 | Des plans isolés avec beaucoup de modèles | Higgsfield | Le catalogue le plus large |
 
-Rien n'empêche de combiner deux outils : écrire et découper dans l'un, tourner certains plans dans l'autre. Évite seulement de payer deux abonnements qui font la même chose.
+Rien n'empêche de combiner deux outils : écrire et découper dans l'un, tourner certains plans dans l'autre. Évite seulement de payer deux abonnements qui font la même chose. Pour des duels détaillés, voir aussi [Higgsfield vs OpenArt](/blog/higgsfield-vs-openart) et [Google Flow vs Higgsfield](/blog/google-flow-vs-higgsfield).
 
 <Methodologie date="2026-10-18">
 

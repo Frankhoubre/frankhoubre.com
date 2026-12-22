@@ -165,7 +165,7 @@ Prends Runway si tu travailles sur de la vidéo qui existe déjà, la tienne ou 
 
 Rien ne t'empêche de combiner les deux. Générer tes plans dans un agrégateur et retoucher les meilleurs dans Runway est un vrai workflow. Pour la méthode de cohérence entre plans, quel que soit l'outil, lis [comment garder le même personnage d'un plan à l'autre](/blog/garder-meme-personnage-video-ia).
 
-Si Higgsfield correspond à ton profil, tu peux [essayer Higgsfield](aff:higgsfield) (lien affilié). Pour Runway, la page officielle est [runway.com](https://runway.com/).
+Si Higgsfield correspond à ton profil, tu peux [essayer Higgsfield](aff:higgsfield) (lien affilié). Pour Runway, la page officielle est [runway.com](https://runway.com/). Et si tu compares aussi d'autres plateformes, lis [Higgsfield vs OpenArt](/blog/higgsfield-vs-openart) et [Google Flow vs Higgsfield](/blog/google-flow-vs-higgsfield).
 
 <Methodologie date="2026-10-25">
 

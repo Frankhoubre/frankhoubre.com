@@ -75,7 +75,7 @@ Watch the entry tier. Starter, at €19 a month before VAT, gives you 270 credit
 
 The "unlimited" in the banner is temporary (7 days on some models, depending on the plan) and only works on higgsfield.ai, not through MCP or Canvas. It's written at the bottom of the pricing page. Higgsfield is still a shot tool: no script, and Popcorn holds consistency across 8 images at most. I covered what it does well and where it stops in [my Higgsfield review](/en/blog/higgsfield-avis-realisateur), and what to use instead for a full film in [the Higgsfield alternatives](/en/blog/alternatives-higgsfield-film).
 
-If you already break your scenes down and want to compare engines shot by shot, this is the most natural step up from Flow: you can [try Higgsfield](aff:higgsfield) (affiliate link).
+If you already break your scenes down and want to compare engines shot by shot, this is the most natural step up from Flow: you can [try Higgsfield](aff:higgsfield) (affiliate link) or read [Google Flow vs Higgsfield](/en/blog/google-flow-vs-higgsfield).
 
 ## Runway: editing as much as generating
 

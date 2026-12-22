@@ -177,7 +177,7 @@ Je cofonde ScreenWeaver, je mets donc les faits côte à côte et tu jugeras. Le
 
 </TableauComparatif>
 
-Là où Flow gagne sans discussion : le prix d'entrée, la retouche conversationnelle avec Omni, l'agent et l'accès direct aux modèles de Google. Là où ScreenWeaver va plus loin : le film part du scénario, le découpage et le storyboard restent liés au texte, et on choisit le modèle plan par plan, Veo 3.1 compris. Si tu écris d'abord, regarde ScreenWeaver. Si tu veux tourner ce soir sans payer, ouvre Flow.
+Là où Flow gagne sans discussion : le prix d'entrée, la retouche conversationnelle avec Omni, l'agent et l'accès direct aux modèles de Google. Là où ScreenWeaver va plus loin : le film part du scénario, le découpage et le storyboard restent liés au texte, et on choisit le modèle plan par plan, Veo 3.1 compris. Si tu écris d'abord, regarde ScreenWeaver. Si tu veux tourner ce soir sans payer, ouvre Flow. Et pour comparer directement Flow à un agrégateur multi-modèles, lis [Google Flow vs Higgsfield](/blog/google-flow-vs-higgsfield).
 
 Pour situer Flow parmi les autres pipelines, mon [classement des logiciels de réalisation IA](/blog/meilleurs-logiciels-realisation-ia) le place comme meilleur point d'entrée gratuit.
 
