@@ -13,7 +13,7 @@ Quand on parle de films IA dans les festivals, la réaction par défaut est souv
 
 VOIDBORN a répondu à cette question de la seule façon qui compte : en gagnant des prix.
 
-Lauréat au **Seoul International AI Film Festival**, au **Hollywood Indie Festival**, à l'**Australian AI Festival**, aux **Los Angeles Film Awards**, aux **Bangkok Movie Awards**, à **Top Shorts** et aux **Red Movie Awards**. Sélection officielle au Pulse Of Animation Festival. Et une 1re place Argent aux **Mondial Chroma Awards** dans la catégorie Dreamina.
+Lauréat au **Seoul International AI Film Festival**, au **Hollywood Indie Festival**, à l'**Australian AI Festival**, aux **Los Angeles Film Awards**, aux **Bangkok Movie Awards**, à **Top Shorts** et aux **Red Movie Awards**. Sélection officielle au Pulse Of Animation Festival. Et, aux **Mondial Chroma Awards**, une 1re place Argent et une 2e place Dreamina.
 
 Ce que je vais partager ici, ce ne sont pas des conseils génériques sur "comment faire un film IA". C'est ce qui s'est passé sur VOIDBORN : les choix qui ont compté, les erreurs qui ont coûté du temps, et ce que j'ai compris des jurys de festival après avoir soumis aux quatre coins du monde.
 
@@ -121,7 +121,7 @@ Et si tu veux comprendre comment penser la structure d'un film IA avant de gén�
 VOIDBORN a été soumis aux festivals sous forme de liens de visionnage protégés. Il n'est pas disponible en accès libre à cette date. Des informations sur une éventuelle diffusion publique seront partagées sur les profils sociaux de Frank Houbre et sur la [page presse](/presse).
 
 **Quels festivals ont primé VOIDBORN ?**
-VOIDBORN est lauréat au Seoul International AI Film Festival, au Hollywood Indie Festival, à l'Australian AI Festival, aux Los Angeles Film Awards, aux Bangkok Movie Awards, à Top Shorts et aux Red Movie Awards. Il est en sélection officielle au Pulse Of Animation Festival. Il a obtenu la 1re place Argent aux Mondial Chroma Awards (catégorie Dreamina).
+VOIDBORN est lauréat au Seoul International AI Film Festival, au Hollywood Indie Festival, à l'Australian AI Festival, aux Los Angeles Film Awards, aux Bangkok Movie Awards, à Top Shorts et aux Red Movie Awards. Il est en sélection officielle au Pulse Of Animation Festival. Aux Mondial Chroma Awards, il a obtenu une 1re place Argent et une 2e place Dreamina.
 
 **Combien de temps a pris la production de VOIDBORN ?**
 La production s'est étalée sur plusieurs semaines, avec des phases distinctes (direction artistique, génération des plans, post-production, mixage son). Ce n'est pas un projet réalisable en quelques heures. La phase de direction artistique et les itérations sur la cohérence visuelle ont pris une part importante du temps total.
