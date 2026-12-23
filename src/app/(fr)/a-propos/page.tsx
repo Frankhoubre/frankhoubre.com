@@ -25,13 +25,14 @@ const awards = [
   "SIAFF Séoul - Médaille d'argent",
   "Australian AI Festival - Winner (Melbourne)",
   "Hollywood Indie Festival - Award Winner",
+  "Los Angeles Film Awards - Award Winner",
+  "Bangkok Movie Awards - Award Winner",
+  "Top Shorts - Award Winner",
+  "Red Movie Awards - Award Winner",
   "Chroma Dreamina - Deuxième place",
 ] as const;
 const selections = [
   "Pulse of Animation Festival - Sélection officielle",
-  "Los Angeles Film Awards - Sélection officielle",
-  "Top Shorts - Sélection officielle",
-  "Bangkok Movie Awards - Finaliste",
 ] as const;
 
 export const metadata: Metadata = buildPageMetadata({

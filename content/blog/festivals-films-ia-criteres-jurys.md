@@ -159,7 +159,7 @@ Oui, et chez plusieurs festivals c'est une condition d'éligibilité. Astana exi
 
 **Un film IA peut-il concourir dans un festival généraliste ?**
 
-Oui. Le Hollywood Indie Festival et les Los Angeles Film Awards, deux festivals généralistes, ont ouvert une catégorie IA, et VOIDBORN y a été respectivement primé et sélectionné. Le film y est comparé à des œuvres de toutes techniques, et la case « techniques IA » n'existe pas dans la grille. Le juré note un court métrage, avec les mêmes exigences de récit, de cohérence et d'émotion que pour un film tourné. C'est plus difficile, et plus validant. Le festival Sparknify formalise cette logique avec une finale à l'aveugle où films IA et films tournés sont notés côte à côte, uniquement sur la qualité cinématographique et la puissance émotionnelle.
+Oui. Le Hollywood Indie Festival et les Los Angeles Film Awards, deux festivals généralistes, ont ouvert une catégorie IA, et VOIDBORN a été primé dans les deux. Le film y est comparé à des œuvres de toutes techniques, et la case « techniques IA » n'existe pas dans la grille. Le juré note un court métrage, avec les mêmes exigences de récit, de cohérence et d'émotion que pour un film tourné. C'est plus difficile, et plus validant. Le festival Sparknify formalise cette logique avec une finale à l'aveugle où films IA et films tournés sont notés côte à côte, uniquement sur la qualité cinématographique et la puissance émotionnelle.
 
 **Comment savoir quel festival correspond à mon film ?**
 

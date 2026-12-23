@@ -139,14 +139,15 @@ const awards = [
   "Seoul International AI Film Festival (SIAFF), médaille d’argent",
   "Australian AI Festival, Winner (Melbourne)",
   "Hollywood Indie Festival, Award Winner",
+  "Los Angeles Film Awards, Award Winner",
+  "Bangkok Movie Awards, Award Winner",
+  "Top Shorts, Award Winner",
+  "Red Movie Awards, Award Winner",
   "Chroma Dreamina, deuxième place",
 ] as const;
 
 const selections = [
   "Pulse of Animation Festival, sélection officielle",
-  "Los Angeles Film Awards, sélection officielle",
-  "Top Shorts, sélection officielle",
-  "Bangkok Movie Awards, finaliste",
 ] as const;
 
 const topics = [

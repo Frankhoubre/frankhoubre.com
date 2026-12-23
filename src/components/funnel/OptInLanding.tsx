@@ -78,7 +78,7 @@ export function OptInLanding({
               {hero.lede}
             </p>
             <p className="mt-5 hidden max-w-xl items-center gap-4 text-[15px] leading-snug text-stone sm:flex sm:mt-8">
-              <span className="num text-[2.4rem]">{FUNNEL_AWARDS.length}</span>
+              <span className="num text-[2.4rem]">{new Set(FUNNEL_AWARDS.map((a) => a.festival)).size}</span>
               <span>
                 <span className="block font-semibold text-cream">festivals internationaux</span>
                 <span className="text-fog">{hero.proof}</span>
