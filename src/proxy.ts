@@ -5,6 +5,7 @@ import { OPTIN_AB, drawVariant, parseVariant } from "@/lib/funnel/ab";
 import { FUNNEL_PATHS } from "@/lib/funnel/config";
 import { looksLikeBot } from "@/lib/funnel/request";
 import { funnelDateKey, getFunnelStore } from "@/lib/funnel/store";
+import { cleanNonAsciiPath } from "@/lib/non-ascii-path";
 
 /**
  * Test A/B de la page d'inscription : tirage à la première visite, gardé
@@ -53,6 +54,14 @@ function optInAbTest(request: NextRequest): NextResponse | null {
  * tableau de bord du funnel (sans passer par le fil des evenements recents).
  */
 export function proxy(request: NextRequest, event: NextFetchEvent) {
+  // FRANKHOUBRE-5 (27 décembre 2026) : un caractère non ASCII dans l'URL fait
+  // planter le rendu ISR (en-tête x-next-cache-tags), voir non-ascii-path.ts.
+  const cleanPath = cleanNonAsciiPath(request.nextUrl.pathname);
+  if (cleanPath !== null) {
+    const url = request.nextUrl.clone();
+    url.pathname = cleanPath;
+    return NextResponse.redirect(url, 308);
+  }
   const bot = detectAiCrawler(request.headers.get("user-agent"));
   if (bot) {
     const path = request.nextUrl.pathname;
