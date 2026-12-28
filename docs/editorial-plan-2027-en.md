@@ -24,3 +24,11 @@ Strategic direction confirmed by Frank Houbre on 2026-12-28: **frankhoubre.com w
 | 2027-01-19 | `seedance-2-6-vs-kling-4-5-student-guide` | Shot-by-shot model guide for AI filmmaking learners (Seedance 2.6 vs Kling 4.5 Preview / 4.0, real-face rules, Dec 28 Higgsfield EU rates) | Higgsfield (`?fpr=frank70`) + ScreenWeaver |
 | 2027-01-26 | `muse-video-2-vs-happy-wan-workflow` | Motion and budget workflow guide (Meta Muse Video 2 `$0.08/s` + `startImageExcludesRefs` vs Happy Wan 480p/720p/1080p) | Higgsfield (`?fpr=frank70`) + ScreenWeaver + AI training lead-in |
 | 2027-02-02 | `talking-ai-characters-hedra-kling-heygen-2027` | Speaking AI actors and lip-sync course guide (Hedra Dec 28 GPU/Model Factory pivot, HeyGen Avatar 6 Pro, Kling 4.5/4.0 via Higgsfield) | Double affiliate HeyGen (`&via=frank-houbre`) + Higgsfield (`?fpr=frank70`) + ScreenWeaver |
+
+## Wave 3 (Scheduled via ISR date-gating, Feb 9 to Mar 1, 2027)
+| Date | Slug (EN) | Intent / Angle | Monetization & Bridges |
+|---|---|---|---|
+| 2027-02-09 | `higgsfield-vs-runway-ai-filmmaking-2027` | Flagship studio duel: Cinema Studio 4.0 multi-model volume vs Runway Gen-4.5, Aleph 2.0, Agent/App Studio/Ads/MCP & 1-mo rollover | Higgsfield (`?fpr=frank70`) + ScreenWeaver + Imaginode API context + ElevenLabs mention |
+| 2027-02-16 | `ai-filmmaking-sound-design-elevenlabs-suno-2027` | 3-layer AI film sound guide: ElevenLabs ElevenCreative, Suno Studio & stems, native video audio, and Imaginode API audio math | ElevenLabs (`try.elevenlabs.io/4zj8lv8ns556`) + ScreenWeaver + Imaginode API benchmarks |
+| 2027-02-23 | `how-to-build-ai-character-consistency-2027` | 4-step character consistency playbook: Master Sheet, Kling 4.0 real faces, Muse Video 2 (`startImageExcludesRefs`), Nano Banana 3 hex fixes | Higgsfield (`?fpr=frank70`) + ScreenWeaver + FLORA team mention |
+| 2027-03-01 | `ai-video-budget-guide-indie-filmmakers-2027` | Verified Dec 28, 2026 project budgets w/ retry tax: 30s spec ad, 2-min festival short, 5-ep 9:16 micro-drama (API vs subscriptions) | Higgsfield (`?fpr=frank70`) + ElevenLabs (`try.elevenlabs.io/4zj8lv8ns556`) + ScreenWeaver + Imaginode API |
