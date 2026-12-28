@@ -18,9 +18,9 @@ Strategic direction confirmed by Frank Houbre on 2026-12-28: **frankhoubre.com w
 | 2027-01-05 | `higgsfield-vs-flora-ai-creative-workflow` | Learner duel: all-in-one video suite vs node-based creative canvas | Double affiliate Higgsfield (`?fpr=frank70`) + Flora + ScreenWeaver (`ContextualOffer` active) |
 | 2027-01-12 | `higgsfield-vs-ltx-studio-ai-filmmaking` | Learner duel: Cinema Studio 4.0 vs LTX Studio pre-production workflow | Higgsfield (`?fpr=frank70`) + ScreenWeaver third-way narrative studio (`ContextualOffer` active) |
 
-## Wave 2 (Planned: Weeks 4 to 6)
-| Target Week | Slug (EN) | Intent / Angle | Monetization & Bridges |
+## Wave 2 (Scheduled via ISR date-gating)
+| Date | Slug (EN) | Intent / Angle | Monetization & Bridges |
 |---|---|---|---|
-| 2027-01-19 | `seedance-2-6-vs-kling-4-5-student-guide` | Shot-by-shot model guide for AI filmmaking learners (refresh/EN mirror angle) | Higgsfield (`?fpr=frank70`) + ScreenWeaver |
-| 2027-01-26 | `muse-video-2-vs-happy-wan-workflow` | Motion and stylized video comparison adapted from Dec 2026 YouTube tests | ScreenWeaver + AI training lead-in |
-| 2027-02-02 | `talking-ai-characters-hedra-kling-heygen-2027` | Speaking AI actors and lip-sync course guide (HeyGen Avatar 6, Kling Avatar, Hedra) | Double affiliate HeyGen (`&via=frank-houbre`) + Higgsfield (`?fpr=frank70`) |
+| 2027-01-19 | `seedance-2-6-vs-kling-4-5-student-guide` | Shot-by-shot model guide for AI filmmaking learners (Seedance 2.6 vs Kling 4.5 Preview / 4.0, real-face rules, Dec 28 Higgsfield EU rates) | Higgsfield (`?fpr=frank70`) + ScreenWeaver |
+| 2027-01-26 | `muse-video-2-vs-happy-wan-workflow` | Motion and budget workflow guide (Meta Muse Video 2 `$0.08/s` + `startImageExcludesRefs` vs Happy Wan 480p/720p/1080p) | Higgsfield (`?fpr=frank70`) + ScreenWeaver + AI training lead-in |
+| 2027-02-02 | `talking-ai-characters-hedra-kling-heygen-2027` | Speaking AI actors and lip-sync course guide (Hedra Dec 28 GPU/Model Factory pivot, HeyGen Avatar 6 Pro, Kling 4.5/4.0 via Higgsfield) | Double affiliate HeyGen (`&via=frank-houbre`) + Higgsfield (`?fpr=frank70`) + ScreenWeaver |
