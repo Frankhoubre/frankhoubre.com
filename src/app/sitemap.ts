@@ -31,6 +31,8 @@ function alternates(fr: string, en: string) {
   };
 }
 
+export const revalidate = 3600;
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const posts = getAllPosts();
   const enPosts = getAllEnPosts();
