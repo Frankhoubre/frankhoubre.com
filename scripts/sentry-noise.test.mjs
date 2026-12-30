@@ -2,7 +2,7 @@
 // Lancé par `npm test` (Node 22.18+ lit le TypeScript sans compilation).
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { isBrowserNoise } from "../src/lib/sentry-noise.ts";
+import { isBrowserNoise, isLocalRequest } from "../src/lib/sentry-noise.ts";
 
 test("FRANKHOUBRE-1 : l'erreur de l'extension MetaMask est du bruit", () => {
   const event = {
@@ -98,4 +98,18 @@ test("une erreur de nos bundles reste remontée", () => {
   };
   assert.equal(isBrowserNoise(event), false);
   assert.equal(isBrowserNoise({}), false);
+});
+
+test("FRANKHOUBRE-6 : une requête vers localhost vient d'un poste local, pas de la production", () => {
+  assert.equal(isLocalRequest({ request: { method: "POST", url: "http://localhost:3101/api/buzz/event" } }), true);
+  assert.equal(isLocalRequest({ request: { url: "http://127.0.0.1:3000/" } }), true);
+  assert.equal(isLocalRequest({ request: { url: "http://[::1]:3000/" } }), true);
+  assert.equal(isLocalRequest({ request: { url: "http://macbook-pro.local:3000/" } }), true);
+});
+
+test("une requête du site public reste remontée", () => {
+  assert.equal(isLocalRequest({ request: { url: "https://frankhoubre.com/api/buzz/event" } }), false);
+  assert.equal(isLocalRequest({ request: { url: "https://www.frankhoubre.com/" } }), false);
+  assert.equal(isLocalRequest({ request: { url: "pas une url" } }), false);
+  assert.equal(isLocalRequest({}), false);
 });

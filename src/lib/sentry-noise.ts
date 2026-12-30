@@ -69,3 +69,25 @@ export function isBrowserNoise(event: NoiseEvent): boolean {
   const frames = values.flatMap((v) => v.stacktrace?.frames ?? []);
   return frames.length > 0 && frames.every((f) => EXTENSION_FRAME.test(f.filename ?? ""));
 }
+
+// FRANKHOUBRE-6 (30 décembre 2026) : « FUNNEL_SECRET (ou FUNNEL_ADMIN_TOKEN)
+// manquant » sur POST /api/buzz/event, levé par un `next start` lancé sur un
+// poste de travail (http://localhost:3101, serveur macbook-pro-de-frank) sans
+// .env.local complet. NODE_ENV vaut alors "production", donc Sentry est actif
+// et range l'événement en production alors que le site public n'est pas
+// concerné. Sur Vercel l'URL de la requête porte toujours le vrai domaine :
+// une requête vers localhost ne vient que d'une machine locale. Branché dans
+// beforeSend de src/sentry.server.config.ts et src/sentry.edge.config.ts.
+const LOCAL_HOST = /^(localhost|127(\.\d{1,3}){3}|0\.0\.0\.0|\[::1\]|[\w-]+\.local)$/i;
+
+type LocalEvent = { request?: { url?: string } };
+
+export function isLocalRequest(event: LocalEvent): boolean {
+  const url = event.request?.url;
+  if (typeof url !== "string" || url === "") return false;
+  try {
+    return LOCAL_HOST.test(new URL(url).hostname);
+  } catch {
+    return false;
+  }
+}
