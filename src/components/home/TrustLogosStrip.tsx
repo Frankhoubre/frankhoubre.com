@@ -6,17 +6,58 @@ import {
 
 function LogoMark({ id }: { id: string }) {
   switch (id) {
-    case "bbc":
+    case "le-figaro":
       return (
-        <span className="inline-flex items-center gap-[2px]" aria-hidden>
-          {["B", "B", "C"].map((ch, i) => (
-            <span
-              key={i}
-              className="inline-flex h-[18px] w-[18px] items-center justify-center rounded-[2px] bg-[#1d1d1f] text-[10px] font-bold leading-none text-white"
-            >
-              {ch}
-            </span>
-          ))}
+        <span className="inline-flex h-[18px] w-[18px] items-center justify-center rounded-[4px] bg-[#1d1d1f] font-serif text-[11px] font-bold leading-none text-white" aria-hidden>
+          F
+        </span>
+      );
+    case "les-echos":
+      return (
+        <span className="inline-flex h-[18px] w-[18px] items-center justify-center rounded-[4px] bg-[#b91c1c] font-serif text-[11px] font-bold leading-none text-white" aria-hidden>
+          É
+        </span>
+      );
+    case "france-bleu":
+      return (
+        <span className="inline-flex h-[18px] w-[18px] items-center justify-center rounded-full bg-[#0a48c8] text-[9.5px] font-black leading-none text-white" aria-hidden>
+          FB
+        </span>
+      );
+    case "jde":
+      return (
+        <span className="inline-flex h-[18px] items-center justify-center rounded-[4px] bg-[#1d1d1f] px-1 text-[9.5px] font-extrabold tracking-tight text-white" aria-hidden>
+          JE
+        </span>
+      );
+    case "dna":
+      return (
+        <span className="inline-flex items-center rounded-[4px] bg-[#1d1d1f] px-1.5 py-0.5 text-[10.5px] font-black tracking-wide text-white">
+          DNA
+        </span>
+      );
+    case "republicain-lorrain":
+      return (
+        <span className="inline-flex h-[18px] items-center justify-center rounded-[4px] bg-[#1d1d1f] px-1 text-[9.5px] font-extrabold tracking-tight text-white" aria-hidden>
+          RL
+        </span>
+      );
+    case "jds":
+      return (
+        <span className="inline-flex items-center rounded-[4px] bg-[#0a48c8] px-1.5 py-0.5 text-[10.5px] font-black tracking-wide text-white">
+          JDS
+        </span>
+      );
+    case "01-summit":
+      return (
+        <span className="inline-flex h-[18px] items-center justify-center rounded-[4px] bg-[#1d1d1f] px-1 text-[9.5px] font-bold tracking-tight text-white" aria-hidden>
+          0→1
+        </span>
+      );
+    case "shaike":
+      return (
+        <span className="inline-flex h-[18px] w-[18px] items-center justify-center rounded-full bg-[#1d1d1f] text-[10px] font-black leading-none text-white" aria-hidden>
+          S
         </span>
       );
     case "imdb":
@@ -96,12 +137,12 @@ function LogoMark({ id }: { id: string }) {
 }
 
 function LogoBadge({ item, locale }: { item: PartnerLogo; locale: "fr" | "en" }) {
-  const showTextName = !["bbc", "imdb", "tmdb"].includes(item.id);
+  const showTextName = !["imdb", "tmdb", "dna", "jds"].includes(item.id);
   const content = (
-    <span className="inline-flex shrink-0 items-center gap-2.5 rounded-full border border-black/[0.07] bg-white px-4 py-2 text-[#1d1d1f]/80 shadow-[0_1px_2px_rgb(0_0_0/0.03)] transition-[border-color,color,box-shadow] duration-200 hover:border-black/[0.16] hover:text-[#1d1d1f] hover:shadow-[0_6px_18px_-10px_rgb(0_0_0/0.16)]">
+    <span className="inline-flex shrink-0 items-center gap-2 rounded-full border border-black/[0.07] bg-white px-3.5 py-1.5 text-[#1d1d1f]/80 shadow-[0_1px_2px_rgb(0_0_0/0.03)] transition-[border-color,color,box-shadow] duration-200 hover:border-black/[0.16] hover:text-[#1d1d1f] hover:shadow-[0_6px_18px_-10px_rgb(0_0_0/0.16)]">
       <LogoMark id={item.id} />
       {showTextName ? (
-        <span className="whitespace-nowrap text-[13.5px] font-semibold tracking-[-0.015em]">
+        <span className="whitespace-nowrap text-[13px] font-semibold tracking-[-0.015em]">
           {item.name}
         </span>
       ) : null}
@@ -130,35 +171,24 @@ function LogoBadge({ item, locale }: { item: PartnerLogo; locale: "fr" | "en" })
 }
 
 /**
- * Double bandeau défilant de crédibilité : « Soutenu par » et « Vu sur ».
+ * Double bandeau fixe de crédibilité : « Soutenu par » et « Vu sur ».
  * Aucune mention non vérifiée.
  */
 export function TrustLogosStrip({ locale = "fr" }: { locale?: "fr" | "en" }) {
   const isEn = locale === "en";
 
-  const renderTrack = (items: readonly PartnerLogo[], dir: "left" | "right", speed: string, label: string) => (
-    <div className="grid grid-cols-1 items-center gap-3 md:grid-cols-[9rem_minmax(0,1fr)] md:gap-5">
+  const renderRow = (items: readonly PartnerLogo[], label: string) => (
+    <div className="grid grid-cols-1 items-start gap-3 md:grid-cols-[9rem_minmax(0,1fr)] md:items-center md:gap-5">
       <p className="text-[12px] font-semibold uppercase tracking-[0.06em] text-[#6e6e73]">
         {label}
       </p>
-      <div className="marquee" aria-label={label}>
-        <div
-          className={`marquee-track ${dir === "left" ? "marquee-left" : "marquee-right"}`}
-          style={{ animationDuration: speed }}
-        >
-          {[0, 1].map((copy) => (
-            <div
-              key={copy}
-              className="flex shrink-0 items-center gap-3 pr-3"
-              aria-hidden={copy === 1 || undefined}
-            >
-              {items.map((item) => (
-                <LogoBadge key={`${copy}-${item.id}`} item={item} locale={locale} />
-              ))}
-            </div>
-          ))}
-        </div>
-      </div>
+      <ul className="flex flex-wrap items-center gap-2.5 sm:gap-3" aria-label={label}>
+        {items.map((item) => (
+          <li key={item.id}>
+            <LogoBadge item={item} locale={locale} />
+          </li>
+        ))}
+      </ul>
     </div>
   );
 
@@ -168,9 +198,9 @@ export function TrustLogosStrip({ locale = "fr" }: { locale?: "fr" | "en" }) {
       aria-label={isEn ? "Backed by and featured on" : "Soutenu par et vu sur"}
     >
       <div className="container-x space-y-4">
-        {renderTrack(SUPPORTED_BY_LOGOS, "left", "42s", isEn ? "Backed by" : "Soutenu par")}
+        {renderRow(SUPPORTED_BY_LOGOS, isEn ? "Backed by" : "Soutenu par")}
         <div className="border-t border-black/[0.06]" aria-hidden />
-        {renderTrack(SEEN_ON_LOGOS, "right", "48s", isEn ? "Featured on" : "Vu sur")}
+        {renderRow(SEEN_ON_LOGOS, isEn ? "Featured on" : "Vu sur")}
       </div>
     </section>
   );

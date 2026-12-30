@@ -1,7 +1,7 @@
 /**
  * Données vérifiées partagées entre les pages d'accueil FR et EN.
- * Sources : FilmFreeway (relevé du 23 déc. 2026), /presse, /lib/ressources/links.ts,
- * dossier interview-bbc (knowledge-base.md) et dossiers Vimeo des films.
+ * Sources : FilmFreeway (relevé du 23 déc. 2026), Wikidata Q139094807
+ * (articles presse vérifiés), /presse, /lib/ressources/links.ts et dossiers Vimeo des films.
  * Aucun prix, chiffre ou partenaire inventé.
  */
 
@@ -67,9 +67,45 @@ export const SUPPORTED_BY_LOGOS: readonly PartnerLogo[] = [
 ];
 
 export const SEEN_ON_LOGOS: readonly PartnerLogo[] = [
-  { id: "bbc", name: "BBC" },
+  {
+    id: "le-figaro",
+    name: "Le Figaro",
+    href: "https://www.lefigaro.fr/secteur/high-tech/2016/05/08/32001-20160508ARTFIG00085-le-concours-lepine-fait-la-part-belle-a-la-tech.php",
+  },
+  {
+    id: "les-echos",
+    name: "Les Échos",
+    href: "https://www.lesechos.fr/2017/03/mymusicteacher-soriente-vers-la-coree-du-sud-155489",
+  },
+  {
+    id: "france-bleu",
+    name: "France Bleu",
+    href: "https://www.radiofrance.fr/ici/podcasts/ils-font-bouger-la-lorraine/franck-houbre-et-antonin-kalk-de-my-music-teacher-3683170",
+  },
+  {
+    id: "jde",
+    name: "Le Journal des Entreprises",
+    href: "https://www.lejournaldesentreprises.com/article/lorraine-my-music-teacher-leve-200000-eu-31321",
+  },
+  {
+    id: "dna",
+    name: "DNA",
+    href: "https://www.dna.fr/edition-de-haguenau/2015/10/08/des-bancs-de-l-iut-au-concours-lepine",
+  },
+  {
+    id: "republicain-lorrain",
+    name: "Le Républicain Lorrain",
+    href: "https://www.republicain-lorrain.fr/edition-de-sarrebourg-chateau-salins/2016/05/13/my-music-teacher-en-or-au-concours-lepine",
+  },
+  {
+    id: "jds",
+    name: "JDS",
+    href: "https://www.jds.fr/strasbourg/actu/il-a-dessine-seul-chaque-personnage-a-la-main-et-cree-un-anime-dark-fantasy-de-17-minutes-grace-a-l-ia-depuis-strasbourg-1597120_A",
+  },
   { id: "lepine", name: "Concours Lépine" },
   { id: "french-tech", name: "La French Tech Est" },
+  { id: "01-summit", name: "0→1 Summit", href: "https://www.01summit.com/frank-houbre" },
+  { id: "shaike", name: "Shaike", href: "https://shaike.ai/shaiker/frank-houbre/" },
   { id: "imdb", name: "IMDb", href: "https://www.imdb.com/name/nm17957426/" },
   { id: "tmdb", name: "TMDB", href: "https://www.themoviedb.org/person/5867078-frank-houbre" },
   { id: "filmfreeway", name: "FilmFreeway", href: "https://filmfreeway.com/FrankHOUBRE" },
@@ -213,7 +249,7 @@ export const REALISATIONS: readonly FilmItem[] = [
     badge: { fr: "Vimeo · ScreenWeaver", en: "Vimeo · ScreenWeaver" },
     provider: "vimeo",
     videoId: "1164434045",
-    poster: "/images/home/gallery/shot-01.webp",
+    poster: "/images/ressources/ronces-plan-film.webp",
     embedUrl: "https://player.vimeo.com/video/1164434045",
     watchHref: "https://vimeo.com/1164434045",
     watchLabel: { fr: "Voir sur Vimeo", en: "Watch on Vimeo" },
