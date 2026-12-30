@@ -1,9 +1,9 @@
 ---
-title: "AI Video Budget Guide for Indie Filmmakers (2027 Real-World Costs)"
+title: "AI Video Budget Guide for Indie Filmmakers (2027)"
 date: "2027-03-01"
 dateModified: "2026-12-28"
 category: "guides"
-excerpt: "Exact Dec 28, 2026 AI filmmaking budgets with retry tax factored in: 30-second spec ad, 2-minute festival short, and 5-episode 9:16 micro-drama across API and subscriptions."
+excerpt: "Real Dec 28, 2026 AI film budgets with retry tax included: 30s spec ad, 2-minute festival short, and 5-episode vertical 9:16 micro-drama costs."
 thumbnail: "/images/blog/ai-video-budget-guide-indie-filmmakers-2027/hero.webp"
 affiliate: true
 ---

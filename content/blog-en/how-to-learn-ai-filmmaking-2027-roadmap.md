@@ -3,7 +3,7 @@ title: "How to Learn AI Filmmaking in 2027: My 4-Stage Roadmap"
 date: "2026-12-30"
 dateModified: "2026-12-28"
 category: "guides"
-excerpt: "A practical 2027 roadmap to learn AI filmmaking without burning credits: 4 stages from script to final cut, real Dec 2026 budgets, and the traps I see every week."
+excerpt: "A practical 2027 roadmap to learn AI filmmaking without burning credits: 4 stages from script to final cut, Dec 2026 budgets, and key traps."
 thumbnail: "/images/blog/how-to-learn-ai-filmmaking-2027-roadmap/hero.webp"
 affiliate: true
 ---
@@ -90,6 +90,8 @@ Also protect your wallet with platform rules. On [Higgsfield](https://higgsfield
 
 This is the secret weapon almost nobody teaches properly. Viewers will forgive a slightly imperfect AI background. They will click off in two seconds if the voice sounds robotic or the scene sits in dead silence.
 
+<Screenshot src="elevenlabs-pricing-2026-12-28.webp" alt="ElevenLabs pricing page captured December 28, 2026 showing Free, Starter 6 dollars, and Creator 22 dollars monthly tiers" caption="ElevenLabs entry pricing (Dec 28, 2026): voice, dialogue, and SFX remain under 5% of most film budgets." source="https://elevenlabs.io/pricing" capturedAt="2026-12-28" />
+
 ![4-Layer Sound Design & J-Cut Edit Anatomy: Dialogue/VO, continuous room tone, synced foley, and score on separate tracks with overlapping J-cut transitions.](/images/blog/how-to-learn-ai-filmmaking-2027-roadmap/schema-4.webp)
 
 Sound carries half the realism of an AI film. Build it in four layers:
@@ -106,6 +108,10 @@ Finish with a light, unified color grade and a consistent layer of subtle film g
 ## Realistic monthly budget breakdown (verified Dec 28, 2026)
 
 You do not need a $300/month software stack to learn AI filmmaking properly. Every figure below comes from official pricing pages checked on **December 28, 2026**. I keep each platform in its native billing currency so nothing is distorted by guessed exchange rates.
+
+<Screenshot src="flora-pricing-2026-12-28.webp" alt="FLORA pricing page captured December 28, 2026 showing Free, Starter 18 dollars per seat, Pro 50 dollars, and Max 200 dollars" caption="FLORA pricing (USD, Dec 28, 2026): every seat adds its dollar value directly to a shared workspace pool." source="https://flora.ai/pricing" capturedAt="2026-12-28" />
+
+<Screenshot src="ltx-pricing-2026-12-28.webp" alt="LTX Studio EUR pricing page captured December 28, 2026 showing Free, Lite 12 euros annual, Standard 28 euros annual, and Pro tiers" caption="LTX Studio EUR pricing (Dec 28, 2026): free 800 one-time credits to test pre-viz before committing." source="https://ltx.io/studio/pricing" capturedAt="2026-12-28" />
 
 <Screenshot src="higgsfield-pricing-2026-12-28.webp" alt="Higgsfield annual pricing page captured December 28, 2026 showing Starter 19 euros excl. VAT, Plus 30 euros annual promo, and Ultra 45 euros annual promo" caption="Higgsfield EU excl. VAT pricing verified December 28, 2026. Check the crossed-out monthly renewal rates before committing." source="https://higgsfield.ai/pricing" capturedAt="2026-12-28" />
 

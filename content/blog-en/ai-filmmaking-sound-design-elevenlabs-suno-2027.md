@@ -1,9 +1,9 @@
 ---
-title: "AI Filmmaking Sound Design in 2027: ElevenLabs, Suno, and Native Audio"
+title: "AI Film Sound Design (2027): ElevenLabs, Suno & Audio"
 date: "2027-02-16"
 dateModified: "2026-12-28"
 category: "guides"
-excerpt: "How to mix voiceover, SFX, and original scores for AI short films in 2027: verified Dec 28, 2026 ElevenLabs & Suno pricing, native audio rules, and Imaginode API costs."
+excerpt: "Mix voiceover, SFX, and scores for AI short films in 2027: verified Dec 28, 2026 ElevenLabs and Suno pricing, native audio rules, and API costs."
 thumbnail: "/images/blog/ai-filmmaking-sound-design-elevenlabs-suno-2027/hero.webp"
 affiliate: true
 ---
@@ -132,6 +132,8 @@ Here is the exact workflow I teach students:
 ## Keeping dialogue, cues, and shots aligned before editing
 
 The single biggest audio time-waster in AI filmmaking is generating 12 minutes of voiceover and music *before* cutting bloated scenes from the script. Keep your script lean in [ScreenWeaver](https://screenweaver.ai) (full disclosure: I co-founded it). Because the **Screenwriter tier is $0**, you can read your dialogue out loud, trim every filler line, and mark exact SFX beats and music transitions right inside the scene breakdown before generating a single audio credit.
+
+<Screenshot src="screenweaver-pipeline-2026-10-19.webp" alt="ScreenWeaver screenplay and storyboard workspace keeping dialogue cues tied to shots" caption="Lock dialogue durations inside your screenplay and storyboard before generating music or final video." source="https://www.screenweaver.ai" capturedAt="2026-10-19" />
 
 ![Exact 4-Stem Timeline Setup for AI Short Films: DAW layout separating dialogue, room tone, foley, and score with J-cut markers.](/images/blog/ai-filmmaking-sound-design-elevenlabs-suno-2027/schema-3.webp)
 

@@ -1,9 +1,9 @@
 ---
-title: "Seedance 2.6 vs Kling 4.5: A Student's Guide to Shot Selection"
+title: "Seedance 2.6 vs Kling 4.5: Student Shot Selection Guide"
 date: "2027-01-19"
 dateModified: "2026-12-28"
 category: "comparatifs"
-excerpt: "Seedance 2.6 or Kling 4.5 for your AI short film? Verified Dec 2026 specs, real-face rules, Imaginode API costs, Higgsfield pricing, and which shots fit each model."
+excerpt: "Seedance 2.6 or Kling 4.5 for your AI short film? Verified Dec 2026 specs, real-face rules, API credit costs, and shot-by-shot selection."
 thumbnail: "/images/blog/seedance-2-6-vs-kling-4-5-student-guide/hero.webp"
 affiliate: true
 ---
@@ -116,6 +116,8 @@ Stop treating AI model selection like brand loyalty. Pick per shot inside the sa
 ## Why your shot list still belongs in a script tool
 
 Knowing the difference between Seedance 2.6 and Kling 4.5 will not rescue a muddled script. When learners jump straight into a video console without locking dialogue, beat order, and shot sizes, they burn 80% of their credits generating pretty clips that do not cut together.
+
+<Screenshot src="screenweaver-pipeline-2026-10-19.webp" alt="ScreenWeaver script-to-storyboard pipeline connecting scenes directly to multi-model video shots" caption="ScreenWeaver links your screenplay directly to shot lists and character references before you spend video credits." source="https://www.screenweaver.ai" capturedAt="2026-10-19" />
 
 That is why we built [ScreenWeaver](https://www.screenweaver.ai/) (full disclosure: I co-founded it). Screenwriting is free, and your breakdown, storyboard frames, character sheets, and video nodes stay linked to the scene. When you rewrite line 14, you immediately see which shots change. And on Auteur or Studio plans during our staged rollout, you can connect your existing Higgsfield account to spend Higgsfield credits inside ScreenWeaver video nodes (plus 10 ScreenWeaver credits per run; Higgsfield Unlimited perks do not apply over external connections).
 

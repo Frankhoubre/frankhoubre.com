@@ -1,9 +1,9 @@
 ---
-title: "How to Build AI Character Consistency Across Every Shot (2027 Guide)"
+title: "AI Character Consistency Across Every Shot (2027 Guide)"
 date: "2027-02-23"
 dateModified: "2026-12-28"
 category: "guides"
-excerpt: "A repeatable 4-step AI character consistency workflow for 2027 filmmakers: master sheets, Kling 4.0 real-face rules, Muse Video 2 multi-ref traps, and Nano Banana 3 fixes."
+excerpt: "A repeatable 4-step character consistency workflow for 2027: master sheets, Kling 4.0 real-face rules, Muse Video 2 refs, and Nano Banana 3 fixes."
 thumbnail: "/images/blog/how-to-build-ai-character-consistency-2027/hero.webp"
 affiliate: true
 ---
@@ -87,6 +87,8 @@ Why **Kling 4.0** stays my #1 close-up actor model in 2027:
 ## Step 3: Muse Video 2 (20 refs) and stylized Seedance 2.6 (30 refs)
 
 Not every shot in a short film is a tight realistic human close-up. Establishing wide shots, hallway walks, car interiors, crowd scenes, animated worlds, and action beats need **broader environmental memory**. That is where **Meta Muse Video 2** (up to **20 references**) and **Seedance 2.6** (up to **30 references**, for stylized/non-photorealistic human faces) take over.
+
+<Screenshot src="higgsfield-pricing-2026-12-28.webp" alt="Higgsfield EU excl. VAT pricing page captured December 28, 2026 listing Starter, Plus, and Ultra credit bundles" caption="Higgsfield pricing (EU excl. VAT, Dec 28, 2026): always factor retry passes when budgeting character-heavy scenes." source="https://higgsfield.ai/pricing" capturedAt="2026-12-28" />
 
 
 ![Model-by-Model Reference Rules (Dec 2026): Check each model's real input constraints before planning a multi-character scene.](/images/blog/how-to-build-ai-character-consistency-2027/schema-2.webp)

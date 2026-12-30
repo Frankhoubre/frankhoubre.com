@@ -1,9 +1,9 @@
 ---
-title: "Talking AI Characters in 2027: HeyGen, Kling, and the Hedra Pivot"
+title: "Talking AI Characters 2027: HeyGen, Kling & Hedra Pivot"
 date: "2027-02-02"
 dateModified: "2026-12-28"
 category: "comparatifs"
-excerpt: "HeyGen vs Kling/Higgsfield vs Hedra in Dec 2026: Hedra pivoted its main site to GPU compute and Model Factory. Verified pricing, Avatar 6 Pro, and real workflows."
+excerpt: "HeyGen vs Kling/Higgsfield vs Hedra (Dec 2026): Hedra pivoted to GPU compute. Verified pricing, Avatar 6 Pro, and real dialogue workflows."
 thumbnail: "/images/blog/talking-ai-characters-hedra-kling-heygen-2027/hero.webp"
 affiliate: true
 ---

@@ -1,9 +1,9 @@
 ---
-title: "Muse Video 2 vs Happy Wan: Fast 720p Audio or 45-Second Multi-Ref?"
+title: "Muse Video 2 vs Happy Wan: 720p Audio or 45s Multi-Ref?"
 date: "2027-01-26"
 dateModified: "2026-12-28"
 category: "comparatifs"
-excerpt: "Meta Muse Video 2 vs Alibaba Happy Wan: verified Dec 2026 Imaginode rates ($0.08/s vs $0.068 to $0.28/s), the startImageExcludesRefs trap, and Higgsfield math."
+excerpt: "Meta Muse Video 2 vs Alibaba Happy Wan: verified Dec 2026 API rates ($0.08/s vs $0.068 to $0.28/s), ref traps, and Higgsfield bundle math."
 thumbnail: "/images/blog/muse-video-2-vs-happy-wan-workflow/hero.webp"
 affiliate: true
 ---
@@ -122,6 +122,8 @@ Here is the three-step loop I recommend in my AI filmmaking training notes when 
 ## Keep drafts and final cuts connected to your script
 
 When you bounce between Muse Video 2 drafts, Happy Wan 1080p renders, and external upscalers, folder chaos becomes your real bottleneck. You forget which shot matches line 32 of your dialogue or which reference pack went into Take 4.
+
+<Screenshot src="screenweaver-pipeline-2026-10-19.webp" alt="ScreenWeaver production workspace tying draft and final clips to the screenplay" caption="ScreenWeaver keeps draft passes, locked sheets, and final renders tied to the exact scene they belong to." source="https://www.screenweaver.ai" capturedAt="2026-10-19" />
 
 That is the exact workflow gap [ScreenWeaver](https://www.screenweaver.ai/) (disclosure: I co-founded it) is designed to close. Writing your screenplay is free, and your breakdown, storyboard frames, character references, and video nodes live side by side in the same project. On Auteur and Studio plans during the staged rollout, you can even connect your Higgsfield balance directly inside ScreenWeaver video nodes (plus 10 ScreenWeaver credits per run; Higgsfield Unlimited perks do not transfer over external connections).
 
