@@ -132,6 +132,8 @@ If you generate only 15 to 25 hero shots a month and hate resets, consider pay-a
 | Heavy multi-model experimenter on tight yearly budget | Higgsfield Ultra annual (€45/mo excl. VAT) | Lowest listed per-video cost on Seedance 2.6 (86/mo) and Happy Wan (600/mo), just remember promo renewal rules |
 | Technical developer / automated pipeline | Runway MCP or Imaginode API | Scriptable endpoints without paying for unused subscription days |
 
+![What 1 Monthly Starter Pool Buys You (Dec 2026): stacked capacity breakdown across Runway Standard and Higgsfield Starter.](/images/blog/higgsfield-vs-runway-ai-filmmaking-2027/schema-3.webp)
+
 > **Frank's filmmaking rule:** do not pick a platform because of its best demo reel. Pick the platform that makes your **worst mistake cheapest**. On Runway, testing a bad camera move on **Gen-4.5 (60 cr)** costs half as much as Seedance 2.6 (128 cr). On Higgsfield, blocking on **Happy Wan** or **Seedance 2.6 Flash** before touching full Seedance 2.6 saves 70% of your month's budget.
 
 ## Lock your script and shot list before opening either studio

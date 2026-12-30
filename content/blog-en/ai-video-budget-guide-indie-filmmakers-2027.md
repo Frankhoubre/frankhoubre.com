@@ -12,7 +12,7 @@ Ask ten creators what an AI short film costs in 2027 and nine quote a demo fanta
 
 *Disclosure: I co-founded [ScreenWeaver](https://screenweaver.ai). Disclosed affiliate links: [Higgsfield](https://higgsfield.ai/?fpr=frank70) and [ElevenLabs](https://try.elevenlabs.io/4zj8lv8ns556) (commission earned at no extra cost to you). All rates verified December 28, 2026.*
 
-![2027 indie filmmaker AI video budget guide graphic covering 30s spec ad, 2-min festival short, 5-episode vertical micro-drama, and VO & score under 5% of total spend](/images/blog/ai-video-budget-guide-indie-filmmakers-2027/hero.webp)
+![35mm documentary photograph of a bright minimalist pale oak desk by a tall window with an open ruled budget notebook, cobalt bookmark ribbon, brass fountain pen, brushed aluminum laptop, ceramic espresso cup, and cinema lens](/images/blog/ai-video-budget-guide-indie-filmmakers-2027/hero.webp)
 
 ## Verified December 28, 2026 rate card (your single source of truth)
 
@@ -54,6 +54,8 @@ Never build a film budget off countdown banners or outdated 2025 YouTube reviews
 ## Understanding the retry tax (2.5x to 3.3x)
 
 Judge any AI budget by **generated clips per kept shot**: **2.0x to 2.5x** for simple ads, **3.0x** for narrative shorts with acting, and **3.3x+** for serialized micro-dramas. Use **tiered retrying**: burn failed takes at **480p/720p** (`15 cr` to `57 cr`), never at **1080p hero rates** (`141 cr` to `390 cr`).
+
+![Where Credits Actually Go on a 2-Minute Short: stacked budget split comparing naive direct 1080p generation versus draft-first hybrid routing.](/images/blog/ai-video-budget-guide-indie-filmmakers-2027/schema-3.webp)
 
 
 ![Sample Indie Production Spend (Incl. 2.5x Retry Tax): Illustrative API-grade budgets using 1.2x video margin + ElevenLabs audio, factoring 2.5 takes per kept shot.](/images/blog/ai-video-budget-guide-indie-filmmakers-2027/schema-1.webp)
@@ -154,6 +156,8 @@ Goal: five 60-second vertical episodes (5 minutes total runtime), ~12 final shot
 3. **Never confuse annual promos with monthly cash flow.** Lock annual discounts (Higgsfield, Runway, Suno) *only* after shipping one full finished film on monthly billing.
 4. **Exploit the under-5% audio leverage.** In all three budgets above, audio stayed between **1.7% and 2.7%** of API spend! Upgrade your voice, SFX, and stem-split music before paying for 4K video upscales.
 5. **Fix continuity in stills, not video.** Follow our [2027 AI character consistency guide](/en/blog/how-to-build-ai-character-consistency-2027) and edit broken props in **Nano Banana 3** (`6 cr/img` on Runway) instead of burning `141 cr` to `390 cr` rerolling video clips.
+
+<Screenshot src="screenweaver-tarifs-2026-10-19.webp" alt="ScreenWeaver pricing tiers showing free screenwriting entry alongside connected production studio plans" caption="ScreenWeaver lets you draft, break down, and trim wasted scenes for free before spending video credits." source="https://www.screenweaver.ai/pricing" capturedAt="2026-10-19" />
 
 > **Frank's filmmaking rule:** **budget your time like a real producer, not just your credits.** If a subscription saves you four hours of manual file juggling for an extra €20 a month, that is the cheapest upgrade on set. Conversely, if a flashy 4K render costs 4x more without moving the audience emotionally, downgrade it to 720p and spend an extra evening tightening the edit.
 

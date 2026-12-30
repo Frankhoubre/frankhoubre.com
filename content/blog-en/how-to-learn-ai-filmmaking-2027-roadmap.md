@@ -30,6 +30,8 @@ That is why I teach this in four strict stages. Do not jump to Stage 3 until Sta
 
 Before you touch an image model or a video engine, write a 60-to-90-second scene that actually works on the page. Two characters, one location, one clear conflict, one turn at the end. Nothing epic yet. Do not start with a 15-minute sci-fi trilogy.
 
+<Screenshot src="screenweaver-pipeline-2026-10-19.webp" alt="ScreenWeaver connected production pipeline showing script, storyboard, and shot generation linked inside one workspace" caption="ScreenWeaver connects your screenplay directly to storyboard frames and shot generation so you stop managing five disconnected tabs." source="https://www.screenweaver.ai" capturedAt="2026-10-19" />
+
 
 ![The 4-Stage AI Filmmaking Roadmap: Order matters: master structure and continuity before spending credits on high-resolution video.](/images/blog/how-to-learn-ai-filmmaking-2027-roadmap/schema-1.webp)
 
@@ -48,6 +50,8 @@ If you need a clean screenplay workspace, screenwriting in [ScreenWeaver](https:
 
 This is where amateur AI films fall apart. A character walks through a door with short brown hair and a leather jacket, and cuts to the reverse angle with a completely different face and collar.
 
+![What a Production-Ready Character Sheet Includes: four neutral turnaround angles (front, 3-quarter, profile, back) plus a locked lens, lighting, and color bible.](/images/blog/how-to-learn-ai-filmmaking-2027-roadmap/schema-3.webp)
+
 When you work with recurring characters or locations, you have to build what we call **character sheets** and **location anchors**:
 
 - **Character sheets:** clean front view, three-quarter view, side profile, and back view on a neutral background. If you skip the back view, the model invents one every time the character turns around.
@@ -64,6 +68,8 @@ For a quick side-by-side of which platforms handle strong visual control versus 
 ## Stage 3: AI video engines and shot direction (Weeks 5 to 8)
 
 Only now do you pay for video generations. And remember something crucial: **picking the right video engine is empirical**. Nobody learns it from a Twitter thread. You run the same kind of shot across two or three models and note what each one handles well and where it breaks.
+
+<Screenshot src="higgsfield-studio-2026-12-22.webp" alt="Higgsfield Cinema Studio 4.0 showing camera controls, lighting setup, up to 50 references, and exact credit cost displayed before generating" caption="Higgsfield Cinema Studio 4.0 displays exact credit cost and optical camera controls before you spend a single credit." source="https://higgsfield.ai/cinema-studio" capturedAt="2026-12-22" />
 
 
 ![Entry Monthly Tiers to Learn Without Overpaying: Verified Dec 28, 2026 entry prices across core filmmaking tools (currencies as listed).](/images/blog/how-to-learn-ai-filmmaking-2027-roadmap/schema-2.webp)
@@ -84,6 +90,8 @@ Also protect your wallet with platform rules. On [Higgsfield](https://higgsfield
 
 This is the secret weapon almost nobody teaches properly. Viewers will forgive a slightly imperfect AI background. They will click off in two seconds if the voice sounds robotic or the scene sits in dead silence.
 
+![4-Layer Sound Design & J-Cut Edit Anatomy: Dialogue/VO, continuous room tone, synced foley, and score on separate tracks with overlapping J-cut transitions.](/images/blog/how-to-learn-ai-filmmaking-2027-roadmap/schema-4.webp)
+
 Sound carries half the realism of an AI film. Build it in four layers:
 
 1. **Dialogue and voice acting:** tools like [ElevenLabs](https://try.elevenlabs.io/4zj8lv8ns556) (affiliate link) handle expressive voice performances, pacing, and custom voices far better than throwing everything blindly at native video audio. Generate multiple takes, pick the one with natural pauses, and cut out stiff breaths.
@@ -98,6 +106,8 @@ Finish with a light, unified color grade and a consistent layer of subtle film g
 ## Realistic monthly budget breakdown (verified Dec 28, 2026)
 
 You do not need a $300/month software stack to learn AI filmmaking properly. Every figure below comes from official pricing pages checked on **December 28, 2026**. I keep each platform in its native billing currency so nothing is distorted by guessed exchange rates.
+
+<Screenshot src="higgsfield-pricing-2026-12-28.webp" alt="Higgsfield annual pricing page captured December 28, 2026 showing Starter 19 euros excl. VAT, Plus 30 euros annual promo, and Ultra 45 euros annual promo" caption="Higgsfield EU excl. VAT pricing verified December 28, 2026. Check the crossed-out monthly renewal rates before committing." source="https://higgsfield.ai/pricing" capturedAt="2026-12-28" />
 
 <ComparisonTable caption="Verified platform pricing for learning AI filmmaking (checked Dec 28, 2026)" source="https://higgsfield.ai/pricing" checkedOn="2026-12-28">
 

@@ -111,6 +111,8 @@ For a broader view on how Higgsfield compares to other creative workspaces, read
 
 Here is the three-step loop I recommend in my AI filmmaking training notes when combining both engines on a zero-waste student budget:
 
+![Avoid startImageExcludesRefs in Your Workflow: node-graph routing diagram separating character-reference mode from start-keyframe mode.](/images/blog/muse-video-2-vs-happy-wan-workflow/schema-3.webp)
+
 1. **Draft pacing cheap.** Test your beat order and camera energy in **Happy Wan 480p** (`$0.068/s`) or **Muse Video 2 720p** (`$0.08/s`). Muse Video 2 wins this step whenever you want fast 24-second turnaround and built-in scratch audio to judge rhythm immediately.
 2. **Respect your reference strategy.** If a shot relies on a multi-character, multi-prop style pack (up to 20 refs) and you do not need a locked first frame, stay on **Muse Video 2**. If you need a fast 2-second montage insert, silent video output, or a single 30 to 45 second take, switch to **Happy Wan**.
 3. **Finish final selects selectively.** Render final hero shots at **Happy Wan 1080p** (`$0.28/s`) when you want direct HD output, or step up to Seedance 2.6 / Kling 4.0 only on the 20% of shots that carry the emotional climax of the scene.

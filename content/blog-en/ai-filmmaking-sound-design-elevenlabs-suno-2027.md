@@ -133,6 +133,8 @@ Here is the exact workflow I teach students:
 
 The single biggest audio time-waster in AI filmmaking is generating 12 minutes of voiceover and music *before* cutting bloated scenes from the script. Keep your script lean in [ScreenWeaver](https://screenweaver.ai) (full disclosure: I co-founded it). Because the **Screenwriter tier is $0**, you can read your dialogue out loud, trim every filler line, and mark exact SFX beats and music transitions right inside the scene breakdown before generating a single audio credit.
 
+![Exact 4-Stem Timeline Setup for AI Short Films: DAW layout separating dialogue, room tone, foley, and score with J-cut markers.](/images/blog/ai-filmmaking-sound-design-elevenlabs-suno-2027/schema-3.webp)
+
 And if you are budgeting an entire film from first prompt to final export, check my next two guides in this English curriculum series: [how to build AI character consistency across every shot](/en/blog/how-to-build-ai-character-consistency-2027) and the [complete 2027 AI video budget guide for indie filmmakers](/en/blog/ai-video-budget-guide-indie-filmmakers-2027).
 
 <Methodology date="2026-12-28">

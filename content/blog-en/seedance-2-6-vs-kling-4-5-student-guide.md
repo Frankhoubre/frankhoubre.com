@@ -101,6 +101,8 @@ Watch the fine print before paying for an annual tier: Higgsfield's Unlimited an
 
 Stop treating AI model selection like brand loyalty. Pick per shot inside the same short film:
 
+![Frame Once for Cinema, YouTube & Vertical Cuts: nested 2.39:1 Scope, 16:9 master, and 9:16 safe-zone guide for multi-platform exports.](/images/blog/seedance-2-6-vs-kling-4-5-student-guide/schema-3.webp)
+
 | Shot type in your student film | Best pick | Why it saves money and pain |
 |---|---|---|
 | Photorealistic close-up or dialogue coverage | Kling 4.0 | Accepts real faces, up to 8 references, native audio, tight 3 to 15s shots |

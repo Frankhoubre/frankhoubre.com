@@ -112,6 +112,8 @@ Pick based on whether your character is a **presenter** or a **fictional actor**
 
 Whether you record a presenter in HeyGen or stage two characters arguing over coffee with Kling 4.0, messy dialogue burns credits fast. Keep your screenplay, character voices, shot list, and storyboard frames locked together in [ScreenWeaver](https://www.screenweaver.ai/) (full disclosure: I co-founded it). Screenwriting is free, and once the dialogue plays cleanly on the page you can generate only the exact lines and reaction shots your edit actually needs.
 
+![Why Clean Audio Beats Every Lip-Sync Upgrade: phoneme waveform to facial viseme tracking to 30-second stress test pipeline.](/images/blog/talking-ai-characters-hedra-kling-heygen-2027/schema-3.webp)
+
 To see the full progression from script to sound mix, follow my [4-stage 2027 AI filmmaking roadmap](/en/blog/how-to-learn-ai-filmmaking-2027-roadmap) and compare production suites in [Higgsfield vs LTX Studio](/en/blog/higgsfield-vs-ltx-studio-ai-filmmaking).
 
 <Methodology date="2026-12-28">

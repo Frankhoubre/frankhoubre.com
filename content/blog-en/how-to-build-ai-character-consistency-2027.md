@@ -19,7 +19,7 @@ Here is the exact 4-step system I use and teach inside my English-language AI fi
 
 *Disclosure: I co-founded [ScreenWeaver](https://screenweaver.ai), which stores character bibles, reference packs, and storyboard frames alongside your script. This guide contains a disclosed affiliate link to [Higgsfield](https://higgsfield.ai/?fpr=frank70) (I earn a commission if you subscribe, at no extra cost to you). All tool capabilities and pricing figures were verified on December 28, 2026.*
 
-![4-step AI filmmaking course diagram for character consistency: Step 01 Master Sheet, Step 02 Kling 4.0, Step 03 Muse Video 2, Step 04 Nano Banana 3](/images/blog/how-to-build-ai-character-consistency-2027/hero.webp)
+![35mm overhead photograph of a filmmaker's light table with monochrome and warm-toned character turnaround contact sheets, a silver loupe, red grease pencil, 35mm lens, and neutral color swatches](/images/blog/how-to-build-ai-character-consistency-2027/hero.webp)
 
 ## Why AI characters drift (and why text prompts alone fail)
 
@@ -36,6 +36,8 @@ Fix the asset pipeline first, and consistency jumps immediately before you spend
 ## Step 1: Build a Master Character Sheet before shooting a single video frame
 
 Never generate video shot one until your character passes a clean **still-frame turnaround test**. Aim for **4 to 6 anchor images** generated with **Nano Banana 3** (costing just **6 credits per image** on Runway, or **540 images on Higgsfield Starter €19/mo**):
+
+![Neutral 4-Angle Identity Anchor & Color Bible: front, three-quarter, profile, and back turnaround guides with locked focal length, lighting, and wardrobe swatches.](/images/blog/how-to-build-ai-character-consistency-2027/schema-3.webp)
 
 
 ![4-Step Character Consistency System (2027): Lock identity once, then reuse the same visual anchor across every camera angle and lighting shift.](/images/blog/how-to-build-ai-character-consistency-2027/schema-1.webp)
@@ -58,6 +60,8 @@ To keep these still frames consistent inside a dedicated image pipeline, read my
 ## Step 2: Kling 4.0 for photorealistic faces, dialogue, and close-ups
 
 Once your Master Sheet is locked, route **every photorealistic human face shot** (especially medium close-ups, over-the-shoulders, and spoken dialogue) through **Kling 4.0** (or **Kling 4.5 Preview** when you want longer blocking up to 45 seconds or lower-cost draft rehearsals).
+
+![Overhead Blocking & 180-Degree Axis Rule: camera positions CAM 1 (24mm), CAM 2 (50mm OTS), and CAM 3 (85mm reverse) keeping consistent actor eye-lines.](/images/blog/how-to-build-ai-character-consistency-2027/schema-4.webp)
 
 Why **Kling 4.0** stays my #1 close-up actor model in 2027:
 
@@ -131,6 +135,8 @@ Use **Nano Banana 3** (just **`6 cr/image`** on Runway, or included in bulk insi
 ## Organize your character bible where the script lives
 
 The fastest way to wreck consistency is scattering `hero_final_v2.png` across Downloads, Discord DMs, and browser tabs. Keep one structured folder per character (`01_master_sheet`, `02_wardrobe_props`, `03_expressions`, `04_approved_keyframes`) tied directly to your screenplay.
+
+<Screenshot src="screenweaver-pipeline-2026-10-19.webp" alt="ScreenWeaver script-to-storyboard pipeline keeping character and location references attached to every scene" caption="ScreenWeaver keeps your master character sheets and location plates linked directly to the screenplay." source="https://www.screenweaver.ai" capturedAt="2026-10-19" />
 
 That exact production problem is why we co-founded [ScreenWeaver](https://screenweaver.ai) (full disclosure: I am a co-founder). Writing your script is **free (`$0 Screenwriter`)**, and every character sheet, wardrobe note, location plate, and storyboard frame stays anchored to the scenes where they actually appear. If you also run agency multi-seat look-development teams, node canvases like **FLORA** (`flora.ai/pricing`, Free/Starter/Pro/Max/Enterprise seat pools, **Ivy desktop app**, **Brand OS beta**, `-10%` quarterly / `-20%` annual) are another way teams standardize brand palettes and style references.
 

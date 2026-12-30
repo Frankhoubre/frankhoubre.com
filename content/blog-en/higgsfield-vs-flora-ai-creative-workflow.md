@@ -111,6 +111,8 @@ If you are weighing other Higgsfield pairings too, see [Higgsfield vs OpenArt](/
 
 Neither Higgsfield nor FLORA is a screenplay-to-screen filmmaking studio.
 
+![How Creators Combine Script, Nodes & Video Suites: node-graph diagram routing ScreenWeaver script beats to FLORA look-dev and Higgsfield hero video.](/images/blog/higgsfield-vs-flora-ai-creative-workflow/schema-3.webp)
+
 FLORA gives you an infinite creative canvas and brand tooling, fantastic for visual direction and agency iterations. Higgsfield gives you a strong shot generator and Cinema Studio 4.0, fantastic for turning locked frames into polished video shots. Neither holds a standard screenplay linked to a live breakdown, character continuity sheets, storyboard, and scene order when you rewrite Scene 4 at midnight.
 
 That is the exact gap we built [ScreenWeaver](https://www.screenweaver.ai/) to solve (again, full disclosure: I co-founded it). Screenwriting is free, and your breakdown, storyboard, character sheets, and video nodes stay connected inside one project. You do not even have to throw away your Higgsfield credits if you like Cinema Studio: ScreenWeaver lets Auteur and Studio users connect their Higgsfield account directly to spend Higgsfield credits inside ScreenWeaver nodes (plus a flat 10 ScreenWeaver credits per run; check your Connected apps tab to confirm availability, and note that Higgsfield Unlimited perks do not pass through external connections).

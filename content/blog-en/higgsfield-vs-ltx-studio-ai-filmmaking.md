@@ -100,6 +100,8 @@ For deeper reads on each tool individually, check my [full LTX Studio review](/e
 
 Both Higgsfield and LTX Studio start downstream of the actual screenplay. LTX Studio builds storyboards and pitch decks nicely, and Higgsfield generates strong isolated shots, yet neither replaces a live screenplay workspace where rewriting dialogue automatically keeps your breakdown, character sheets, storyboard, and generation nodes aligned.
 
+![Storyboard Blocking Before Paying for Hero Renders: overhead camera axis diagram separating cheap spatial checks from high-credit close-ups.](/images/blog/higgsfield-vs-ltx-studio-ai-filmmaking/schema-3.webp)
+
 That is why we built [ScreenWeaver](https://www.screenweaver.ai/) (disclosure: I co-founded it). You can write your screenplay for **free**, link scenes to character sheets and storyboards, and only pay for video generation once your shots actually deserve to move. And if you prefer Higgsfield's engines, ScreenWeaver's staged integration lets Auteur and Studio users connect their Higgsfield account and spend their Higgsfield credits inside ScreenWeaver nodes (plus 10 ScreenWeaver credits per run; check your Connected apps tab, and note Higgsfield Unlimited perks do not pass through).
 
 You can also read my direct breakdown in [ScreenWeaver vs LTX Studio](/en/blog/screenweaver-vs-ltx-studio) and follow the full [2027 AI filmmaking learning roadmap](/en/blog/how-to-learn-ai-filmmaking-2027-roadmap) to sequence your tools properly.
