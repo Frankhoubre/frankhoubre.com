@@ -12,7 +12,7 @@ You just finished a generated or hybrid short film. You are proud of the result.
 
 In 2026, visibility is mostly won when you treat your film as a hub: one long piece at the center, and around it a constellation of native clips, making-ofs, breakdowns, and messages that speak to precise communities. If you stay on the idea of the single big night, you will hit the wall of indifference. This guide gives you a trench method, real scenarios, and a list of classic mistakes to fix before rewiring your whole strategy.
 
-![Distribution and visibility of an AI film: a multi-platform launch plan](/images/art18-hero-new.png)
+![Distribution and visibility of an AI film: a multi-platform launch plan](/images/art18-hero-new.webp)
 
 ## Core concepts: the new logic of AI film distribution
 
@@ -38,7 +38,7 @@ Then you activate the **pro and community channels**: targeted festivals, newsle
 
 Finally you link everything to a **simple measure**. Retention on the long format, click rate on the thumbnails, shares with comments, and useful conversions. The raw views can lie, especially if the audience bounces fast. For more commercial goals, link this plan to [our guide on using AI to create profitable ads](/en/blog/comment-utiliser-ia-creer-pubs-rentables), because the same discipline of promise and proof applies.
 
-![Micro content and editorial calendar to promote an AI film](/images/art18-wf1.png)
+![Micro content and editorial calendar to promote an AI film](/images/art18-wf1.webp)
 
 ### Scenario A: AI science fiction short film, YouTube-priority release
 
@@ -72,7 +72,7 @@ Choose festivals that match your tone and your legal constraints. The submission
 
 When you follow up with a programmer, stay brief. One contextual sentence, one link, one capture. If you have no answer, a reminder at ten days is enough. Harassing kills your image. For the newsletters and independent media, propose a **light exclusive**: a scene as a preview, a short interview, or a tutorial linked to your pipeline.
 
-![Dashboard and indicators to steer the distribution of an AI film](/images/art18-wf2.png)
+![Dashboard and indicators to steer the distribution of an AI film](/images/art18-wf2.webp)
 
 ## Comparative table: AI film distribution strategies
 

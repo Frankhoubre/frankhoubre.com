@@ -1,6 +1,6 @@
 import { buildRssFeed } from "@/lib/rss";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 /** Flux RSS des articles en anglais (le flux FR vit sur /feed.xml). */
 export function GET() {

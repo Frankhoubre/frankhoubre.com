@@ -77,6 +77,6 @@ export const person = {
     "Mon objectif est d’aider les créateurs à produire des images, vidéos et films IA plus crédibles, en s’appuyant sur un vrai langage de réalisation : lumière, cadre, mouvement, montage et continuité visuelle.",
   ] as const,
   url: baseUrl,
-  image: "/images/frank-houbre-about.png",
+  image: "/images/frank-houbre-about.webp",
   sameAs: socialLinks.map((item) => item.href),
 } as const;

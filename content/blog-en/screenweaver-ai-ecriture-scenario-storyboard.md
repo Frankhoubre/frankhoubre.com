@@ -4,7 +4,7 @@ date: "2026-03-30"
 dateModified: "2026-05-07"
 category: "tutoriels"
 excerpt: "Why file fragmentation kills your AI projects, how ScreenWeaver reconnects writing and images, and a field workflow with concrete settings to stay master of the render."
-thumbnail: "/images/blog/screenweaver-ai-ecriture-scenario-storyboard/hero.png"
+thumbnail: "/images/blog/screenweaver-ai-ecriture-scenario-storyboard/hero.webp"
 ---
 
 It is two in the morning. Your scene holds on paper. Then you open the fourth tab, the third chat, the drive where the refs lie around, and the image generator that promises the moon. The next day, your PDF exists, but **no one sees the same film**: the storyboard no longer sticks to the lines, the character has three faces according to the file, and the AI amplified every brief clumsiness because it never had the **context of scene 12**: only an orphan prompt copied from Slack.
@@ -17,7 +17,7 @@ This guide mixes why file fragmentation kills AI projects, how a ScreenWeaver-ty
 
 **Commitment.** Before exploring every node of the graph, finish **one** sequence with three panels validated on emotion and geometry. The tools change; the habit of finishing a cycle stays.
 
-![Writer at night, warm lamp, screenplay pages, grain and imperfect skin atmosphere, same tone as the header thumbnail.](/images/blog/screenweaver-ai-ecriture-scenario-storyboard/hero.png)
+![Writer at night, warm lamp, screenplay pages, grain and imperfect skin atmosphere, same tone as the header thumbnail.](/images/blog/screenweaver-ai-ecriture-scenario-storyboard/hero.webp)
 
 ## What ScreenWeaver puts on the table (set language)
 
@@ -61,7 +61,7 @@ Structure sequences, beats, scenes as for a pro reader on Friday. Name the chara
 
 ### Phase 2: See
 
-![Storyboard and visual preparation with the "real studio" feeling, pinned refs, hands in the frame, morning light.](/images/blog/screenweaver-ai-ecriture-scenario-storyboard/workflow-voir.png)
+![Storyboard and visual preparation with the "real studio" feeling, pinned refs, hands in the frame, morning light.](/images/blog/screenweaver-ai-ecriture-scenario-storyboard/workflow-voir.webp)
 
 Choose **one** short scene, two or three beats for the first board. Read your INT./EXT. aloud; underline the **movement verbs**: they are free camera cues. Before the look, define a **dramatic function** per panel: revelation, lie, too-long silence. It avoids the decorative images.
 
@@ -71,7 +71,7 @@ Field tip: when an image "smells of AI" without you knowing why, it is often nei
 
 ### Phase 3: Build
 
-![Small post-production space, late-night work on a film, physical references on the desk, screen in the background, human atmosphere.](/images/blog/screenweaver-ai-ecriture-scenario-storyboard/workflow-build.png)
+![Small post-production space, late-night work on a film, physical references on the desk, screen in the background, human atmosphere.](/images/blog/screenweaver-ai-ecriture-scenario-storyboard/workflow-build.webp)
 
 Open the workflow generated from the scene. Observe how the context descends from **scene source** to frame direction, then image, then possible video. **One node at a time**: changing five sliders at once is the recipe to lose the consistency.
 

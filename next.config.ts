@@ -120,7 +120,7 @@ const nextConfig: NextConfig = {
     root: process.cwd(),
   },
   images: {
-    formats: ["image/avif", "image/webp"],
+    formats: ["image/webp"],
     minimumCacheTTL: 2592000,
     qualities: [70, 75, 80, 82],
     remotePatterns: [

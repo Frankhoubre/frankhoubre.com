@@ -20,7 +20,7 @@ export const DEFAULT_OG_IMAGE = {
 } as const;
 
 export const ABOUT_OG_IMAGE = {
-  path: "/images/frank-houbre-about.png",
+  path: "/images/frank-houbre-about.webp",
   // Dimensions réelles du fichier (portrait carré), pas le 1200×630 par défaut.
   width: 1024,
   height: 1024,

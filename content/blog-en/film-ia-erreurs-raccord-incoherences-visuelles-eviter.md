@@ -14,7 +14,7 @@ I am going to be brutal because it is useful. Continuity errors are the first re
 
 Good news, you can fix this with a clear method. Not with incantations. Not with ten magic plugins. In this article, I show you how to lock the continuity before generation, control your shots during production, correct intelligently at the edit, then deliver a visually stable version across the whole timeline. And above all keep your staging identity.
 
-![AI film continuity control on a timeline with cinematic continuity notes](/images/art12-hero-new.png)
+![AI film continuity control on a timeline with cinematic continuity notes](/images/art12-hero-new.webp)
 
 ## Core concepts: visual continuity in an AI film
 
@@ -70,7 +70,7 @@ Do not forget the materials. Dry wood, brushed metal, worn leather, dirty glass.
 
 Finally, think weather and atmosphere. A wet scene must stay wet visually. A cold scene must keep its color logic. If you alternate with no justification, your story loses its emotional spine.
 
-![Visual continuity board with light, set and accessory control in an AI film](/images/art12-wf1.png)
+![Visual continuity board with light, set and accessory control in an AI film](/images/art12-wf1.webp)
 
 > 💡 **Frank's Cut:** when a sequence resists, simplify. Fewer variables give more stability. A simple and coherent scene almost always wins against an ambitious but unstable scene.
 
@@ -94,7 +94,7 @@ Test your sequence on different screens. The contrast and skin inconsistencies o
 
 If you work the final render aspect, [our guide on cinema grain in an AI image](/en/blog/comment-ajouter-grain-cinema-image-ia) helps you keep an organic material without falling into artificial over-texture.
 
-![Match review at the edit with shot-by-shot corrections for AI film continuity](/images/art12-wf2.png)
+![Match review at the edit with shot-by-shot corrections for AI film continuity](/images/art12-wf2.webp)
 
 ## Troubleshooting: what beginners break the most and the exact fixes
 

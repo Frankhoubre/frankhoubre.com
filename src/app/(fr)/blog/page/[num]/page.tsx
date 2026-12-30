@@ -15,7 +15,7 @@ import {
 } from "@/lib/metadata";
 import { baseUrl, siteName } from "@/lib/site";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 /**
  * Archives paginées du blog FR : /blog/page/2, /blog/page/3, …

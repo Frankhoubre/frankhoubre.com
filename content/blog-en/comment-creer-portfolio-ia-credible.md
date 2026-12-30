@@ -3,7 +3,7 @@ title: "How to Build a Credible AI Portfolio (That Gets You Signed, Not Just Lik
 date: "2026-04-23"
 category: "business"
 excerpt: "Structure, proof, use cases, and finishing: the method to show a serious AI practice with no hollow showcase effect."
-thumbnail: "/images/blog/comment-creer-portfolio-ia-credible/external-1.png"
+thumbnail: "/images/blog/comment-creer-portfolio-ia-credible/external-1.webp"
 ---
 
 # How to Build a Credible AI Portfolio (That Gets You Signed, Not Just Liked)
@@ -14,7 +14,7 @@ Credibility comes from consistency, business context, and finishing. A perfect f
 
 This guide gives you a signature-oriented portfolio structure: pages, cases, proof, storytelling, and mistakes to avoid so you do not look like a "prompt of the day" account.
 
-![Creator presenting an AI video and image portfolio on a tablet in a client meeting](/images/blog/comment-creer-portfolio-ia-credible/external-1.png)
+![Creator presenting an AI video and image portfolio on a tablet in a client meeting](/images/blog/comment-creer-portfolio-ia-credible/external-1.webp)
 
 ## What a buyer looks for in your portfolio
 

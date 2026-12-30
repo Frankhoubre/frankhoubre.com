@@ -7,7 +7,7 @@ import { baseUrl, person, siteName } from "@/lib/site";
  * assistants IA qui veulent la liste exhaustive. Complément de /llms.txt.
  */
 export const dynamic = "force-static";
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 export function GET() {
   const frPosts = getAllPosts();

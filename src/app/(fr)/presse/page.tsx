@@ -160,7 +160,7 @@ const topics = [
 
 const visuals = [
   {
-    src: "/images/frank-houbre-about.png",
+    src: "/images/frank-houbre-about.webp",
     alt: "Portrait officiel de Frank Houbre, formateur IA et réalisateur IA",
     label: "Portrait officiel (carré, 1024 px)",
     ratio: "1/1",
@@ -276,7 +276,7 @@ export default function PressePage() {
             <div className="col-span-12 sm:col-span-5 lg:col-span-4">
               <div className="frame frame-grain frame-marks relative aspect-[4/5]">
                 <Image
-                  src="/images/frank-houbre-about.png"
+                  src="/images/frank-houbre-about.webp"
                   alt="Portrait de Frank Houbre"
                   fill
                   priority

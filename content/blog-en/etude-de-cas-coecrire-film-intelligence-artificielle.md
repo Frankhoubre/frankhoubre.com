@@ -14,7 +14,7 @@ The first table read was brutal. The scenes chained with no dramatic necessity, 
 
 This case study is here for that. To save you the weeks I lost believing that writing speed was enough. You are going to see what broke, what unblocked, then the concrete method that let me transform an artificial script into a shootable screenplay.
 
-![AI film co-writing session with dramaturgical annotations and screenplay versioning](/images/art13-hero-new.png)
+![AI film co-writing session with dramaturgical annotations and screenplay versioning](/images/art13-hero-new.webp)
 
 ## Core concepts: what co-writing with AI really means
 
@@ -67,7 +67,7 @@ Then, I froze the voice of the characters in a mini bible. Vocabulary, sentence 
 
 This frame let me recover the author direction without giving up the AI speed. The tool no longer steered the story. It fed a directed process.
 
-![AI screenplay versioning board with scene constraints and author decisions](/images/art13-wf1.png)
+![AI screenplay versioning board with scene constraints and author decisions](/images/art13-wf1.webp)
 
 > 💡 **Frank's Cut:** if a version is brilliant but does not serve the central conflict, delete it. Local quality never compensates for a structural weakness.
 
@@ -91,7 +91,7 @@ If you want to link this writing logic to the concrete making of the scenes and 
 
 And if your project includes a lot of dialogue or narration, think of validating the vocal dimension early. [Our AI voice-over and dubbing method](/en/blog/doublage-voix-off-cloner-diriger-voix-film) can save you heavy retouches in post-production.
 
-![Reading aloud a script co-written with AI to validate orality and dramatic tension](/images/art13-wf2.png)
+![Reading aloud a script co-written with AI to validate orality and dramatic tension](/images/art13-wf2.webp)
 
 ## Troubleshooting: what beginners break in AI co-writing
 

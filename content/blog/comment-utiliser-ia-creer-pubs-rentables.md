@@ -269,7 +269,7 @@ Angle "coût caché du process actuel", preuve via mini-chiffres, visuels sobrem
 
 Angle "erreurs débutants", preuves pédagogiques, voix claire, montage dynamique sans sur-stylisation. Résultat: meilleure complétion vidéo et amélioration ROAS sur audiences lookalike.
 
-![Responsable ads comparant dashboards ROAS et variantes créatives gagnantes](/images/blog/comment-utiliser-ia-creer-pubs-rentables/external-1.png)
+![Responsable ads comparant dashboards ROAS et variantes créatives gagnantes](/images/blog/comment-utiliser-ia-creer-pubs-rentables/external-1.webp)
 
 ## Système d'équipe: qui décide quoi
 

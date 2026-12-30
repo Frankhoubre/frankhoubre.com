@@ -6,7 +6,7 @@ category: "tutoriels"
 excerpt: "A pipeline to lock a character, animate without drifting, and put out usable clips, with the spirit of a small studio, not a plastic demo."
 ---
 
-![Hero, Dzine pipeline and consistent character.](/images/blog/dzine-ia/hero.png)
+![Hero, Dzine pipeline and consistent character.](/images/blog/dzine-ia/hero.webp)
 
 You want a character who **stays themselves** across several shots, then a short sequence that does not look like the "AI 2024" demo ad recognizable at the first plastic reflection. You generate, you smile, you zoom: the fabric material has changed, the jaw has slid, the background lamp now lights the other side of the face for no narrative reason. It is not a personal flaw: it is the cost of a **fuzzy brief** and a chain where design and movement are not locked like on a small set.
 
@@ -82,7 +82,7 @@ Canon shots to reinject (file paths):
 
 > An animated character's consistency starts like a set consistency: same sources, same proportions, same owned flaws. If you pursue the smooth perfection, you get the plastic; if you pursue a material truth, the eye forgives one grain more.
 
-![Character research sheets before launching the animation.](/images/blog/dzine-ia/workflow-1.png)
+![Character research sheets before launching the animation.](/images/blog/dzine-ia/workflow-1.webp)
 
 A "sheets and pencil" step to force the design before the movement:
 
@@ -125,7 +125,7 @@ Video references (rights):
 Remaining known limit (one honest sentence):
 ```
 
-![Editing table, the moment you judge the realism of the movement and no longer only the design.](/images/blog/dzine-ia/workflow-2.png)
+![Editing table, the moment you judge the realism of the movement and no longer only the design.](/images/blog/dzine-ia/workflow-2.webp)
 
 ### Decision table: symptom → action
 

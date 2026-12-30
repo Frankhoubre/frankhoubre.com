@@ -12,7 +12,7 @@ Tu viens de verrouiller ton montage. Les rythmes tiennent. Les sons respirent. P
 
 La bonne nouvelle, c'est que tu n'as pas besoin d'être coloriste hollywoodien pour obtenir un rendu crédible. Tu dois être rigide sur la méthode et humble sur les presets. Ce guide te donne les concepts qui changent vraiment l'image, un workflow de tranchée, trois scénarios réels, une section dépannage, et une foire orientée débutants qui veulent livrer proprement.
 
-![Étalonnage et color grading assisté par IA pour un look cinéma](/images/art17-hero-new.png)
+![Étalonnage et color grading assisté par IA pour un look cinéma](/images/art17-hero-new.webp)
 
 ## Core concepts : ce qui change vraiment la qualité d'image
 
@@ -40,7 +40,7 @@ Tu termines par un **style créatif léger** et une passe de **contrôle global*
 
 Pour les projets qui mélangent prises réelles et plans générés, garde une continuité avec [notre article sur les erreurs de raccord et d'incohérences visuelles sur un film IA](/blog/film-ia-erreurs-raccord-incoherences-visuelles-eviter), parce que la couleur ne peut pas réparer un axe faux ou une lumière contradictoire.
 
-![Scopes, color matching et correction primaire avec assistance IA](/images/art17-wf1.png)
+![Scopes, color matching et correction primaire avec assistance IA](/images/art17-wf1.webp)
 
 ### Scénario A : court métrage hybride, intérieur nuit, peau sensible
 
@@ -72,7 +72,7 @@ Les masques IA de sélection sujet et ciel t'aident à séparer les domaines san
 
 Termine par une couche de grain cohérente et un contrôle sharpening très modéré. Les références techniques publiques sur la fabrication et la diffusion d'images professionnelles insistent sur la métrologie et la cohérence d'affichage : l'[EBU Tech](https://tech.ebu.ch/) publie des documents utiles pour comprendre comment les standards de diffusion influencent ce que tu juges sur un écran.
 
-![Grain filmique, look créatif et cohérence de séquence en fin de pipeline](/images/art17-wf2.png)
+![Grain filmique, look créatif et cohérence de séquence en fin de pipeline](/images/art17-wf2.webp)
 
 ## Tableau comparatif : approches d'étalonnage avec ou sans IA
 

@@ -15,7 +15,7 @@ import {
 } from "@/lib/metadata";
 import { baseUrl, siteName } from "@/lib/site";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 const enBlogDescription =
   "Tutorials, workflows and honest tool analysis to create believable, cinematic AI images, videos and films, written by AI filmmaker Frank Houbre.";

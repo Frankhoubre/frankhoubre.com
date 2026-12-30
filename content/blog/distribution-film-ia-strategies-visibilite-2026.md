@@ -12,7 +12,7 @@ Tu viens de finir un court métrage généré ou hybride. Tu es fier du résulta
 
 En 2026, la visibilité se gagne surtout quand tu traites ton film comme un hub : une pièce longue au centre, et autour une constellation de clips natifs, de making of, de breakdowns, et de messages qui parlent à des communautés précises. Si tu restes sur l'idée du grand soir unique, tu vas te heurter au mur de l'indifférence. Ce guide te donne une méthode de tranchée, des scénarios réels, et une liste d'erreurs classiques à corriger avant de recabler toute ta stratégie.
 
-![Distribution et visibilité d'un film IA : plan de lancement multi-plateformes](/images/art18-hero-new.png)
+![Distribution et visibilité d'un film IA : plan de lancement multi-plateformes](/images/art18-hero-new.webp)
 
 ## Core concepts : la nouvelle logique de la distribution film IA
 
@@ -38,7 +38,7 @@ Puis tu actives les **canaux pro et communautaires** : festivals ciblés, newsle
 
 Enfin tu relies tout à une **mesure simple**. Rétention sur le long format, taux de clic sur les miniatures, partages avec commentaire, et conversions utiles. Les vues brutes peuvent mentir, surtout si l'audience rebondit vite. Pour des objectifs plus commerciaux, relie ce plan à [notre guide sur l'utilisation de l'IA pour créer des pubs rentables](/blog/comment-utiliser-ia-creer-pubs-rentables), car la même discipline de promesse et de preuve s'applique.
 
-![Micro contenus et calendrier éditorial pour promouvoir un film IA](/images/art18-wf1.png)
+![Micro contenus et calendrier éditorial pour promouvoir un film IA](/images/art18-wf1.webp)
 
 ### Scénario A : court métrage IA science fiction, sortie YouTube prioritaire
 
@@ -72,7 +72,7 @@ Choisis des festivals qui correspondent à ton ton et à tes contraintes légale
 
 Quand tu relances un programmateur, reste bref. Une phrase contextuelle, un lien, une capture. Si tu n'as pas de réponse, un rappel à dix jours suffit. Harceler tue ton image. Pour les newsletters et médias indépendants, propose un **exclusif léger** : une scène en avant première, une interview courte, ou un tutoriel lié à ton pipeline.
 
-![Tableau de bord et indicateurs pour piloter la distribution d'un film IA](/images/art18-wf2.png)
+![Tableau de bord et indicateurs pour piloter la distribution d'un film IA](/images/art18-wf2.webp)
 
 ## Tableau comparatif : stratégies de distribution film IA
 

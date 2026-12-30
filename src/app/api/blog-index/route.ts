@@ -7,7 +7,7 @@ import { getAllPosts } from "@/lib/blog";
  * plus dans le HTML de chaque article (~40 Ko par page auparavant).
  */
 export const dynamic = "force-static";
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 export function GET() {
   const posts = getAllPosts().map((p) => ({

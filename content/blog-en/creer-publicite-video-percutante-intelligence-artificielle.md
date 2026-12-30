@@ -14,7 +14,7 @@ I see the same mistake everywhere. Beginners treat AI as a "stylish shots" machi
 
 In this guide, we are going to do exactly the opposite of generic content. You are going to learn to structure a conversion script, generate shots that prove, edit for retention, test the variants that count, and steer your creations with metrics. You are also going to see how to avoid the plastic "AI demo" aesthetic that destroys trust from the first seconds, especially on mobile in paid distribution.
 
-![Cinematic AI video ad in editing with a conversion hook on the timeline](/images/art7-hero-new.png)
+![Cinematic AI video ad in editing with a conversion hook on the timeline](/images/art7-hero-new.webp)
 
 ## Core concepts: what makes an AI ad really striking
 
@@ -65,7 +65,7 @@ If you must generate characters, keep a strict consistency of look and posture t
 
 Also think about the readability of the product or the offer. Too much depth of field can make the proof unreadable. In advertising, the aesthetic must serve the clarity. If your product is blurred at the critical moment, the video can be beautiful and yet ineffective.
 
-![AI ad storyboard with before-after proof shots and visible product benefits](/images/art7-wf1.png)
+![AI ad storyboard with before-after proof shots and visible product benefits](/images/art7-wf1.webp)
 
 > 💡 **Frank's Cut:** when a shot is aesthetically strong but serves neither the proof nor the promise, delete it. In performance ads, the courage to cut is a competitive advantage.
 
@@ -89,7 +89,7 @@ Do not interpret too early. Leave a minimal volume of data before concluding. Ma
 
 Finally document each test in a simple sheet: hypothesis, variant, result, decision. After a few cycles, you build a system that improves continuously. It is this system that creates the advantage, not an isolated video.
 
-![A B test table for an AI ad with hook CTA variants and conversion measurement](/images/art7-wf2.png)
+![A B test table for an AI ad with hook CTA variants and conversion measurement](/images/art7-wf2.webp)
 
 ## Troubleshooting: the mistakes that sabotage an AI ad and how to fix them
 

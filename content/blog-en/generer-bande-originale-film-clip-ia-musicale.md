@@ -14,7 +14,7 @@ I am going to be clear. Generating a score with AI music is not choosing a style
 
 In this guide, we are going to work like in a post-production studio: emotional mapping, creation of short motifs, arrangement by dramatic blocks, timeline integration, then mix and distribution control. The goal is simple: produce a score that serves the scene, not a music that uses the scene to exist, durably, really.
 
-![AI score composition on a film timeline with emotional structure and impact points](/images/art15-hero-new.png)
+![AI score composition on a film timeline with emotional structure and impact points](/images/art15-hero-new.webp)
 
 ## Core concepts: what separates a credible AI score from a generic loop
 
@@ -69,7 +69,7 @@ Avoid the vague instructions like "cinematic epic emotional". Be precise: percei
 
 Keep a cleanly named project library: `score_intro_a1`, `score_tension_b2`, `score_drop_c1`. You must find a variant in 5 seconds. File chaos kills the creative speed.
 
-![Library of AI musical motifs segmented by tension, transition and narrative resolution](/images/art15-wf1.png)
+![Library of AI musical motifs segmented by tension, transition and narrative resolution](/images/art15-wf1.webp)
 
 > 💡 **Frank's Cut:** if a cell is "impressive" but matches nothing, archive it. Never force the edit to save a sound idea.
 
@@ -97,7 +97,7 @@ If your video includes very textured generated shots, also harmonize the global 
 
 Before the final export, do an "auditory fatigue" pass. Listen at low volume, then come back to normal volume. The density flaws, the frequency conflicts and the too-aggressive elements appear better in this alternation. It is a simple but formidably effective trick when you have spent several hours on the same sequence.
 
-![Final mix of an AI score with cleared voice zones and multi-support control](/images/art15-wf2.png)
+![Final mix of an AI score with cleared voice zones and multi-support control](/images/art15-wf2.webp)
 
 ## Troubleshooting: what beginners break in an AI score
 

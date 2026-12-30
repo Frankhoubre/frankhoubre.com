@@ -117,7 +117,7 @@ Mistake 4: treating the music at the end of the process. Fix: edit on the final 
 
 Mistake 5: validating on a single screen. Fix: test on mobile, laptop, wide screen before final export.
 
-![Final grading of an AI music video with texture and contrast control on a post-production station](/images/blog/5-meilleurs-ia-video-maker-clip-musical-2026/external-1.png)
+![Final grading of an AI music video with texture and contrast control on a post-production station](/images/blog/5-meilleurs-ia-video-maker-clip-musical-2026/external-1.webp)
 
 ## Reliable external resources
 

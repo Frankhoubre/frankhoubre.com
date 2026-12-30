@@ -182,7 +182,7 @@ export default function PrestationPage() {
             <div className="col-span-12 lg:col-span-4">
               <div className="frame frame-grain frame-marks relative aspect-[4/5]">
                 <Image
-                  src="/images/frank-houbre-about.png"
+                  src="/images/frank-houbre-about.webp"
                   alt="Frank Houbre en prestation conseil IA"
                   fill
                   sizes="(max-width: 1024px) 100vw, 33vw"

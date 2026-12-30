@@ -3,7 +3,7 @@ import { getAllPosts, isPostPublished, type Post } from "@/lib/blog";
 import { getAllEnPosts } from "@/lib/blog-en";
 import { baseUrl, siteName } from "@/lib/site";
 
-export const revalidate = 600;
+export const revalidate = 3600;
 
 // Google News ne lit que les articles des deux derniers jours.
 const WINDOW_MS = 2 * 24 * 60 * 60 * 1000;

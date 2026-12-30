@@ -16,7 +16,7 @@ AI can help you avoid that, but only if you use it as an intelligent filter, not
 
 In this guide, you are going to learn to use AI to sort the options, simulate the camera angles, anticipate the risks, then deliver a solid decisional file. The goal is simple: reduce the false positives, secure the choices, and arrive on the shoot with a clear plan.
 
-![AI-assisted cinema location scouting with a comparison of simulation and real field](/images/art6-hero-new.png)
+![AI-assisted cinema location scouting with a comparison of simulation and real field](/images/art6-hero-new.webp)
 
 ## Core concepts: what AI can really do in scouting
 
@@ -71,7 +71,7 @@ Create mini moodboards per candidate location. Three images are enough: establis
 
 Stay disciplined on the test volume. Too many variants creates decisional noise. Limit yourself to what really influences the field choice.
 
-![AI preview of the cinema locations with camera angle tests and light variations](/images/art6-wf1.png)
+![AI preview of the cinema locations with camera angle tests and light variations](/images/art6-wf1.webp)
 
 > 💡 **Frank's Cut:** if a location is only beautiful in a single angle, be wary. In a real shoot, you need at least two to three reliable axes.
 
@@ -95,7 +95,7 @@ Integrate a "validity conditions" section. Example: "go if shoot 7am-11am", "go 
 
 Finally, share the file with the key departments: director, DP, production, prod. A useful scout is a scout transmitted correctly.
 
-![Cinema location scouting file with go no go status and shooting logistics plan](/images/art6-wf2.png)
+![Cinema location scouting file with go no go status and shooting logistics plan](/images/art6-wf2.webp)
 
 ## Troubleshooting: the mistakes that ruin an AI-assisted scout
 

@@ -11,7 +11,7 @@ import { baseUrl, blogCategories, person, siteName } from "@/lib/site";
  * Index curé ici ; inventaire complet dans /llms-full.txt.
  */
 export const dynamic = "force-static";
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 export function GET() {
   const frPosts = getAllPosts();

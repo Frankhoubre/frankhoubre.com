@@ -8,7 +8,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { buildBreadcrumbList, buildGraphJsonLd, buildPageMetadata } from "@/lib/metadata";
 import { baseUrl, siteName } from "@/lib/site";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 /**
  * Pagination serveur du blog EN : /en/blog/page/2, /en/blog/page/3, …

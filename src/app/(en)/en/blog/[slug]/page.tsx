@@ -39,7 +39,7 @@ import {
 } from "@/lib/metadata";
 import { baseUrl, person, siteName } from "@/lib/site";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 type Props = { params: Promise<{ slug: string }> };
 

@@ -139,7 +139,7 @@ If you master:
 
 you differentiate yourself immediately on the quality perception.
 
-![AI video shots with cinema finish and natural textures for quality differentiation](/images/blog/comment-se-differencier-marche-ia-creative/external-1.png)
+![AI video shots with cinema finish and natural textures for quality differentiation](/images/blog/comment-se-differencier-marche-ia-creative/external-1.webp)
 
 ## Service differentiation: what clients pay for in silence
 

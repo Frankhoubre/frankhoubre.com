@@ -16,7 +16,7 @@ I am going to be direct. The AI tools do not replace the VFX logic. They acceler
 
 In this guide, we are going to work like in real production: shot diagnosis, generation in passes, mandatory compositing, timeline control, and multi-support validation. You are also going to see the mistakes that cost hours and the method to fix them fast without degrading the whole sequence.
 
-![AI VFX shot in compositing with light, perspective and texture integration, cinematic](/images/art11-hero-new.png)
+![AI VFX shot in compositing with light, perspective and texture integration, cinematic](/images/art11-hero-new.webp)
 
 ## Core concepts: what makes an AI VFX credible
 
@@ -75,7 +75,7 @@ Third pass, interaction with the scene. Shadows, light bounces, occlusions, loca
 
 Keep a strict versioning: `sc05_pl012_vfx_struct_v1`, then `style_v2`, then `integr_v3`. If you cannot come back cleanly to a stable base, you will lose control of the pipeline.
 
-![AI VFX workflow in three passes with structure, style and light integration](/images/art11-wf1.png)
+![AI VFX workflow in three passes with structure, style and light integration](/images/art11-wf1.webp)
 
 > 💡 **Frank's Cut:** if a "wow" pass pleases you but breaks the light consistency, delete it with no hesitation. The viewer always chooses plausibility over demonstration.
 
@@ -103,7 +103,7 @@ Take a 20 to 30 minute break, then come back cold. Your habituated eye tends to 
 
 Finally, validate the "safe" version and the "ambitious" version. Keep both. In a real deadline, the safe version protects you. The ambitious version lets you learn without risking the delivery.
 
-![AI VFX quality control in a complete timeline with mobile and big-screen tests](/images/art11-wf2.png)
+![AI VFX quality control in a complete timeline with mobile and big-screen tests](/images/art11-wf2.webp)
 
 ## Troubleshooting: what beginners break the most in AI VFX
 

@@ -141,7 +141,7 @@ export default function AboutPage() {
     jobTitle:
       "Formateur IA, réalisateur IA et entrepreneur français",
     nationality: "Française",
-    image: `${baseUrl}/images/frank-houbre-about.png`,
+    image: `${baseUrl}/images/frank-houbre-about.webp`,
     description: aboutDescription,
     knowsAbout: [
       "Formation IA",
@@ -211,7 +211,7 @@ export default function AboutPage() {
             <div className="col-span-12 sm:col-span-5 lg:col-span-4">
               <div className="frame frame-grain frame-marks relative aspect-[4/5]">
                 <Image
-                  src="/images/frank-houbre-about.png"
+                  src="/images/frank-houbre-about.webp"
                   alt="Portrait de Frank Houbre"
                   fill
                   priority

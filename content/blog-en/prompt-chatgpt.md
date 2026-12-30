@@ -4,7 +4,7 @@ date: "2026-03-30"
 dateModified: "2026-04-23"
 category: "tutoriels"
 excerpt: "Breaking a prompt down like a shooting brief, locking the context, iterating without going in circles, and stopping begging the tool with vague sentences."
-thumbnail: "/images/blog/prompt-chatgpt/hero.png"
+thumbnail: "/images/blog/prompt-chatgpt/hero.webp"
 ---
 
 You open a conversation with ChatGPT, at OpenAI, in the browser or a dedicated app. You want something pro. You write three vague words. You wait for it to read your mind. Then you blame it when the output is hollow. The rarely named problem: **a prompt is a brief**, not a prayer. As in shooting, if you do not write the frame, the dominant light and what is off-frame, someone else decides in your place: except that here "someone" is the statistical average of the model.
@@ -87,7 +87,7 @@ Here is a visual marker for the "write before chaining" step, same documentary s
 ```text
 ```
 
-![Hands on the keyboard and morning light, marker for iterative writing work.](/images/blog/prompt-chatgpt/workflow-1.png)
+![Hands on the keyboard and morning light, marker for iterative writing work.](/images/blog/prompt-chatgpt/workflow-1.webp)
 
 ### Reading table: replace begging with instruction
 
@@ -104,7 +104,7 @@ Second visual marker, "shot choice" spirit.
 ```text
 ```
 
-![Sheets and pencil on a table, "shot choice" spirit rather than dispersion.](/images/blog/prompt-chatgpt/workflow-2.png)
+![Sheets and pencil on a table, "shot choice" spirit rather than dispersion.](/images/blog/prompt-chatgpt/workflow-2.webp)
 
 > When you ask to "structure", force an explicit **final choice** (A or B) with a consequence sentence. Structure with no decision is comfortable filler that simulates work without advancing the project by a single shot.
 

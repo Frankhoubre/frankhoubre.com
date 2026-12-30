@@ -23,7 +23,7 @@ import {
 import { outilPages } from "@/lib/outils-metadata";
 import { baseUrl, person, siteName } from "@/lib/site";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 const enTitle = `${siteName} | Free AI Filmmaking Community, Courses & Director`;
 const enDescription =
@@ -107,7 +107,7 @@ const jsonLd = {
       url: baseUrl,
       logo: {
         "@type": "ImageObject",
-        url: `${baseUrl}/images/frank-houbre-about.png`,
+        url: `${baseUrl}/images/frank-houbre-about.webp`,
         width: 1024,
         height: 1024,
       },

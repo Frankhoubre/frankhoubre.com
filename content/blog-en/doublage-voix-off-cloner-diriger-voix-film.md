@@ -14,7 +14,7 @@ I am going to be frank. AI dubbing and voice-over are not a magic button. It is 
 
 The good news is that you can learn fast. In this guide, I give you the pipeline I use in production: preparation of the source voice, generation by intention blocks, fine direction of the interpretation, clean lip sync, then audio integration at a pro deliverable level. The goal is not just to hear words. The goal is to make people believe that someone really lives the scene.
 
-![AI voice-over dubbing in a studio with a realistic waveform and cinematic interpretation](/images/art10-hero-new.png)
+![AI voice-over dubbing in a studio with a realistic waveform and cinematic interpretation](/images/art10-hero-new.webp)
 
 ## Core concepts: what makes an AI voice credible on screen
 
@@ -65,7 +65,7 @@ Make at least three variants per block. Variant A safe, variant B more emotional
 
 Name your files intelligently: `sc03_bl02_tension_B_v2.wav`. This system seems trivial. In reality, it lets you come back fast to an intention that worked, without losing an hour re-listening to twenty anonymous exports.
 
-![Comparison of three AI voice takes with intention variations for film dubbing](/images/art10-wf1.png)
+![Comparison of three AI voice takes with intention variations for film dubbing](/images/art10-wf1.webp)
 
 > 💡 **Frank's Cut:** when a line sounds artificial, lower the level of requested emotion. The AI overacts easily. An intention at 70 percent often seems more human than an intention at 100 percent.
 
@@ -89,7 +89,7 @@ Add a reverb consistent with the set, very discreet. A small room, a hallway, a 
 
 Finalize with a context check. Test the voice with the music, the ambiences, and the effects. A superb solo voice can disappear under a dense sound design. I recommend checking the readability on a phone and a laptop, not only in studio monitoring.
 
-![Final mix of an AI voice-over integrated into a scene with ambience and filmic music](/images/art10-wf2.png)
+![Final mix of an AI voice-over integrated into a scene with ambience and filmic music](/images/art10-wf2.webp)
 
 ## Troubleshooting: what beginners break in AI dubbing and how to fix it
 

@@ -4,10 +4,10 @@ date: "2026-04-07"
 dateModified: "2026-05-07"
 category: "actualite"
 excerpt: "Retour de terrain après tests : lenteur, qualité inégale, artefacts visibles. Voici comment diagnostiquer, quoi faire en workflow, et quand pivoter sans te dévaloriser."
-thumbnail: "/images/blog/wan-27-video-decevant-kling-seedance/hero.png"
+thumbnail: "/images/blog/wan-27-video-decevant-kling-seedance/hero.webp"
 ---
 
-![Monteur seul devant un moniteur calibré, fatigue de fin de nuit, ambiance studio post-production réaliste](/images/blog/wan-27-video-decevant-kling-seedance/hero.png)
+![Monteur seul devant un moniteur calibré, fatigue de fin de nuit, ambiance studio post-production réaliste](/images/blog/wan-27-video-decevant-kling-seedance/hero.webp)
 
 Tu lances un test. Tu attends un saut. Et tu te retrouves avec des rendus qui rappellent des moteurs d’il y a deux ans. Beaucoup de débutants sérieux sont passés par cette frustration avec **WAN 2.7**, pas parce qu’ils « ne savent pas prompt », mais parce que le modèle, dans l’état actuel des essais terrain, **coûte cher en temps** pour un **taux de plans exploitables** souvent faible.
 
@@ -45,7 +45,7 @@ La suite te donne un **workflow opérationnel** et une **section de tranchées**
 
 ---
 
-![Créateur débutant prépare des repères, carte grise, lumière mixte jour et tungstène, cadrage d’appartement](/images/blog/wan-27-video-decevant-kling-seedance/workflow-1.png)
+![Créateur débutant prépare des repères, carte grise, lumière mixte jour et tungstène, cadrage d’appartement](/images/blog/wan-27-video-decevant-kling-seedance/workflow-1.webp)
 
 ## Workflow terrain : tirer le meilleur parti de WAN 2.7 sans te mentir
 
@@ -109,7 +109,7 @@ Ce tableau est une **photographie de terrain**, pas une vérité physique pour t
 
 ---
 
-![Session de comparaison deux écrans, mentor montre tearing et textures, suite de montage](/images/blog/wan-27-video-decevant-kling-seedance/workflow-2.png)
+![Session de comparaison deux écrans, mentor montre tearing et textures, suite de montage](/images/blog/wan-27-video-decevant-kling-seedance/workflow-2.webp)
 
 ## Trench warfare : ce que les débutants se tapent, et le correctif
 

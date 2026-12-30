@@ -14,7 +14,7 @@ AI-assisted video editing is not "less editing". It is more decisions. The AI gi
 
 In this article, I give you the workflow I use with beginners who want to produce credible content for YouTube, advertising, training, and short cinematic narration. You are going to learn to organize your project before cutting, build a robust rough cut, refine your rhythm, integrate the sound correctly, then finalize a stable render for real distribution, with no last-minute panic.
 
-![AI-assisted video editing on a multi-layer timeline with a clear narrative structure](/images/art9-hero-new.png)
+![AI-assisted video editing on a multi-layer timeline with a clear narrative structure](/images/art9-hero-new.webp)
 
 ## Core concepts: what AI really changes in editing
 
@@ -69,7 +69,7 @@ Also think about logic transitions, not only style ones. Moving from a proof to 
 
 I advise a very simple test at this stage. Run the sequence with no sound during one passage, then with the sound and your eyes closed during another passage. With no sound, you check the pure visual logic. With no image, you check the rhythmic logic and the intelligibility of the message. If one of the two readings collapses, your fine cut is not finished. This protocol is formidable to detect the "pretty but fuzzy" edits and the "clear but breathless" edits.
 
-![Fine cut on an AI edit with rhythm markers, breaths and visual continuity](/images/art9-wf1.png)
+![Fine cut on an AI edit with rhythm markers, breaths and visual continuity](/images/art9-wf1.webp)
 
 > 💡 **Frank's Cut:** if you hesitate between two cuts, choose the one that eases the comprehension at the first viewing. Elegance comes after clarity.
 
@@ -93,7 +93,7 @@ Prepare several exports depending on the platforms. A 16:9 version, a vertical v
 
 Do a cold final check. Let a few hours pass, come back, look on a phone and a laptop, note three flaws maximum, correct, then export. This protocol avoids the drift of infinite retouches.
 
-![Final check of an AI video edit with multi-format exports and mobile verification](/images/art9-wf2.png)
+![Final check of an AI video edit with multi-format exports and mobile verification](/images/art9-wf2.webp)
 
 *Update, November 10, 2026: Apple now charges for AI in its creative apps past the monthly allowance, with a $49.99 pack in Logic Pro, France included, and Final Cut Pro expected next. I explain how it works in [my piece on Apple's AI usage packs](/en/blog/apple-packs-ia-payants-logic-pro-final-cut).*
 

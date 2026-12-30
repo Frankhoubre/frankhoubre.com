@@ -12,7 +12,7 @@ You just locked your edit. The rhythms hold. The sounds breathe. Then you open t
 
 The good news is that you do not need to be a Hollywood colorist to get a credible render. You must be rigid on the method and humble on the presets. This guide gives you the concepts that really change the image, a trench workflow, three real scenarios, a troubleshooting section, and a beginner-oriented FAQ for those who want to deliver cleanly.
 
-![AI-assisted grading and color grading for a cinema look](/images/art17-hero-new.png)
+![AI-assisted grading and color grading for a cinema look](/images/art17-hero-new.webp)
 
 ## Core concepts: what really changes the image quality
 
@@ -40,7 +40,7 @@ You finish with a light **creative style** and a **global control** pass: very m
 
 For the projects that mix real takes and generated shots, keep a continuity with [our article on the continuity errors and visual inconsistencies on an AI film](/en/blog/film-ia-erreurs-raccord-incoherences-visuelles-eviter), because the color cannot repair a false axis or a contradictory light.
 
-![Scopes, color matching and primary correction with AI assistance](/images/art17-wf1.png)
+![Scopes, color matching and primary correction with AI assistance](/images/art17-wf1.webp)
 
 ### Scenario A: hybrid short film, interior night, sensitive skin
 
@@ -72,7 +72,7 @@ The AI subject-and-sky selection masks help you separate the domains with no hea
 
 Finish with a coherent grain layer and a very moderate sharpening control. The public technical references on the making and the distribution of professional images insist on the metrology and the display consistency: [EBU Tech](https://tech.ebu.ch/) publishes useful documents to understand how the broadcast standards influence what you judge on a screen.
 
-![Film grain, creative look and sequence consistency at the end of the pipeline](/images/art17-wf2.png)
+![Film grain, creative look and sequence consistency at the end of the pipeline](/images/art17-wf2.webp)
 
 ## Comparative table: grading approaches with or without AI
 

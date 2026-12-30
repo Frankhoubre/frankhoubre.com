@@ -12,7 +12,7 @@ You have a script that holds up. The scenes breathe. Then comes the moment when 
 
 If you generate seductive but inconsistent panels, you are going to impress on a moodboard and crash on the shoot. The efficient storyboard answers silly and essential questions: where is the camera, what do we see, why does this shot exist, and how does it chain to the next one. This guide gives you the concepts, a trench workflow, three scenarios, a massive troubleshooting, and an FAQ to lock your pipeline. Keep in mind an obvious truth that stings: an AI storyboard does not replace a directing decision. It makes it visible, therefore debatable, therefore improvable before it costs dearly. It is exactly why it is worth gold when you work with a team, even a small one, even remote, even tired. When you want a shareable document, our [storyboard PDF generator](/outils/generateur-storyboard-pdf) assembles your panels into a clean deliverable.
 
-![AI storyboarding to move from the script to a shootable vision](/images/art16-hero-new.png)
+![AI storyboarding to move from the script to a shootable vision](/images/art16-hero-new.webp)
 
 ## Core concepts: what makes a storyboard really useful on an AI or hybrid project
 
@@ -46,7 +46,7 @@ Add a **sound reading** pass if your film is dialogued. Read the lines softly ov
 
 Finish with a **distributable version**: paginated PDF, links to source files, and a minimal changelog. When a team grows, this version avoids the *which board is the right one?* that costs hours.
 
-![Generation and review of storyboard panels with framing consistency](/images/art16-wf1.png)
+![Generation and review of storyboard panels with framing consistency](/images/art16-wf1.webp)
 
 ### Scenario A: interior dialogue, two characters, calm tension
 
@@ -78,7 +78,7 @@ Add simple arrows for push in, pan, tilt. Place the critical lines under the pan
 
 The documentation on the film grammar helps to clearly name what you want. The [Film studies vocabulary](https://www.bfi.org.uk/) page of the BFI and the educational resources of the [American Film Institute](https://www.afi.com/) are stable markers to align vocabulary and intention, even on an independent project.
 
-![Animatic and rhythm test from an AI storyboard](/images/art16-wf2.png)
+![Animatic and rhythm test from an AI storyboard](/images/art16-wf2.webp)
 
 ## Comparison table: previsualization methods before shooting or generation
 

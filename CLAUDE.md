@@ -14,6 +14,14 @@
 - **Regrouper les changements en un seul push** : chaque mise en ligne reconstruit toutes les pages et repart d'un cache vide.
 - **Pages légères** : n'envoyer au navigateur que les textes et données que la page lit, jamais un fichier de traduction ou un catalogue entier.
 
+## Garde-fous Vercel & crawlers (30 décembre 2026)
+
+- **ISR `revalidate`** : minimum `86400` (24h) sur les pages, `sitemap.ts`, `llms.txt`, `feed.xml`, `api/blog-*` (`news-sitemap.xml` : minimum `3600`). Vérifié par `scripts/vercel-cost-guard.test.mjs`.
+- **Images** : jamais `"image/avif"` dans `next.config.ts` (`formats: ["image/webp"]` uniquement, `minimumCacheTTL: 2592000`). Aucun `.png` > 500 Ko dans `public/images/` (convertir en WebP q=82 avant commit).
+- **Middleware (`src/proxy.ts`)** : jamais de log ni d'écriture DB `ai_crawler` à chaque requête. Ne garder que le strict nécessaire (`cleanNonAsciiPath` + test A/B opt-in).
+- **Crawlers (`robots.ts` + Firewall Vercel)** : `Bytespider`, `YisouSpider`, `HTTrack`, `WebCopier`, `CyotekWebCopy` sont bloqués. Ne jamais bloquer `CCBot`, `AhrefsBot`, `meta-webindexer`, `Googlebot`, `Google-Extended`, `OAI-SearchBot`, `ChatGPT-User`, `GPTBot`, `Claude*`, `Perplexity*`, `Bingbot`, `Applebot`.
+- **Déploiements & Sentry** : regrouper les changements en 1 push/jour au plus (ou date-gating par vagues) ; filtrer le bruit d'extensions navigateur dans les Inbound Filters Sentry.
+
 ## Priorité SEO, Responsive & Croissance FR + EN (règle de Frank du 30 déc. 2026)
 
 - **Qualité constante** : chaque évolution doit rester irréprochable en SEO technique (titres, descriptions <= 155 car., JSON-LD `Course` / `VideoObject` / `FAQPage`, `hreflang`, maillage interne) et en responsive (`390px`, `1024px`, `1440px`, zéro débordement horizontal, en-tête sans retour à la ligne).

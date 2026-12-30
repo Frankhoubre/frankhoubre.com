@@ -27,7 +27,7 @@ import { outilPages } from "@/lib/outils-metadata";
 import { baseUrl, blogCategories, person, siteName } from "@/lib/site";
 import { FORMATION_PROMO_URL } from "@/lib/formation-promo";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 const homeTitle = `${siteName} | Formation IA gratuite, Communauté IA et Réalisateur IA`;
 const homeDescription =
@@ -175,7 +175,7 @@ const homeJsonLd = {
       url: baseUrl,
       logo: {
         "@type": "ImageObject",
-        url: `${baseUrl}/images/frank-houbre-about.png`,
+        url: `${baseUrl}/images/frank-houbre-about.webp`,
         width: 1024,
         height: 1024,
       },
@@ -206,7 +206,7 @@ const homeJsonLd = {
       url: baseUrl,
       jobTitle: person.jobTitle,
       description: person.description,
-      image: `${baseUrl}/images/frank-houbre-about.png`,
+      image: `${baseUrl}/images/frank-houbre-about.webp`,
       nationality: { "@type": "Country", name: "France" },
       knowsAbout: [
         "Formation IA",

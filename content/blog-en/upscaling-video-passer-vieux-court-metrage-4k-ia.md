@@ -16,7 +16,7 @@ I am going to be direct. 4K video upscaling with AI does not forgive shortcuts. 
 
 The good news is that there is a clear method. You are going to learn to do a clean technical audit, to choose a robust workflow, to set the parameters that really count, then to validate your result like a pro who prepares a real distribution. The goal is simple: get a credible, textured, cinematographic render, with no plastic effect that screams "AI processing".
 
-![4K AI video upscaling on a grading station with a natural cinematographic render](/images/art14-hero-new.png)
+![4K AI video upscaling on a grading station with a natural cinematographic render](/images/art14-hero-new.webp)
 
 ## Core concepts: what AI video upscaling really changes in the image
 
@@ -59,7 +59,7 @@ When the material is clean, upscale in two steps if needed. A soft pass toward 1
 
 Then test on three critical shots: a face in motion, a set texture, and low lights. If one of the three breaks, you adjust the model before batching the whole film. This step seems basic, but it is the real pro move. Batching too early is the guaranteed recipe to redo a whole night of rendering.
 
-![Before / after comparison of 4K AI upscaling on a face-in-motion shot with natural skin texture](/images/art14-wf1.png)
+![Before / after comparison of 4K AI upscaling on a face-in-motion shot with natural skin texture](/images/art14-wf1.webp)
 
 > 💡 **Frank's Cut:** when you hesitate between two versions, take the one that seems slightly less "impressive" in pause but more stable in playback. The viewer judges the fluidity and the consistency, not the detail overkill.
 
@@ -83,7 +83,7 @@ Also think about the framing during this phase. An upscale that accentuates seco
 
 At this stage, validate each family on a 20 to 30-second sequence, not on a single shot. If the visual continuity holds over this range, then you can launch the full renders. It is this discipline that transforms a disparate edit into a coherent film.
 
-![Multi-source restoration pipeline with AI upscaling profiles by shot family](/images/art14-wf2.png)
+![Multi-source restoration pipeline with AI upscaling profiles by shot family](/images/art14-wf2.webp)
 
 ## Troubleshooting: what beginners break and how to fix it fast
 

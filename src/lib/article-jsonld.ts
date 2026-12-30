@@ -100,7 +100,7 @@ export function buildArticleNode(post: Post, locale: Locale): object {
       url: baseUrl,
       logo: {
         "@type": "ImageObject",
-        url: `${baseUrl}/images/frank-houbre-about.png`,
+        url: `${baseUrl}/images/frank-houbre-about.webp`,
         width: 1024,
         height: 1024,
       },

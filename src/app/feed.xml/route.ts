@@ -1,6 +1,6 @@
 import { buildRssFeed } from "@/lib/rss";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 export function GET() {
   const body = buildRssFeed();

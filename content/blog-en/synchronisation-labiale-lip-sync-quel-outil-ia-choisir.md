@@ -16,7 +16,7 @@ In this guide, you are going to learn how to select a tool according to your rea
 
 You leave with an action plan usable from today, even if you are a complete beginner, and a reproducible method to improve each new project without starting from scratch on each session.
 
-![AI lip synchronization on a virtual actor with precise control of phonemes and expressions](/images/art8-hero-new.png)
+![AI lip synchronization on a virtual actor with precise control of phonemes and expressions](/images/art8-hero-new.webp)
 
 ## Core concepts: what makes a credible lip-sync in production
 
@@ -69,7 +69,7 @@ Record or generate two to three emotional versions of the same text. You will of
 
 Finally think of the preview mix. Place a light atmosphere and a low music before the final validation. A mouth can seem "off" in solo and become credible in a scene context. The opposite is true too. You must judge in realistic conditions.
 
-![Comparison of audio tracks prepared to improve the AI lip-sync precision in close-up](/images/art8-wf1.png)
+![Comparison of audio tracks prepared to improve the AI lip-sync precision in close-up](/images/art8-wf1.webp)
 
 > 💡 **Frank's Cut:** if a line does not work after two retakes, do not force the engine. Rewrite the sentence to simplify the articulation. It is often faster and more human.
 
@@ -93,7 +93,7 @@ Always keep a safety version. If your fine adjustment deteriorates the performan
 
 When the correction is validated, go directly to a multi-support check. Mobile, laptop, main screen. The mouth defects do not read the same according to the size and the compression. This final test avoids surprises after publication.
 
-![Final validation of AI lip synchronization on a timeline with multi-screen controls](/images/art8-wf2.png)
+![Final validation of AI lip synchronization on a timeline with multi-screen controls](/images/art8-wf2.webp)
 
 ## Troubleshooting: what beginners break and how to fix it fast
 

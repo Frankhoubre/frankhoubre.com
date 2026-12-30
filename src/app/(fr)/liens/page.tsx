@@ -191,7 +191,7 @@ export default function LiensPage() {
         <figure>
           <div className="frame frame-grain frame-marks relative aspect-[2048/501] min-h-[7rem] w-full">
             <Image
-              src="/images/liens-formation-workflow.png"
+              src="/images/liens-formation-workflow.webp"
               alt="Workflow de création : idée, personnage, storyboard, puis film IA."
               fill
               sizes="(max-width: 1024px) 100vw, 1344px"

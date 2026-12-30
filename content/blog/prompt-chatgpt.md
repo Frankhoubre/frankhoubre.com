@@ -4,7 +4,7 @@ date: "2026-03-30"
 dateModified: "2026-04-23"
 category: "tutoriels"
 excerpt: "Découper un prompt comme un brief de tournage, verrouiller le contexte, itérer sans tourner en rond, et arrêter de supplier l'outil avec des phrases vagues."
-thumbnail: "/images/blog/prompt-chatgpt/hero.png"
+thumbnail: "/images/blog/prompt-chatgpt/hero.webp"
 ---
 
 Tu ouvres une conversation avec ChatGPT, chez OpenAI, dans le navigateur ou une appli dédiée. Tu veux du pro. Tu écris trois mots vagues. Tu attends qu’il lise dans tes pensées. Puis tu le blâmes quand la sortie est creuse. Le problème rarement nommé : **un prompt, c’est un brief**, pas une prière. Comme en tournage, si tu n’écris pas le cadre, la lumière dominante et ce qui est hors cadrage, quelqu’un d’autre décide à ta place : sauf qu’ici « quelqu’un », c’est la moyenne statistique du modèle.
@@ -87,7 +87,7 @@ Voici un repère visuel pour l’étape « écrire avant d’enchaîner », mêm
 ```text
 ```
 
-![Mains au clavier et lumière du matin, repère pour le travail d'écriture itérative.](/images/blog/prompt-chatgpt/workflow-1.png)
+![Mains au clavier et lumière du matin, repère pour le travail d'écriture itérative.](/images/blog/prompt-chatgpt/workflow-1.webp)
 
 ### Table de lecture : remplacer la supplication par la consigne
 
@@ -104,7 +104,7 @@ Deuxième repère visuel, esprit « choix de plans ».
 ```text
 ```
 
-![Feuilles et crayon sur table, esprit « choix de plans » plutôt que dispersion.](/images/blog/prompt-chatgpt/workflow-2.png)
+![Feuilles et crayon sur table, esprit « choix de plans » plutôt que dispersion.](/images/blog/prompt-chatgpt/workflow-2.webp)
 
 > Quand tu demandes de « structurer », force un **choix final** explicite (A ou B) avec une phrase de conséquence. La structure sans décision, c’est du remplissage confortable qui simule du travail sans avancer le projet d’un plan.
 

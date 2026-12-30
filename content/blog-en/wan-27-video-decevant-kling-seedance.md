@@ -4,10 +4,10 @@ date: "2026-04-07"
 dateModified: "2026-05-07"
 category: "actualite"
 excerpt: "Field feedback after testing: slowness, uneven quality, visible artifacts. Here is how to diagnose, what to do in workflow, and when to pivot without devaluing yourself."
-thumbnail: "/images/blog/wan-27-video-decevant-kling-seedance/hero.png"
+thumbnail: "/images/blog/wan-27-video-decevant-kling-seedance/hero.webp"
 ---
 
-![Editor alone in front of a calibrated monitor, end-of-night fatigue, realistic post-production studio atmosphere](/images/blog/wan-27-video-decevant-kling-seedance/hero.png)
+![Editor alone in front of a calibrated monitor, end-of-night fatigue, realistic post-production studio atmosphere](/images/blog/wan-27-video-decevant-kling-seedance/hero.webp)
 
 You launch a test. You expect a leap. And you end up with renders that recall engines from two years ago. Many serious beginners went through this frustration with **WAN 2.7**, not because they "do not know how to prompt", but because the model, in the current state of the field tests, **costs a lot in time** for an often low **rate of usable shots**.
 
@@ -45,7 +45,7 @@ The following gives you an **operational workflow** and a **trench section** to 
 
 ---
 
-![Beginner creator prepares markers, gray card, mixed day and tungsten light, apartment framing](/images/blog/wan-27-video-decevant-kling-seedance/workflow-1.png)
+![Beginner creator prepares markers, gray card, mixed day and tungsten light, apartment framing](/images/blog/wan-27-video-decevant-kling-seedance/workflow-1.webp)
 
 ## Field workflow: getting the best out of WAN 2.7 without lying to yourself
 
@@ -109,7 +109,7 @@ This table is a **field snapshot**, not a physical truth for all GPUs and all up
 
 ---
 
-![Two-screen comparison session, mentor shows tearing and textures, editing suite](/images/blog/wan-27-video-decevant-kling-seedance/workflow-2.png)
+![Two-screen comparison session, mentor shows tearing and textures, editing suite](/images/blog/wan-27-video-decevant-kling-seedance/workflow-2.webp)
 
 ## Trench warfare: what beginners run into, and the fix
 

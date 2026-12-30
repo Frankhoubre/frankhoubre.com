@@ -12,7 +12,7 @@ Tu as un script qui tient la route. Les scènes respirent. Puis arrive le moment
 
 Si tu génères des cases séduisantes mais incohérentes, tu vas impressionner sur un moodboard et te fracasser sur le tournage. Le storyboard efficace répond à des questions bêtes et essentielles : où est la caméra, que voit-on, pourquoi ce plan existe, et comment il enchaîne avec le suivant. Ce guide te donne les concepts, un workflow de tranchée, trois scénarios, un dépannage massif, et une foire pour verrouiller ton pipeline. Garde en tête une évidence qui fâche : un storyboard IA ne remplace pas une décision de réalisation. Il la rend visible, donc discutable, donc améliorable avant que ça coûte cher. C'est exactement pour ça qu'il vaut de l'or quand tu travailles avec une équipe, même petite, même en remote, même fatigués. Quand tu veux un document partageable, notre [générateur de storyboard PDF](/outils/generateur-storyboard-pdf) assemble tes cases en livrable propre.
 
-![Storyboarding IA pour passer du script à une vision filmable](/images/art16-hero-new.png)
+![Storyboarding IA pour passer du script à une vision filmable](/images/art16-hero-new.webp)
 
 ## Core concepts : ce qui fait un storyboard vraiment utile sur un projet IA ou hybride
 
@@ -46,7 +46,7 @@ Ajoute une passe de **lecture sonore** si ton film est dialogué. Lis à voix ba
 
 Termine par une **version distribuable** : PDF paginé, liens vers fichiers sources, et un changelog minimal. Quand une équipe grandit, cette version évite les *quel board est le bon ?* qui coûtent des heures.
 
-![Génération et révision de cases de storyboard avec cohérence de cadrage](/images/art16-wf1.png)
+![Génération et révision de cases de storyboard avec cohérence de cadrage](/images/art16-wf1.webp)
 
 ### Scénario A : dialogue intérieur, deux personnages, tension calme
 
@@ -78,7 +78,7 @@ Ajoute des flèches simples pour push in, pan, tilt. Place les répliques critiq
 
 La documentation sur la grammaire filmique aide à nommer clairement ce que tu veux. La page [Film studies vocabulary](https://www.bfi.org.uk/) du BFI et les ressources pédagogiques du [American Film Institute](https://www.afi.com/) sont des repères stables pour aligner vocabulaire et intention, même sur un projet indépendant.
 
-![Animatique et test de rythme à partir d'un storyboard IA](/images/art16-wf2.png)
+![Animatique et test de rythme à partir d'un storyboard IA](/images/art16-wf2.webp)
 
 ## Tableau comparatif : méthodes de prévisualisation avant tournage ou génération
 

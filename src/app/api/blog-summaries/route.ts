@@ -9,7 +9,7 @@ import { toPostSummary } from "@/lib/blog-thumbnail";
  * première page de fiches.
  */
 export const dynamic = "force-static";
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 export function GET() {
   return NextResponse.json(getAllPosts().map(toPostSummary), {

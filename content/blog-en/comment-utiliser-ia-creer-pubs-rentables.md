@@ -269,7 +269,7 @@ Fix: decision thresholds defined before launch.
 
 "Beginner mistakes" angle, pedagogical proofs, clear voice, dynamic editing with no over-styling. Result: better video completion and ROAS improvement on lookalike audiences.
 
-![Ads manager comparing ROAS dashboards and winning creative variants](/images/blog/comment-utiliser-ia-creer-pubs-rentables/external-1.png)
+![Ads manager comparing ROAS dashboards and winning creative variants](/images/blog/comment-utiliser-ia-creer-pubs-rentables/external-1.webp)
 
 ## Team system: who decides what
 

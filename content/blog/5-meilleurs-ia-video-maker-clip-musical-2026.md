@@ -121,7 +121,7 @@ Je décortique ce point directement en vidéo sur ma chaîne Business Dynamite.
 
 [Voir l'explication en vidéo](https://www.youtube.com/watch?v=MKefYergHoA)
 
-![Étalonnage final d’un clip musical IA avec contrôle de texture et contraste sur station de postproduction](/images/blog/5-meilleurs-ia-video-maker-clip-musical-2026/external-1.png)
+![Étalonnage final d’un clip musical IA avec contrôle de texture et contraste sur station de postproduction](/images/blog/5-meilleurs-ia-video-maker-clip-musical-2026/external-1.webp)
 
 ## Ressources externes fiables
 

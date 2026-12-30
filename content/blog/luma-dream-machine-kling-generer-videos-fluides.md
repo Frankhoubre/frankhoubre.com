@@ -4,7 +4,7 @@ date: "2026-04-20"
 dateModified: "2026-04-23"
 category: "tutoriels"
 excerpt: "Méthode complète pour obtenir des vidéos IA fluides avec Luma Dream Machine et Kling, sans artefacts ni rendu artificiel."
-thumbnail: "/images/blog/luma-dream-machine-kling-generer-videos-fluides/hero.png"
+thumbnail: "/images/blog/luma-dream-machine-kling-generer-videos-fluides/hero.webp"
 ---
 
 # Luma Dream Machine / Kling : comment générer des vidéos fluides
@@ -15,7 +15,7 @@ Le vrai enjeu n’est pas de générer vite. Le vrai enjeu est de générer flui
 
 Dans cette masterclass, tu vas apprendre à utiliser Luma Dream Machine et Kling comme des outils de production, pas comme des machines à “wow”. On va parler préproduction, prompts, contrôle mouvement, segmentation, postproduction, et validation multi-support.
 
-![Créateur vidéo comparant une séquence Luma et Kling sur une station de postproduction](/images/blog/luma-dream-machine-kling-generer-videos-fluides/hero.png)
+![Créateur vidéo comparant une séquence Luma et Kling sur une station de postproduction](/images/blog/luma-dream-machine-kling-generer-videos-fluides/hero.webp)
 
 ## Ce que “vidéo fluide” signifie vraiment en production
 
@@ -63,7 +63,7 @@ Conserve les versions retenues avec un nommage strict (`S03_P02_v4_luma`). Sans 
 
 > 💡 **Frank's Cut:** si un plan commence à dériver après la 3e seconde, coupe-le avant la dérive. Le spectateur ne voit pas la triche, il ressent la fluidité.
 
-![Timeline vidéo avec segments courts Luma et Kling assemblés plan par plan](/images/blog/luma-dream-machine-kling-generer-videos-fluides/workflow-1.png)
+![Timeline vidéo avec segments courts Luma et Kling assemblés plan par plan](/images/blog/luma-dream-machine-kling-generer-videos-fluides/workflow-1.webp)
 
 ### Étape 3: prompts orientés mouvement contrôlé
 
@@ -338,7 +338,7 @@ Je décortique ce point directement en vidéo sur ma chaîne Business Dynamite.
 
 [Voir l'explication en vidéo](https://www.youtube.com/watch?v=x1avmtj3Gyc)
 
-![Étalonnage final d’une séquence IA pour harmoniser fluidité et texture entre plans](/images/blog/luma-dream-machine-kling-generer-videos-fluides/workflow-2.png)
+![Étalonnage final d’une séquence IA pour harmoniser fluidité et texture entre plans](/images/blog/luma-dream-machine-kling-generer-videos-fluides/workflow-2.webp)
 
 ## Références externes utiles
 

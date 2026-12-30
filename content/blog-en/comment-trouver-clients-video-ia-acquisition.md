@@ -121,7 +121,7 @@ Add a "typical deadlines" section to anchor the realism.
 
 To structure credible demo videos, lean on [our guide to structuring an AI video like a real film](/en/blog/comment-structurer-video-ia-comme-vrai-film).
 
-![Video portfolio presented on a tablet with case studies and AI production process](/images/blog/comment-trouver-clients-video-ia-acquisition/external-1.png)
+![Video portfolio presented on a tablet with case studies and AI production process](/images/blog/comment-trouver-clients-video-ia-acquisition/external-1.webp)
 
 ## Social: LinkedIn with no toxic performance
 

@@ -45,7 +45,7 @@ import { FORMATION_PROMO_URL } from "@/lib/formation-promo";
 import { ARTICLE_LABELS } from "@/components/article/labels";
 import { baseUrl, getCategoryLabel, person, siteName } from "@/lib/site";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 function trunc(s: string, max: number): string {
   const t = s.trim();

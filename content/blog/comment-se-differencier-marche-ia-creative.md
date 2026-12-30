@@ -139,7 +139,7 @@ Si tu maîtrises:
 
 tu te différencies immédiatement sur la perception qualité.
 
-![Plans vidéo IA avec finition cinéma et textures naturelles pour différenciation qualité](/images/blog/comment-se-differencier-marche-ia-creative/external-1.png)
+![Plans vidéo IA avec finition cinéma et textures naturelles pour différenciation qualité](/images/blog/comment-se-differencier-marche-ia-creative/external-1.webp)
 
 ## Différenciation service: ce que les clients payent en silence
 

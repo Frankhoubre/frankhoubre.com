@@ -14,7 +14,7 @@ I have seen teams produce in two days the visual equivalent of a week of pre-pro
 
 The real change is that the director becomes a workflow architect. You must know what you want to tell, in what order, with what consistency, then decide how to distribute the work between real, generated, and hybrid. The tools give you options. Your job is to eliminate the options that harm the film.
 
-![Director steering an AI video generation workflow in cinematic pre-production](/images/art5-hero-new.png)
+![Director steering an AI video generation workflow in cinematic pre-production](/images/art5-hero-new.webp)
 
 ## Core concepts: what the new tools really change
 
@@ -65,7 +65,7 @@ Acting direction stays central. The tools do not replace the truth of a gaze, a 
 
 When you plan well, hybrid shooting becomes a strength. You capture what must be alive on set and you leave to the AI tools what can be optimized without sacrificing the emotion.
 
-![Hybrid shooting set with real capture and AI-generated video inserts](/images/art5-wf1.png)
+![Hybrid shooting set with real capture and AI-generated video inserts](/images/art5-wf1.webp)
 
 > 💡 **Frank's Cut:** the useful question is not "can we generate this shot?" The real question is "must we generate it to tell the story better?"
 
@@ -121,7 +121,7 @@ In post, control the convergence rather than the isolated perfection. A perfect 
 
 After delivery, do a documented lessons-learned review. What really accelerated? What slowed down? Which rules to keep on the next project? With no this learning loop, each new film restarts from zero.
 
-![Post-production meeting where the director arbitrates the AI video variants](/images/art5-wf2.png)
+![Post-production meeting where the director arbitrates the AI video variants](/images/art5-wf2.webp)
 
 ## Troubleshooting: what directors break with the new tools
 

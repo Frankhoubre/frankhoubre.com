@@ -6,7 +6,7 @@ category: "tutoriels"
 excerpt: "Avis sur Dzine IA après un usage réel : ce que l'outil fait bien, ses limites, et le pipeline pour garder un personnage cohérent d'un plan à l'autre."
 ---
 
-![Hero, pipeline Dzine et personnage cohérent.](/images/blog/dzine-ia/hero.png)
+![Hero, pipeline Dzine et personnage cohérent.](/images/blog/dzine-ia/hero.webp)
 
 Tu veux un personnage qui **reste lui-même** sur plusieurs plans, puis une courte séquence qui ne ressemble pas à la pub de démo « IA 2024 » reconnaissable au premier reflet plastique. Tu génères, tu souris, tu zoomes : la matière du vêtement a changé, la mâchoire a glissé, la lampe du fond éclaire maintenant l’autre côté du visage sans raison narrative. Ce n’est pas un défaut personnel : c’est le coût d’un **brief flou** et d’une chaîne où design et mouvement ne sont pas verrouillés comme sur un petit plateau.
 
@@ -82,7 +82,7 @@ Plans canon à réinjecter (chemins fichiers) :
 
 > La cohérence d’un personnage animé commence comme une cohérence de plateau : mêmes sources, mêmes proportions, mêmes défauts assumés. Si tu poursuis la perfection lisse, tu obtiens le plastique ; si tu poursuis une vérité matière, l’œil pardonne un grain en plus.
 
-![Feuilles de recherche personnage avant de lancer l'animation.](/images/blog/dzine-ia/workflow-1.png)
+![Feuilles de recherche personnage avant de lancer l'animation.](/images/blog/dzine-ia/workflow-1.webp)
 
 Étape « feuilles et crayon » pour forcer le design avant le mouvement :
 
@@ -125,7 +125,7 @@ Références vidéo (droits) :
 Limite connue restante (une phrase honnête) :
 ```
 
-![Table de montage, moment où tu juges le réalisme du mouvement et non plus seulement le design.](/images/blog/dzine-ia/workflow-2.png)
+![Table de montage, moment où tu juges le réalisme du mouvement et non plus seulement le design.](/images/blog/dzine-ia/workflow-2.webp)
 
 ### Table de décision : symptôme → action
 

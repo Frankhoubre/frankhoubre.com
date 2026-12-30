@@ -4,7 +4,7 @@ date: "2026-04-20"
 dateModified: "2026-04-23"
 category: "tutoriels"
 excerpt: "A complete method to get fluid AI videos with Luma Dream Machine and Kling, with no artifacts or artificial render."
-thumbnail: "/images/blog/luma-dream-machine-kling-generer-videos-fluides/hero.png"
+thumbnail: "/images/blog/luma-dream-machine-kling-generer-videos-fluides/hero.webp"
 ---
 
 # Luma Dream Machine / Kling: How to Generate Fluid Videos
@@ -15,7 +15,7 @@ The real challenge is not to generate fast. The real challenge is to generate fl
 
 In this masterclass, you are going to learn to use Luma Dream Machine and Kling as production tools, not as "wow" machines. We are going to talk pre-production, prompts, movement control, segmentation, post-production, and multi-support validation.
 
-![Video creator comparing a Luma and a Kling sequence on a post-production station](/images/blog/luma-dream-machine-kling-generer-videos-fluides/hero.png)
+![Video creator comparing a Luma and a Kling sequence on a post-production station](/images/blog/luma-dream-machine-kling-generer-videos-fluides/hero.webp)
 
 ## What "fluid video" really means in production
 
@@ -63,7 +63,7 @@ Keep the retained versions with a strict naming (`S03_P02_v4_luma`). With no nam
 
 > 💡 **Frank's Cut:** if a shot starts to drift after the 3rd second, cut it before the drift. The viewer does not see the cheat, they feel the fluidity.
 
-![Video timeline with short Luma and Kling segments assembled shot by shot](/images/blog/luma-dream-machine-kling-generer-videos-fluides/workflow-1.png)
+![Video timeline with short Luma and Kling segments assembled shot by shot](/images/blog/luma-dream-machine-kling-generer-videos-fluides/workflow-1.webp)
 
 ### Step 3: controlled-movement-oriented prompts
 
@@ -334,7 +334,7 @@ Luma and Kling can produce excellent shots. But with no method, they mostly prod
 
 At this level, you no longer "launch generations". You direct sequences. And it is precisely this change of posture that makes the difference between standard AI content and truly professional video.
 
-![Final grading of an AI sequence to harmonize fluidity and texture between shots](/images/blog/luma-dream-machine-kling-generer-videos-fluides/workflow-2.png)
+![Final grading of an AI sequence to harmonize fluidity and texture between shots](/images/blog/luma-dream-machine-kling-generer-videos-fluides/workflow-2.webp)
 
 ## Useful external references
 
