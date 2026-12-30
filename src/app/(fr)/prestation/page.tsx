@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { HomeFilmGallery } from "@/components/HomeFilmGallery";
@@ -16,7 +17,7 @@ import { person, siteName } from "@/lib/site";
 
 const pageTitle = "Conseil IA production vidéo et image";
 const pageDescription =
-  "Conseil IA pour entreprises et boîtes de prod : workflows, coûts et vitesse d’exécution. 4 200 € HT/jour, à distance ou à Paris et Strasbourg.";
+  "Conseil IA pour entreprises et boîtes de prod : workflows, coûts et vitesse d’exécution. 4 999 € HT/jour, à distance ou à Paris et Strasbourg.";
 
 export const metadata: Metadata = buildPageMetadata({
   title: pageTitle,
@@ -53,11 +54,11 @@ const prestationJsonLd = buildGraphJsonLd(
     ],
     offers: {
       "@type": "Offer",
-      price: "4200",
+      price: "4999",
       priceCurrency: "EUR",
       priceSpecification: {
         "@type": "UnitPriceSpecification",
-        price: "4200",
+        price: "4999",
         priceCurrency: "EUR",
         unitText: "jour",
       },
@@ -99,7 +100,7 @@ const interventions = [
 ] as const;
 
 const conditions = [
-  ["Tarif journalier", "4 200 € HT / jour, tarif fixe"],
+  ["Tarif journalier", "4 999 € HT / jour, tarif fixe"],
   ["Modalités", "Distanciel, Paris ou Strasbourg"],
   ["Déplacements", "Possibles selon mission et planning"],
   ["Livrable", "Feuille de route directement utilisable"],
@@ -160,7 +161,7 @@ export default function PrestationPage() {
             index="01"
             kicker="Une prestation orientée performance"
             id="leviers"
-            title={<>trois leviers, un objectif : <span className="or">des gains mesurables.</span></>}
+            title={<>trois leviers, un objectif : <span className="or">une production plus maîtrisée.</span></>}
             lede="Je travaille avec des équipes dirigeantes, des studios, des agences et des boîtes de production qui veulent intégrer l’IA sans improvisation. L’accompagnement se concentre sur les décisions qui ont un impact direct sur les délais, le budget et la qualité."
           />
           <ul className="mt-14 grid gap-10 border-t border-line pt-10 md:grid-cols-3 md:gap-8">
@@ -233,7 +234,12 @@ export default function PrestationPage() {
               <Cta href="/contact" variant="primary" size="lg">
                 Me contacter pour une mission
               </Cta>
-              <p className="meta mt-4">4 200 € HT / jour · Distanciel, Paris, Strasbourg</p>
+              <p className="meta mt-4">
+                4 999 € HT / jour · Distanciel, Paris, Strasbourg · Sur devis écrit (obligation de moyens) ·{" "}
+                <Link href="/cgv" className="underline underline-offset-4 hover:text-cream">
+                  CGV
+                </Link>
+              </p>
             </div>
           </div>
         </div>

@@ -63,6 +63,7 @@ export default function ContactPage() {
         aside={
           <ul className="meta space-y-1 lg:text-right">
             <li>Réponse sous 48 h</li>
+            <li>4 999 € HT / jour (à titre informatif)</li>
             <li>FR / EN</li>
             <li>Paris · Strasbourg · Distanciel</li>
           </ul>
@@ -82,6 +83,13 @@ export default function ContactPage() {
               Précisez le contexte en une ou deux lignes : le projet, le délai, le format attendu.
               Les demandes de mission reçoivent une proposition de créneau d’échange.
             </p>
+            <div className="mt-6 max-w-lg rounded-2xl border border-line bg-[#f8f7f5] px-5 py-4">
+              <p className="meta">À titre informatif</p>
+              <p className="mt-1.5 text-[15px] leading-relaxed text-cream">
+                Mon tarif d’intervention est de{" "}
+                <strong className="font-semibold tabular">4 999 € HT la journée</strong>.
+              </p>
+            </div>
             <div className="mt-10 border-t border-line pt-6">
               <p className="meta">Ailleurs</p>
               <ul className="mt-4 grid gap-x-8 gap-y-2 sm:grid-cols-2">
