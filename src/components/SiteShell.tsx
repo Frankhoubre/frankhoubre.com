@@ -1,5 +1,6 @@
 import Script from "next/script";
 import { AiReferralBeacon } from "@/components/AiReferralBeacon";
+import { ConsentBanner } from "@/components/ConsentBanner";
 import { FormationPromoModal } from "@/components/FormationPromoModal";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -46,6 +47,7 @@ export function SiteShell({ lang, children }: SiteShellProps) {
         <SiteFooter />
         <FormationPromoModal />
         <AiReferralBeacon />
+        <ConsentBanner locale={lang} />
       </body>
     </html>
   );

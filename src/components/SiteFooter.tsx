@@ -7,6 +7,7 @@ import { getDictionary, localeFromPathname } from "@/lib/i18n";
 import { isRessourcesPath } from "@/lib/formation-promo";
 import { SKOOL_URL } from "@/lib/funnel/config";
 import { Brand } from "@/components/Brand";
+import { ManageCookies } from "@/components/ConsentBanner";
 import { Arrow } from "@/components/ui/Cta";
 
 /**
@@ -20,6 +21,7 @@ export function SiteFooter() {
   const year = new Date().getFullYear();
 
   const legal = [
+    { label: dict.footer.terms, href: locale === "en" ? "/en/terms" : "/cgv" },
     { label: dict.footer.legalNotice, href: "/mentions-legales" },
     { label: dict.footer.privacy, href: "/politique-confidentialite" },
   ];
@@ -139,6 +141,12 @@ export function SiteFooter() {
                       </Link>
                     </li>
                   ))}
+                  <li>
+                    <ManageCookies
+                      locale={locale}
+                      className="tap text-[#6e6e73] transition-colors hover:text-[#1d1d1f]"
+                    />
+                  </li>
                 </ul>
               </nav>
             </div>

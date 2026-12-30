@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
+import { ConsentBanner } from "@/components/ConsentBanner";
 import { fontVariables } from "@/lib/fonts";
 import { rootMetadata, rootViewport } from "@/lib/root-metadata";
 import "../globals.css";
@@ -35,6 +36,7 @@ export default function FunnelEnRootLayout({
         <main id="main-content" className="relative z-10 flex-1">
           {children}
         </main>
+        <ConsentBanner locale="en" />
       </body>
     </html>
   );
