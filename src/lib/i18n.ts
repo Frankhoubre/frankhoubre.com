@@ -81,6 +81,7 @@ type Dictionary = {
     social: string;
     legalNotice: string;
     privacy: string;
+    terms: string;
     rights: string;
   };
   langSwitcher: { fr: string; en: string };
@@ -109,6 +110,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       social: "Réseaux",
       legalNotice: "Mentions légales",
       privacy: "Politique de confidentialité",
+      terms: "CGV",
       rights: "Tous droits réservés.",
     },
     langSwitcher: { fr: "Français", en: "English" },
@@ -129,6 +131,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       social: "Social",
       legalNotice: "Legal notice",
       privacy: "Privacy policy",
+      terms: "Terms of sale",
       rights: "All rights reserved.",
     },
     langSwitcher: { fr: "Français", en: "English" },
