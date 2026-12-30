@@ -15,17 +15,17 @@ const UI = {
 } as const;
 
 const DOTS = {
-  backgroundImage: "radial-gradient(rgb(255 255 255 / 0.09) 1px, transparent 1px)",
+  backgroundImage: "radial-gradient(rgb(0 0 0 / 0.07) 1px, transparent 1px)",
   backgroundSize: "18px 18px",
 } as const;
 
-const GOLD_EDGE = "border-[color:var(--gold-label)] shadow-[0_0_60px_-16px_rgb(255_205_60/0.65)]";
+const GOLD_EDGE = "border-[#0a48c8] shadow-[0_20px_44px_-22px_rgb(10_72_200/0.35)]";
 
 type ArtOf<K extends ResourceArt["kind"]> = Extract<ResourceArt, { kind: K }>;
 
 function Chip({ children }: { children: string }) {
   return (
-    <span className="meta meta-strong absolute bottom-2 left-2 rounded-sm bg-black/65 px-1.5 py-1 text-[10px] backdrop-blur-sm">
+    <span className="absolute bottom-2 left-2 rounded-full bg-black/72 px-2 py-0.5 text-[10.5px] font-semibold text-white backdrop-blur-sm">
       {children}
     </span>
   );
@@ -76,8 +76,8 @@ function Timeline({ art }: { art: ArtOf<"timeline"> }) {
           return (
             <li
               key={t.src}
-              className={`relative aspect-video flex-1 overflow-hidden rounded-sm border ${
-                on ? "border-[color:var(--gold)] shadow-[0_0_24px_-6px_rgb(255_205_60/0.8)]" : "border-line opacity-70"
+              className={`relative aspect-video flex-1 overflow-hidden rounded-md border ${
+                on ? "border-[#0a48c8] shadow-[0_0_0_2px_rgb(10_72_200/0.25)]" : "border-black/10 opacity-75"
               }`}
             >
               <Image src={t.src} alt={t.alt} fill sizes="160px" style={{ objectFit: "cover" }} />
@@ -107,7 +107,7 @@ function Flow({ art }: { art: ArtOf<"flow"> }) {
                 <span className="size-2 shrink-0 rounded-full bg-[color:var(--gold)]" />
               </div>
             ) : null}
-            <figure className={`${width} shrink-0 overflow-hidden rounded-md border bg-[#141416] ${last ? GOLD_EDGE : "border-line-strong"}`}>
+            <figure className={`${width} shrink-0 overflow-hidden rounded-xl border bg-white shadow-sm ${last ? GOLD_EDGE : "border-black/10"}`}>
               <figcaption className={`meta px-2 py-2 text-center text-[10px] sm:text-[11px] ${last ? "meta-strong" : ""}`}>
                 {n.label}
               </figcaption>
@@ -141,8 +141,8 @@ function Cards({ art }: { art: ArtOf<"cards"> }) {
       {art.items.map((c) => (
         <li
           key={c.text}
-          className={`flex min-h-[4.5rem] flex-col justify-center rounded-md border bg-[#141416] px-4 py-3 ${
-            c.on ? GOLD_EDGE : "border-line-strong"
+          className={`flex min-h-[4.5rem] flex-col justify-center rounded-xl border bg-white px-4 py-3 shadow-sm ${
+            c.on ? GOLD_EDGE : "border-black/10"
           }`}
         >
           <span className={`text-[15px] leading-snug ${c.on ? "text-cream" : "text-stone"}`}>{c.text}</span>
@@ -156,10 +156,10 @@ function Cards({ art }: { art: ArtOf<"cards"> }) {
 function Chat({ art }: { art: ArtOf<"chat"> }) {
   return (
     <div className="frame flex flex-col gap-4 px-4 py-8 sm:px-8 sm:py-12" style={DOTS}>
-      <p className="ml-auto max-w-[85%] rounded-2xl rounded-br-sm bg-white/10 px-4 py-3 text-[15px] leading-snug text-cream">
+      <p className="ml-auto max-w-[85%] rounded-2xl rounded-br-sm border border-black/[0.06] bg-white px-4 py-3 text-[15px] leading-snug text-[#1d1d1f] shadow-sm">
         {art.user}
       </p>
-      <div className={`mr-auto max-w-[85%] rounded-2xl rounded-bl-sm border bg-[#141416] px-4 py-3 ${GOLD_EDGE}`}>
+      <div className={`mr-auto max-w-[85%] rounded-2xl rounded-bl-sm border bg-white px-4 py-3 ${GOLD_EDGE}`}>
         <p className="meta meta-strong flex items-center gap-2 text-[10px]">
           <span className="size-1.5 rounded-full bg-[color:var(--gold)]" aria-hidden />
           ScreenWeaver
@@ -331,8 +331,7 @@ export function ResourceVisualPage({ resource: r, visual: v }: { resource: Resou
               <li key={s.title} className="reveal grid items-center gap-x-16 gap-y-8 lg:grid-cols-2">
                 <div className={flip ? "lg:order-2" : ""}>
                   <span
-                    className="display block text-[clamp(4.5rem,10vw,8rem)] leading-[0.8] text-transparent"
-                    style={{ WebkitTextStroke: "1.5px var(--gold)" }}
+                    className="block text-[clamp(4rem,8vw,6.5rem)] font-bold leading-[0.85] tracking-[-0.04em] text-[#0a48c8]/20 tabular"
                     aria-hidden
                   >
                     {i + 1}

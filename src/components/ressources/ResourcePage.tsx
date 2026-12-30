@@ -98,8 +98,8 @@ function Tile({ tile, after }: { tile: ResourceTile; after: boolean }) {
 function StateTile({ state, after, className }: { state: ResourceState; after: boolean; className: string }) {
   return (
     <div
-      className={`reveal frame frame-grain relative aspect-[16/10] ${className} ${
-        after ? "border-[color:var(--gold-label)] shadow-[0_0_70px_-18px_rgb(255_255_255/0.45)]" : ""
+      className={`reveal frame relative aspect-[16/10] ${className} ${
+        after ? "border-[#0a48c8] shadow-[0_20px_44px_-22px_rgb(10_72_200/0.35)]" : ""
       }`}
       data-delay={after ? "0.15" : "0"}
     >

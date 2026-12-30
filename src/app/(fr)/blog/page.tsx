@@ -3,6 +3,7 @@ import { FormationCta } from "@/components/article/FormationCta";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BlogList } from "@/components/BlogList";
+import { BlogSidebar } from "@/components/BlogSidebar";
 import {
   POSTS_PER_ARCHIVE_PAGE,
   blogPagePath,
@@ -32,6 +33,11 @@ export const metadata: Metadata = buildPageMetadata({
 export default function BlogIndexPage() {
   const posts = getAllPosts();
   const archivePages = Math.max(1, Math.ceil(posts.length / POSTS_PER_ARCHIVE_PAGE));
+  const categoryCounts: Record<string, number> = {};
+  for (const post of posts) {
+    const c = post.frontmatter.category;
+    categoryCounts[c] = (categoryCounts[c] ?? 0) + 1;
+  }
 
   const blogJsonLd = buildGraphJsonLd(
     buildBreadcrumbList([
@@ -90,44 +96,55 @@ export default function BlogIndexPage() {
       />
 
       <div className="container-x section-sm pt-8 sm:pt-10">
-        {/* PostSummary : ne jamais sérialiser le markdown complet vers le client. */}
-        <BlogList
-          posts={posts.slice(0, POSTS_PER_PAGE).map(toPostSummary)}
-          total={posts.length}
-          gridLayout
-        />
+        <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_18.5rem] lg:items-start xl:grid-cols-[minmax(0,1fr)_20rem]">
+          <div className="min-w-0">
+            {/* PostSummary : ne jamais sérialiser le markdown complet vers le client. */}
+            <BlogList
+              posts={posts.slice(0, POSTS_PER_PAGE).map(toPostSummary)}
+              total={posts.length}
+              gridLayout
+              columns={2}
+            />
 
-        {/* Archives statiques : la liste ci-dessus est un composant client qui ne
-            rend que 9 cartes dans le HTML. Ces liens donnent aux moteurs un chemin
-            réel vers chaque article ancien. */}
-        {archivePages > 1 ? (
-          <nav aria-label="Archives du blog par page" className="mt-20 border-t border-line pt-8">
-            <div className="grid-12 gap-y-6">
-              <div className="col-span-12 lg:col-span-4">
-                <p className="meta">Archives</p>
-                <p className="mt-3 text-sm leading-relaxed text-fog">
-                  {posts.length} articles répartis sur {archivePages} pages, du plus récent au plus
-                  ancien.
-                </p>
-              </div>
-              <ul className="col-span-12 flex flex-wrap gap-2 lg:col-span-8">
-                {Array.from({ length: archivePages }, (_, i) => i + 1).map((n) => (
-                  <li key={n}>
-                    <Link
-                      href={blogPagePath("fr", n)}
-                      className="chip min-w-9 pointer-coarse:min-w-11 justify-center px-2"
-                      aria-current={n === 1 ? "page" : undefined}
-                    >
-                      {n}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </nav>
-        ) : null}
+            {/* Archives statiques : la liste ci-dessus est un composant client qui ne
+                rend que 9 cartes dans le HTML. Ces liens donnent aux moteurs un chemin
+                réel vers chaque article ancien. */}
+            {archivePages > 1 ? (
+              <nav aria-label="Archives du blog par page" className="mt-20 border-t border-line pt-8">
+                <div className="grid-12 gap-y-6">
+                  <div className="col-span-12 lg:col-span-4">
+                    <p className="meta">Archives</p>
+                    <p className="mt-3 text-sm leading-relaxed text-fog">
+                      {posts.length} articles répartis sur {archivePages} pages, du plus récent au plus
+                      ancien.
+                    </p>
+                  </div>
+                  <ul className="col-span-12 flex flex-wrap gap-2 lg:col-span-8">
+                    {Array.from({ length: archivePages }, (_, i) => i + 1).map((n) => (
+                      <li key={n}>
+                        <Link
+                          href={blogPagePath("fr", n)}
+                          className="chip min-w-9 pointer-coarse:min-w-11 justify-center px-2"
+                          aria-current={n === 1 ? "page" : undefined}
+                        >
+                          {n}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </nav>
+            ) : null}
 
-        <FormationCta locale="fr" placement="listing" className="mt-20" />
+            <FormationCta locale="fr" placement="listing" className="mt-16" />
+          </div>
+
+          <BlogSidebar
+            locale="fr"
+            totalCount={posts.length}
+            categoryCounts={categoryCounts}
+          />
+        </div>
       </div>
     </>
   );

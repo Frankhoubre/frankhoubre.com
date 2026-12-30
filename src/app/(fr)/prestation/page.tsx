@@ -128,16 +128,16 @@ export default function PrestationPage() {
         <div className="scrim" aria-hidden />
         <div className="glow drift" style={{ width: "40vw", height: "40vw", maxWidth: 640, maxHeight: 640, right: "-10%", top: "10%" }} aria-hidden />
         <div className="container-x relative z-[4] flex flex-1 flex-col justify-end pb-12 pt-[calc(var(--header-h)+4rem)] sm:pb-16">
-          <p className="meta meta-strong reveal">05 / Prestation conseil IA</p>
-          <h1 id="prestation-title" className="display display-md reveal mt-6 max-w-5xl leading-[0.98] text-cream" data-delay="0.1">
+          <p className="meta meta-strong">05 / Prestation conseil IA</p>
+          <h1 id="prestation-title" className="display display-md mt-6 max-w-5xl leading-[0.98] text-cream">
             j’accompagne les entreprises et boîtes de prod pour <span className="or">optimiser leur production avec l’IA.</span>
           </h1>
           <div className="grid-12 mt-10 gap-y-8 border-t border-line pt-8">
-            <p className="lede reveal col-span-12 lg:col-span-6" data-delay="0.2">
+            <p className="lede col-span-12 lg:col-span-6">
               Intervention orientée résultat pour améliorer trois leviers stratégiques : qualité de
               production, maîtrise des coûts et vitesse d’exécution.
             </p>
-            <div className="reveal col-span-12 flex flex-wrap gap-3 lg:col-span-6 lg:justify-end" data-delay="0.3">
+            <div className="col-span-12 flex flex-wrap gap-3 lg:col-span-6 lg:justify-end">
               <Cta href="/contact" variant="primary">
                 Demander une disponibilité
               </Cta>

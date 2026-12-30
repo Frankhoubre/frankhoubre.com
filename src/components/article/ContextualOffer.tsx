@@ -19,12 +19,12 @@ function ActionButton({
   compact?: boolean;
 }) {
   const base = compact
-    ? "inline-flex items-center justify-center gap-1.5 whitespace-nowrap px-3.5 py-2 text-xs font-semibold tracking-[0.02em] transition"
+    ? "inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-full px-3.5 py-2 text-xs font-semibold transition"
     : "btn w-full justify-center py-2.5 text-xs";
 
   const tone = primary
-    ? "bg-cream text-charcoal hover:bg-white border border-cream"
-    : "border border-line-strong bg-transparent text-cream hover:border-cream/60 hover:bg-white/5";
+    ? "bg-[#0a48c8] text-white hover:bg-[#0839a0] border border-transparent"
+    : "border border-black/10 bg-[#f5f5f7] text-[#1d1d1f] hover:bg-[#e8e8ed]";
 
   return (
     <a
@@ -216,7 +216,7 @@ export function ContextualOfferFloat({
           role="dialog"
           aria-modal="false"
           aria-label={offer.popupTitle}
-          className="fixed bottom-20 left-3 right-3 z-50 border border-line-strong bg-charcoal/98 p-4 shadow-[0_24px_64px_-16px_rgba(0,0,0,0.92)] backdrop-blur-xl sm:bottom-24 sm:left-auto sm:right-6 sm:w-[23rem] sm:p-5"
+          className="fixed bottom-20 left-3 right-3 z-50 rounded-[18px] border border-black/10 bg-white/95 p-4 shadow-[0_20px_50px_-16px_rgb(0_0_0/0.24)] backdrop-blur-xl sm:bottom-24 sm:left-auto sm:right-6 sm:w-[23rem] sm:p-5"
         >
           <div className="flex items-start gap-3">
             <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-full border border-amber/60 bg-graphite">
@@ -252,14 +252,14 @@ export function ContextualOfferFloat({
           </p>
 
           <div className="mt-3.5 space-y-2.5">
-            <div className="border border-line-strong/80 bg-graphite/70 p-3">
+            <div className="rounded-xl border border-[#0a48c8]/20 bg-[#f8faff] p-3">
               <div className="flex items-center justify-between gap-2">
-                <p className="text-xs font-semibold text-cream">{offer.primary.brand}</p>
-                <span className="text-[10px] uppercase tracking-[0.08em] text-amber">
+                <p className="text-xs font-semibold text-[#1d1d1f]">{offer.primary.brand}</p>
+                <span className="text-[10.5px] font-semibold text-[#0a48c8]">
                   {offer.primary.disclosure}
                 </span>
               </div>
-              <p className="mt-1 text-[11px] leading-snug text-stone/90">
+              <p className="mt-1 text-[11.5px] leading-snug text-[#424245]">
                 {offer.primary.pitch}
               </p>
               <div className="mt-2.5">
@@ -268,14 +268,14 @@ export function ContextualOfferFloat({
             </div>
 
             {offer.secondary ? (
-              <div className="border border-line bg-ink/60 p-3">
+              <div className="rounded-xl border border-black/[0.08] bg-[#f5f5f7] p-3">
                 <div className="flex items-center justify-between gap-2">
-                  <p className="text-xs font-semibold text-cream">{offer.secondary.brand}</p>
-                  <span className="text-[10px] uppercase tracking-[0.08em] text-fog">
+                  <p className="text-xs font-semibold text-[#1d1d1f]">{offer.secondary.brand}</p>
+                  <span className="text-[10.5px] font-medium text-[#6e6e73]">
                     {offer.secondary.disclosure}
                   </span>
                 </div>
-                <p className="mt-1 text-[11px] leading-snug text-fog">
+                <p className="mt-1 text-[11.5px] leading-snug text-[#6e6e73]">
                   {offer.secondary.pitch}
                 </p>
                 <div className="mt-2.5">
@@ -296,7 +296,7 @@ export function ContextualOfferFloat({
             dockVisible ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-full opacity-0"
           }`}
         >
-          <div className="mx-auto flex max-w-3xl items-center gap-2.5 border border-line-strong border-l-2 border-l-amber bg-ink/95 px-3.5 py-2.5 shadow-[0_-14px_42px_-12px_rgba(0,0,0,0.92)] backdrop-blur-xl sm:gap-4 sm:px-5 sm:py-3">
+          <div className="mx-auto flex max-w-3xl items-center gap-2.5 rounded-2xl border border-black/10 border-l-4 border-l-[#0a48c8] bg-white/95 px-3.5 py-2.5 shadow-[0_-10px_36px_-12px_rgb(0_0_0/0.18)] backdrop-blur-xl sm:gap-4 sm:px-5 sm:py-3">
             <div className="hidden min-w-0 flex-1 sm:block">
               <p className="meta flex items-center gap-1.5 text-[10px]">
                 <span className="inline-block h-1.5 w-1.5 rounded-full bg-amber" aria-hidden />

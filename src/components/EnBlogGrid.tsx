@@ -16,6 +16,7 @@ type Props = {
   posts: Post[];
   currentPage: number;
   totalPages: number;
+  columns?: 2 | 3;
 };
 
 /** Grille EN : enveloppe locale de PaginatedBlogGrid. */

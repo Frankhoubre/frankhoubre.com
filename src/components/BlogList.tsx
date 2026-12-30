@@ -37,6 +37,8 @@ type Props = {
   initialCategory?: string;
   initialSearch?: string;
   gridLayout?: boolean;
+  /** Nombre de colonnes sur grand écran (2 quand un menu latéral est affiché). */
+  columns?: 2 | 3;
 };
 
 const INDEX_URL = "/api/blog-summaries";
@@ -54,6 +56,7 @@ export function BlogList({
   initialCategory = "",
   initialSearch = "",
   gridLayout = false,
+  columns = 3,
 }: Props) {
   const [search, setSearch] = useState(initialSearch);
   const [category, setCategory] = useState(initialCategory);
@@ -189,7 +192,11 @@ export function BlogList({
           <p className="mt-2 text-sm text-fog">Essayez un autre mot ou retirez le filtre de catégorie.</p>
         </div>
       ) : gridLayout ? (
-        <ul className={`grid gap-x-8 gap-y-14 transition-opacity duration-200 sm:grid-cols-2 lg:grid-cols-3 ${loading ? "opacity-50" : ""}`}>
+        <ul
+          className={`grid gap-x-8 gap-y-14 transition-opacity duration-200 sm:grid-cols-2 ${
+            columns === 3 ? "lg:grid-cols-3" : ""
+          } ${loading ? "opacity-50" : ""}`}
+        >
           {pageItems.map((post, i) => (
             <li key={post.slug}>
               <PostCard

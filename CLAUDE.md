@@ -13,3 +13,10 @@
 - **Pas de mise en ligne pour des notes internes** (journal, mémoire, rapport, audit). Elles vont dans `docs/`, `.loop_memory/` et `CLAUDE.md`, que Vercel ignore : un déploiement « Canceled » sur ces commits est normal. Ne pas retirer ce réglage (Ignored Build Step). Une note rangée ailleurs relance un build complet.
 - **Regrouper les changements en un seul push** : chaque mise en ligne reconstruit toutes les pages et repart d'un cache vide.
 - **Pages légères** : n'envoyer au navigateur que les textes et données que la page lit, jamais un fichier de traduction ou un catalogue entier.
+
+## Priorité SEO, Responsive & Croissance FR + EN (règle de Frank du 30 déc. 2026)
+
+- **Qualité constante** : chaque évolution doit rester irréprochable en SEO technique (titres, descriptions <= 155 car., JSON-LD `Course` / `VideoObject` / `FAQPage`, `hreflang`, maillage interne) et en responsive (`390px`, `1024px`, `1440px`, zéro débordement horizontal, en-tête sans retour à la ligne).
+- **Parité FR + EN avec priorité anglophone** : maintenir tout le contenu francophone tout en doublant systématiquement en anglais (articles, pages d'accueil, CTAs, ressources) pour ranker sur l'international.
+- **Ciblage communautaire & sous-domaines** : convertir vers les communautés gratuites et catalogues sur `formations.frankhoubre.com` (FR) et `courses.frankhoubre.com` (EN). Mots-clés prioritaires : `formation IA gratuite`, `communauté IA`, `communauté cinéma IA` (FR) et `free AI filmmaking course`, `AI filmmaking community` (EN).
+- **Tags & future boucle Resend** : la boucle email Resend du tunnel gratuit `/formation-ia-gratuite` sera remplacée ultérieurement par une boucle d'onboarding communauté segmentée par les tags automatiques `LANG_FR` / `COMMUNAUTE_FR` et `LANG_EN` / `COMMUNAUTE_EN`.

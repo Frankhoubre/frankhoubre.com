@@ -30,7 +30,7 @@ export type HubCardItem = {
 };
 
 const DOTS_BG = {
-  backgroundImage: "radial-gradient(rgb(255 255 255 / 0.06) 1px, transparent 1px)",
+  backgroundImage: "radial-gradient(rgb(0 0 0 / 0.06) 1px, transparent 1px)",
   backgroundSize: "18px 18px",
 } as const;
 
@@ -74,64 +74,64 @@ function FeaturedCard({
 }) {
   const t = UI[locale];
   return (
-    <article className="carte-noir group overflow-hidden transition-[border-color,transform] duration-300 hover:-translate-y-0.5 hover:border-white/25">
+    <article className="carte-noir group overflow-hidden transition-[border-color,box-shadow,transform] duration-300 hover:-translate-y-0.5 hover:border-black/20 hover:shadow-[0_20px_40px_-24px_rgb(0_0_0/0.2)]">
       <Link href={item.href} className="grid no-underline lg:grid-cols-[1.02fr_1.18fr]">
         <div className="flex flex-col justify-between p-7 sm:p-10">
           <div>
             <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
-              <span className="inline-flex items-center rounded-[5px] border border-white/15 bg-white/[0.04] px-2 py-0.5 font-mono text-[12px] font-medium text-cream">
+              <span className="inline-flex items-center rounded-full border border-black/10 bg-[#f5f5f7] px-2.5 py-0.5 font-mono text-[11.5px] font-semibold text-[#1d1d1f]">
                 {item.index}
               </span>
-              <span className="meta text-[color:var(--gold-label)]">{t.startHere}</span>
-              <span className="hidden text-fog/40 sm:inline" aria-hidden>
+              <span className="meta font-semibold text-[#0a48c8]">{t.startHere}</span>
+              <span className="hidden text-black/20 sm:inline" aria-hidden>
                 /
               </span>
               <span className="meta">{t.stepLabel(item.stepsCount)}</span>
             </div>
 
-            <h2 className="mt-5 text-[clamp(1.75rem,2.9vw,2.45rem)] font-semibold leading-[1.08] tracking-[-0.025em] text-cream">
+            <h2 className="mt-5 text-[clamp(1.75rem,2.9vw,2.45rem)] font-bold leading-[1.08] tracking-[-0.025em] text-[#1d1d1f]">
               {item.title} <span className="or">{item.titleGold}</span>
             </h2>
 
-            <p className="mt-4 max-w-xl text-[15.5px] leading-relaxed text-stone">
+            <p className="mt-4 max-w-xl text-[15.5px] leading-relaxed text-[#424245]">
               {item.lede}
             </p>
 
-            <p className="meta mt-6 inline-flex items-center gap-2 rounded-[6px] border border-line bg-white/[0.03] px-3 py-1.5 text-[11px] text-stone">
+            <p className="meta mt-6 inline-flex items-center gap-2 rounded-full border border-black/[0.08] bg-[#f5f5f7] px-3 py-1.5 text-[11.5px] text-[#424245]">
               <span>{item.fromTag}</span>
-              <span className="text-[color:var(--gold-label)]" aria-hidden>
+              <span className="text-[#0a48c8]" aria-hidden>
                 →
               </span>
-              <span className="text-cream">{item.toTag}</span>
+              <span className="font-semibold text-[#1d1d1f]">{item.toTag}</span>
             </p>
           </div>
 
-          <div className="mt-8 inline-flex items-center gap-2.5 text-[14px] font-medium text-cream">
+          <div className="mt-8 inline-flex items-center gap-2.5 text-[14px] font-semibold text-[#0a48c8]">
             <span>{t.open}</span>
-            <Arrow className="text-[color:var(--gold-label)] transition-transform duration-200 group-hover:translate-x-1" />
+            <Arrow className="text-[#0a48c8] transition-transform duration-200 group-hover:translate-x-1" />
           </div>
         </div>
 
         <div
-          className="relative flex items-center justify-center border-t border-line bg-[#0a0a0d] p-6 sm:p-9 lg:border-l lg:border-t-0"
+          className="relative flex items-center justify-center border-t border-black/[0.08] bg-[#f5f5f7] p-6 sm:p-9 lg:border-l lg:border-t-0"
           style={DOTS_BG}
         >
           <div className="flex w-full max-w-[540px] flex-col items-center gap-4 sm:flex-row sm:gap-5">
             {item.scriptPreview && item.scriptPreview.length > 0 ? (
               <figure className="w-full max-w-[240px] shrink-0 sm:w-[40%]">
-                <div className="overflow-hidden rounded-[8px] border border-black/10 bg-[#efece4] p-3.5 font-mono text-[#1c1b19] shadow-[0_18px_40px_-16px_rgb(0_0_0/0.85)] sm:-rotate-2 sm:p-4">
+                <div className="overflow-hidden rounded-[10px] border border-black/10 bg-white p-3.5 font-mono text-[#1d1d1f] shadow-[0_18px_36px_-18px_rgb(0_0_0/0.22)] sm:-rotate-2 sm:p-4">
                   {item.scriptPreview.map((line, i) => (
                     <p
                       key={line}
                       className={`text-[9.5px] leading-[1.45] sm:text-[10px] ${
-                        i === 0 ? "font-bold uppercase" : "mt-2 opacity-85"
+                        i === 0 ? "font-bold uppercase" : "mt-2 opacity-80"
                       }`}
                     >
                       {line}
                     </p>
                   ))}
                 </div>
-                <figcaption className="meta mt-2.5 text-center text-[10px] text-fog">
+                <figcaption className="meta mt-2.5 text-center text-[11px] text-[#6e6e73]">
                   {t.scriptLabel}
                 </figcaption>
               </figure>
@@ -146,14 +146,14 @@ function FeaturedCard({
               strokeWidth="1.5"
               strokeLinecap="round"
               strokeLinejoin="round"
-              className="shrink-0 rotate-90 text-[color:var(--gold-label)] sm:rotate-0"
+              className="shrink-0 rotate-90 text-[#0a48c8] sm:rotate-0"
               aria-hidden
             >
               <path d="M1 9h25M19 2l7 7-7 7" />
             </svg>
 
             <figure className="w-full flex-1">
-              <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[10px] border border-[color:var(--gold-label)]/60 bg-[#0b0b0e] shadow-[0_0_50px_-18px_rgb(212_168_120/0.45)]">
+              <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[12px] border border-[#0a48c8]/35 bg-[#e8e8ed] shadow-[0_18px_40px_-20px_rgb(10_72_200/0.28)]">
                 <Image
                   src={item.image.src}
                   alt={item.image.alt}
@@ -164,7 +164,7 @@ function FeaturedCard({
                   style={{ objectPosition: item.image.position ?? "center" }}
                 />
               </div>
-              <figcaption className="meta mt-2.5 text-center text-[10px] text-[color:var(--gold-label)]">
+              <figcaption className="meta mt-2.5 text-center text-[11px] font-semibold text-[#0a48c8]">
                 {t.boardLabel}
               </figcaption>
             </figure>
@@ -184,9 +184,9 @@ function ResourceCard({
 }) {
   const t = UI[locale];
   return (
-    <article className="carte-noir group flex h-full flex-col overflow-hidden transition-[border-color,transform] duration-300 hover:-translate-y-0.5 hover:border-white/25">
+    <article className="carte-noir group flex h-full flex-col overflow-hidden transition-[border-color,box-shadow,transform] duration-300 hover:-translate-y-0.5 hover:border-black/20 hover:shadow-[0_18px_36px_-22px_rgb(0_0_0/0.2)]">
       <Link href={item.href} className="flex h-full flex-col no-underline">
-        <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-line bg-[#0b0b0e]">
+        <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-black/[0.08] bg-[#e8e8ed]">
           <Image
             src={item.image.src}
             alt={item.image.alt}
@@ -196,36 +196,36 @@ function ResourceCard({
             style={{ objectPosition: item.image.position ?? "center" }}
           />
           <div
-            className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#15151a]/65 via-[#15151a]/15 to-transparent"
+            className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/35 to-transparent"
             aria-hidden
           />
           <span className="vig-num">{item.index}</span>
-          <span className="absolute right-2.5 top-2.5 z-[3] rounded-[5px] border border-white/15 bg-[#08080a]/78 px-2 py-0.5 font-mono text-[11px] font-medium tracking-[0.04em] text-stone backdrop-blur-md">
+          <span className="absolute right-2.5 top-2.5 z-[3] rounded-full border border-white/18 bg-[#0f1118]/78 px-2.5 py-0.5 text-[11px] font-semibold text-white backdrop-blur-md">
             {t.stepLabel(item.stepsCount)}
           </span>
         </div>
 
         <div className="flex flex-1 flex-col p-6">
           <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
-            <span className="meta text-[color:var(--gold-label)]">{item.label}</span>
-            <span className="meta text-[10px] text-fog/85">
+            <span className="meta font-semibold text-[#0a48c8]">{item.label}</span>
+            <span className="meta text-[11px] text-[#6e6e73]">
               {item.fromTag} <span aria-hidden>→</span> {item.toTag}
             </span>
           </div>
 
-          <h2 className="mt-3 text-[1.28rem] font-semibold leading-[1.2] tracking-[-0.02em] text-cream">
+          <h2 className="mt-3 text-[1.22rem] font-semibold leading-[1.24] tracking-[-0.02em] text-[#1d1d1f]">
             {item.title} <span className="or">{item.titleGold}</span>
           </h2>
 
-          <p className="mt-2.5 flex-1 text-[14.5px] leading-relaxed text-fog">
+          <p className="mt-2.5 flex-1 text-[14.5px] leading-relaxed text-[#6e6e73]">
             {item.outcome}.
           </p>
 
-          <div className="mt-5 flex items-center justify-between border-t border-line/70 pt-4">
-            <span className="text-[13px] font-medium text-stone transition-colors duration-200 group-hover:text-cream">
+          <div className="mt-5 flex items-center justify-between border-t border-black/[0.06] pt-4">
+            <span className="text-[13px] font-semibold text-[#1d1d1f] transition-colors duration-200 group-hover:text-[#0a48c8]">
               {t.open}
             </span>
-            <Arrow className="text-fog transition-all duration-200 group-hover:translate-x-1 group-hover:text-[color:var(--gold-label)]" />
+            <Arrow className="text-[#6e6e73] transition-all duration-200 group-hover:translate-x-1 group-hover:text-[#0a48c8]" />
           </div>
         </div>
       </Link>

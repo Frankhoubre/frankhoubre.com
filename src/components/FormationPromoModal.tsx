@@ -143,7 +143,7 @@ export function FormationPromoModal() {
     <div className="fixed inset-0 z-[var(--z-modal)] flex items-end justify-center p-3 sm:items-center sm:p-8">
       <button
         type="button"
-        className="modal-veil absolute inset-0 bg-charcoal/75 backdrop-blur-sm"
+        className="modal-veil absolute inset-0 bg-black/45 backdrop-blur-sm"
         aria-label={c.closeVeil}
         onClick={dismiss}
       />
@@ -152,10 +152,10 @@ export function FormationPromoModal() {
         aria-modal="true"
         aria-labelledby="formation-promo-title"
         aria-describedby="formation-promo-text"
-        className="modal-in relative flex max-h-[92dvh] w-full max-w-4xl flex-col overflow-y-auto border border-line-strong bg-charcoal md:grid md:grid-cols-[0.95fr_1.05fr]"
+        className="modal-in relative flex max-h-[92dvh] w-full max-w-4xl flex-col overflow-y-auto rounded-[22px] border border-black/10 bg-white shadow-[0_32px_80px_-24px_rgb(0_0_0/0.35)] md:grid md:grid-cols-[0.95fr_1.05fr]"
       >
         {/* Photogramme */}
-        <figure className="frame-grain relative aspect-[5/2] shrink-0 overflow-hidden sm:aspect-[16/9] border-b border-line md:aspect-auto md:min-h-[30rem] md:border-b-0 md:border-r">
+        <figure className="relative aspect-[5/2] shrink-0 overflow-hidden bg-[#0d0d10] sm:aspect-[16/9] border-b border-black/[0.08] md:aspect-auto md:min-h-[30rem] md:border-b-0 md:border-r">
           <Image
             src={PROMO_STILL_SRC}
             alt={c.stillAlt}
@@ -163,14 +163,13 @@ export function FormationPromoModal() {
             sizes="(max-width: 768px) 100vw, 440px"
             className="object-cover object-[55%_center]"
           />
-          <span className="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-charcoal/10 to-charcoal/30" aria-hidden />
-          <span className="frame-marks absolute inset-0" aria-hidden />
-          <span className="meta meta-strong absolute left-5 top-4 hidden text-[10px] sm:block">{c.fig}</span>
+          <span className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-black/30" aria-hidden />
+          <span className="absolute left-5 top-4 hidden text-[11px] font-medium text-white/80 sm:block">{c.fig}</span>
           <figcaption className="absolute bottom-5 left-5 right-5">
-            <span className="meta block text-[10px]">{c.offered}</span>
-            <span className="display mt-2 block text-[clamp(2.2rem,5vw,3.4rem)] leading-[0.9] text-cream">
+            <span className="block text-[11px] font-semibold text-[#93c5fd]">{c.offered}</span>
+            <span className="mt-1.5 block text-[clamp(2rem,4.6vw,3rem)] font-bold leading-[0.95] tracking-[-0.03em] text-white">
               {c.videos}
-              <span className="block text-fog">{c.specs}</span>
+              <span className="block text-white/75">{c.specs}</span>
             </span>
           </figcaption>
         </figure>
@@ -178,24 +177,24 @@ export function FormationPromoModal() {
         {/* Offre */}
         <div className="flex flex-col p-6 sm:p-8">
           <div className="flex items-start justify-between gap-4">
-            <p className="meta">{c.kicker}</p>
+            <p className="text-[12px] font-semibold text-[#0a48c8]">{c.kicker}</p>
             <button
               type="button"
               onClick={dismiss}
-              className="meta -mr-2 -mt-2 flex h-11 items-center gap-2 px-2 text-fog transition-colors hover:text-cream"
+              className="-mr-2 -mt-2 flex h-11 items-center gap-2 rounded-full px-3 text-[13px] font-medium text-[#6e6e73] transition-colors hover:bg-[#f5f5f7] hover:text-[#1d1d1f]"
               aria-label={c.close}
             >
               <span>{c.close}</span>
-              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" aria-hidden>
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden>
                 <path d="M1 1l10 10M11 1L1 11" />
               </svg>
             </button>
           </div>
 
-          <h2 id="formation-promo-title" className="mt-6 text-[clamp(1.6rem,2.6vw,2.2rem)] leading-[1.02] text-cream">
+          <h2 id="formation-promo-title" className="mt-5 text-[clamp(1.55rem,2.4vw,2.05rem)] font-bold leading-[1.1] tracking-[-0.025em] text-[#1d1d1f]">
             {c.title}
           </h2>
-          <p id="formation-promo-text" className="serif mt-4 text-[1.2rem] leading-[1.3] text-stone">
+          <p id="formation-promo-text" className="mt-3.5 text-[15.5px] leading-relaxed text-[#424245]">
             {c.text}
           </p>
 
@@ -203,10 +202,10 @@ export function FormationPromoModal() {
             {days.map(([k, v]) => (
               <div
                 key={k}
-                className="grid grid-cols-[4.25rem_minmax(0,1fr)] items-baseline gap-4 border-t border-line py-2.5 last:border-b"
+                className="grid grid-cols-[4.25rem_minmax(0,1fr)] items-baseline gap-4 border-t border-black/[0.08] py-2.5 last:border-b"
               >
-                <dt className="meta meta-strong">{k}</dt>
-                <dd className="text-sm leading-snug text-stone">{v}</dd>
+                <dt className="text-[12px] font-semibold text-[#0a48c8]">{k}</dt>
+                <dd className="text-sm leading-snug text-[#424245]">{v}</dd>
               </div>
             ))}
           </dl>
@@ -221,11 +220,11 @@ export function FormationPromoModal() {
               <span>{c.button}</span>
               <Arrow />
             </Link>
-            <button type="button" onClick={dismiss} className="btn btn-quiet sm:flex-none">
+            <button type="button" onClick={dismiss} className="btn sm:flex-none">
               <span>{c.later}</span>
             </button>
           </div>
-          <p className="mt-auto pt-6 text-xs text-fog">
+          <p className="mt-auto pt-6 text-xs text-[#6e6e73]">
             {c.note}
           </p>
         </div>

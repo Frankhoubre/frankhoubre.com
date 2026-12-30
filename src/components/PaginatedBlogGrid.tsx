@@ -48,6 +48,7 @@ type Props = {
   currentPage: number;
   totalPages: number;
   locale: Locale;
+  columns?: 2 | 3;
 };
 
 /**
@@ -55,7 +56,7 @@ type Props = {
  * (/blog, /blog/page/2, …). Chaque article ancien garde un chemin de crawl
  * interne, et la page reste légère (24 cartes max).
  */
-export function PaginatedBlogGrid({ posts, currentPage, totalPages, locale }: Props) {
+export function PaginatedBlogGrid({ posts, currentPage, totalPages, locale, columns = 3 }: Props) {
   const copy = COPY[locale];
   const articleHref = (slug: string) =>
     locale === "en" ? `/en/blog/${slug}` : `/blog/${slug}`;
@@ -63,7 +64,7 @@ export function PaginatedBlogGrid({ posts, currentPage, totalPages, locale }: Pr
 
   return (
     <>
-      <ul className="mt-12 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
+      <ul className={`mt-12 grid gap-x-8 gap-y-14 sm:grid-cols-2 ${columns === 3 ? "lg:grid-cols-3" : ""}`}>
         {posts.map((p, i) => (
           <li key={p.slug}>
             <PostCard

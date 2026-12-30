@@ -45,14 +45,25 @@ export function FormationCta({ locale = "fr", placement, className = "" }: Props
             ))}
           </ol>
           <p className="mt-6">
-            <Link
-              href={formationHref(placement)}
-              className="btn btn-primary btn-lg w-full"
-              {...(locale === "en" ? { hrefLang: "fr" } : {})}
-            >
-              <span>{c.button}</span>
-              <Arrow />
-            </Link>
+            {locale === "en" ? (
+              <a
+                href={`https://courses.frankhoubre.com/about?utm_source=frankhoubre-en&utm_medium=${placement}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-primary btn-lg w-full"
+              >
+                <span>{c.button}</span>
+                <Arrow />
+              </a>
+            ) : (
+              <Link
+                href={formationHref(placement)}
+                className="btn btn-primary btn-lg w-full"
+              >
+                <span>{c.button}</span>
+                <Arrow />
+              </Link>
+            )}
           </p>
           <p className="mt-4 text-xs leading-relaxed text-fog">{c.note}</p>
         </div>

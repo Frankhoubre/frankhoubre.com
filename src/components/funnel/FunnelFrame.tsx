@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Brand } from "@/components/Brand";
 import { SUPPORT_EMAIL } from "@/lib/funnel/config";
 import { siteName } from "@/lib/site";
 
@@ -8,7 +9,7 @@ type Props = {
   minimal?: boolean;
   /** Tunnel anglais : libellés et liens EN. Le légal reste en FR (pas de version EN encore). */
   locale?: "fr" | "en";
-  /** Charte « régie de cinéma » (le nom de la valeur date de la charte précédente). */
+  /** Conservé pour compatibilité. */
   theme?: "noir";
   children: React.ReactNode;
 };
@@ -35,31 +36,22 @@ const COPY = {
 } as const;
 
 /**
- * Cadre minimal des pages du tunnel : une seule sortie (le site) en haut,
- * le légal en bas. Pas de menu, pour garder l'attention sur l'inscription.
- * `tone` est conservé pour compatibilité : il n'existe plus qu'un registre.
+ * Cadre minimal des pages du tunnel, aligné sur l'Apple Light Mode du site :
+ * en-tête blanc dépoli avec logo Figtree fine, pied de page #f8f7f5.
  */
-export function FunnelFrame({ minimal = false, locale = "fr", theme, children }: Props) {
+export function FunnelFrame({ minimal = false, locale = "fr", children }: Props) {
   const copy = COPY[locale];
-  const noir = theme === "noir";
   return (
-    <div className={`flex min-h-screen flex-col bg-charcoal text-cream ${noir ? "theme-regie" : ""}`}>
-      <header className="border-b border-line">
+    <div className="flex min-h-screen flex-col bg-white text-[#1d1d1f]">
+      <header className="sticky top-0 z-40 border-b border-black/[0.08] bg-white/90 backdrop-blur-xl backdrop-saturate-150">
         <div className="container-x flex h-[var(--header-h)] items-center justify-between gap-4">
-          <Link
-            href={copy.home}
-            className={noir ? "marque no-underline" : "display inline-flex items-center text-[13px] tracking-[0.2em] text-cream no-underline"}
-          >
-            {noir ? (
-              <>
-                {siteName.split(" ")[0]} <em>{siteName.split(" ").slice(1).join(" ")}</em>
-              </>
-            ) : (
-              siteName
-            )}
+          <Link href={copy.home} aria-label={siteName} className="inline-flex shrink-0">
+            <Brand className="h-[22px] sm:h-6" />
           </Link>
           {minimal ? (
-            <span className={noir ? "chip-ligne" : "meta"}>{copy.minimalLabel}</span>
+            <span className="inline-flex items-center rounded-full border border-black/[0.08] bg-[#f5f5f7] px-3.5 py-1 text-[12px] font-semibold text-[#1d1d1f]">
+              {copy.minimalLabel}
+            </span>
           ) : (
             <Link href={copy.blog} className="nav-link">
               {copy.blogLabel}
@@ -68,19 +60,22 @@ export function FunnelFrame({ minimal = false, locale = "fr", theme, children }:
         </div>
       </header>
       <div className="flex-1">{children}</div>
-      <footer className="border-t border-line">
-        <div className="container-x meta flex flex-wrap items-center justify-between gap-x-6 gap-y-2 py-5 text-[10px]">
+      <footer className="border-t border-black/[0.08] bg-[#f8f7f5]">
+        <div className="container-x flex flex-wrap items-center justify-between gap-x-6 gap-y-2 py-5 text-[12px] font-medium text-[#6e6e73]">
           <p>
             © {new Date().getFullYear()} {siteName}
           </p>
           <nav aria-label={copy.legalLabel} className="flex flex-wrap gap-x-5 gap-y-2">
-            <Link href="/mentions-legales" className="link-muted inline-flex min-h-11 items-center">
+            <Link href="/mentions-legales" className="inline-flex min-h-11 items-center transition-colors hover:text-[#1d1d1f]">
               {copy.legalText}
             </Link>
-            <Link href="/politique-confidentialite" className="link-muted inline-flex min-h-11 items-center">
+            <Link href="/politique-confidentialite" className="inline-flex min-h-11 items-center transition-colors hover:text-[#1d1d1f]">
               {copy.privacyText}
             </Link>
-            <a href={`mailto:${SUPPORT_EMAIL}`} className="link-muted inline-flex min-h-11 items-center lowercase tracking-normal">
+            <a
+              href={`mailto:${SUPPORT_EMAIL}`}
+              className="inline-flex min-h-11 items-center transition-colors hover:text-[#1d1d1f]"
+            >
               {SUPPORT_EMAIL}
             </a>
           </nav>

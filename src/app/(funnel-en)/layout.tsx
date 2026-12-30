@@ -24,7 +24,7 @@ export default function FunnelEnRootLayout({
       className={`${fontVariables} h-full antialiased`}
       suppressHydrationWarning
     >
-      <body className="relative isolate flex min-h-full flex-col bg-background text-foreground">
+      <body className="theme-regie relative isolate flex min-h-full flex-col bg-background text-foreground">
         {/* Les états initiaux des animations ne s'appliquent qu'avec JS. */}
         <Script id="funnel-en-js-flag" strategy="beforeInteractive">
           {"document.documentElement.classList.add('js')"}

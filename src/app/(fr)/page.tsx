@@ -2,18 +2,20 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/JsonLd";
 import { HomeHero } from "@/components/home/HomeHero";
+import { TrustLogosStrip } from "@/components/home/TrustLogosStrip";
+import { RealisationsSection } from "@/components/home/RealisationsSection";
 import { RevealObserver } from "@/components/motion/RevealObserver";
 import { HomeFilmGallery } from "@/components/HomeFilmGallery";
 import { HomeLatestPostGrid } from "@/components/HomeLatestPostGrid";
-import { VideoFacade } from "@/components/VideoFacade";
 import { Plus } from "@/components/FaqSection";
-import { ArrowLink, Cta } from "@/components/ui/Cta";
+import { Cta } from "@/components/ui/Cta";
 import { QuoteBlock } from "@/components/ui/QuoteBlock";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { TechnicalDiagram } from "@/components/ui/TechnicalDiagram";
 import { getAllPosts } from "@/lib/blog";
 import { getHomeGalleryImages } from "@/lib/home-gallery";
 import { homeHeroImages } from "@/lib/home-hero";
+import { HERO_AWARDS, REALISATIONS } from "@/lib/showcase";
 import {
   DEFAULT_OG_IMAGE,
   ORGANIZATION_ID,
@@ -27,12 +29,16 @@ import { FORMATION_PROMO_URL } from "@/lib/formation-promo";
 
 export const revalidate = 3600;
 
-const homeTitle = `${siteName} | Formateur IA, Réalisateur IA et Créateur vidéo`;
+const homeTitle = `${siteName} | Formation IA gratuite, Communauté IA et Réalisateur IA`;
 const homeDescription =
-  // ≤155 caractères : au-delà, Google tronque la description en SERP.
-  "Frank Houbre, formateur IA et réalisateur IA : tutoriels, workflows image et vidéo, prompts et méthodes pour produire des contenus IA crédibles.";
+  "Formation IA gratuite, communauté cinéma IA et workflows vidéo/image par Frank Houbre. Produisez des films IA crédibles de A à Z.";
 const homeKeywords = [
   "Frank Houbre",
+  "formation IA gratuite",
+  "communauté IA",
+  "communauté cinéma IA",
+  "formation vidéo IA gratuite",
+  "apprendre le cinéma IA",
   "formateur IA",
   "formation IA",
   "réalisateur IA",
@@ -47,12 +53,7 @@ const homeKeywords = [
   "prompt vidéo IA",
   "direction artistique IA",
 ] as const;
-const awardHighlights = [
-  "Seoul International AI Film Festival",
-  "Hollywood Indie Festival",
-  "Australian AI Festival",
-  "Mondial Chroma Awards",
-] as const;
+const awardHighlights = HERO_AWARDS.map((a) => `${a.festival} (${a.rank.fr}, ${a.film})`);
 const faqEntries = [
   {
     question: "Qui est Frank Houbre ?",
@@ -70,40 +71,14 @@ const faqEntries = [
       "Les contenus s’adressent aux créateurs, freelances, indépendants, agences, marques et passionnés qui veulent produire des images et vidéos IA plus crédibles avec une vraie méthode.",
   },
   {
+    question: "Comment rejoindre la communauté IA et suivre une formation IA gratuite ?",
+    answer:
+      "L’inscription à la communauté francophone sur formations.frankhoubre.com est gratuite : vous accédez aux échanges entre créateurs, aux retours sur vos plans et aux premières leçons offertes. Une communauté anglophone séparée est ouverte sur courses.frankhoubre.com.",
+  },
+  {
     question: "Pourquoi parler de réalisation pour l’IA ?",
     answer:
       "Parce qu’un bon résultat ne dépend pas seulement du prompt. Il faut aussi penser cadre, lumière, rythme, continuité visuelle, montage et direction artistique comme dans une vraie production.",
-  },
-] as const;
-
-const films = [
-  {
-    title: "Ronces",
-    kind: "Court film IA",
-    provider: "vimeo" as const,
-    videoId: "1164434045",
-    poster: "/images/home/gallery/shot-01.webp",
-    watchHref: "https://vimeo.com/1164434045",
-    watchLabel: "Voir sur Vimeo",
-    text: "Un court film IA centré sur l’ambiance, le rythme et une narration visuelle cinématographique.",
-  },
-  {
-    title: "VOIDBORN",
-    kind: "Animé IA",
-    provider: "youtube" as const,
-    videoId: "TaoYARoU7Lc",
-    watchHref: "https://youtu.be/TaoYARoU7Lc",
-    watchLabel: "Voir sur YouTube",
-    text: "Un projet d’animation IA de fiction qui montre une approche de réalisation, d’univers visuel et de cohérence de direction artistique.",
-  },
-  {
-    title: "Lost Garden",
-    kind: "Court film IA",
-    provider: "youtube" as const,
-    videoId: "eZ_JlaLDJ-8",
-    watchHref: "https://youtu.be/eZ_JlaLDJ-8",
-    watchLabel: "Voir sur YouTube",
-    text: "Un court film IA qui travaille l’ambiance, l’univers visuel et une narration portée par l’image.",
   },
 ] as const;
 
@@ -269,6 +244,22 @@ const homeJsonLd = {
       },
     },
     {
+      "@type": "Course",
+      "@id": `${baseUrl}/#free-course`,
+      name: "Formation IA vidéo gratuite et Communauté Cinéma IA",
+      description:
+        "Accès gratuit à la communauté francophone des créateurs IA, retours sur les plans et premier cours pour produire un film IA cohérent.",
+      url: "https://formations.frankhoubre.com/a-propos",
+      inLanguage: "fr",
+      provider: { "@id": ORGANIZATION_ID },
+      offers: {
+        "@type": "Offer",
+        price: "0",
+        priceCurrency: "EUR",
+        category: "Free",
+      },
+    },
+    {
       "@type": "FAQPage",
       "@id": `${baseUrl}/#faq`,
       mainEntity: faqEntries.map((entry) => ({
@@ -277,6 +268,26 @@ const homeJsonLd = {
         acceptedAnswer: {
           "@type": "Answer",
           text: entry.answer,
+        },
+      })),
+    },
+    {
+      "@type": "ItemList",
+      "@id": `${baseUrl}/#filmography`,
+      name: "Réalisations IA de Frank Houbre",
+      itemListElement: REALISATIONS.map((film, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        item: {
+          "@type": "VideoObject",
+          name: `${film.title} (${film.kind.fr})`,
+          description: film.text.fr,
+          embedUrl: film.embedUrl,
+          contentUrl: film.watchHref,
+          thumbnailUrl: film.poster.startsWith("http") ? film.poster : `${baseUrl}${film.poster}`,
+          uploadDate: `${film.year}-01-01T00:00:00Z`,
+          ...(film.isoDuration ? { duration: film.isoDuration } : {}),
+          director: { "@id": PERSON_ID },
         },
       })),
     },
@@ -299,7 +310,6 @@ export default function HomePage() {
     (c) => (categoryCounts.get(c.slug) ?? 0) > 0,
   );
   const tools = Object.values(outilPages);
-  const [featuredFilm, ...otherFilms] = films;
 
   return (
     <>
@@ -311,18 +321,20 @@ export default function HomePage() {
         name="Frank Houbre"
         roles="Formateur IA, réalisateur IA et créateur vidéo."
         intro="J’aide les créateurs, indépendants, agences et marques à produire des images, vidéos et films IA crédibles, avec une vraie méthode de direction artistique et de production."
-        facts={[`${allPosts.length} articles`, "30 distinctions dont 10 prix", "Ronces, VOIDBORN, Lost Garden"]}
-        primary={{ label: "Recevoir la méthode gratuite", href: FORMATION_PROMO_URL }}
+        locale="fr"
+        primary={{
+          label: "Rejoindre la communauté gratuite",
+          href: "https://formations.frankhoubre.com/a-propos?utm_source=frankhoubre&utm_medium=hero",
+          external: true,
+        }}
         secondary={{ label: "Voir les films IA", href: "#projets" }}
         image={homeHeroImages.portrait}
       />
 
+      <TrustLogosStrip locale="fr" />
+
       {galleryImages.length > 0 ? (
         <section className="border-b border-line py-6 sm:py-8" aria-label="Extraits visuels de projets IA">
-          <div className="container-x mb-4 flex items-center justify-between">
-            <p className="meta">Extraits · films et séries IA</p>
-            <p className="meta meta-dim hidden sm:block">{galleryImages.length} photogrammes</p>
-          </div>
           <HomeFilmGallery images={galleryImages} />
         </section>
       ) : null}
@@ -339,30 +351,42 @@ export default function HomePage() {
             </div>
           </div>
           <div className="mt-10 grid gap-5 md:grid-cols-3">
-            <article className="carte-noir flex flex-col p-6 sm:p-7">
-              <p className="meta meta-strong">Gratuit · 3 vidéos · 24 min</p>
-              <h3 className="h-item mt-4 text-cream">Formation vidéo IA gratuite</h3>
+            <article className="carte-noir flex flex-col border-[#0a48c8]/30 bg-[#f8faff] p-6 sm:p-7">
+              <p className="meta meta-amber">Communauté gratuite &amp; 1er cours offert</p>
+              <h3 className="h-item mt-4 text-cream">Communauté Cinéma IA</h3>
               <p className="mt-3 flex-1 text-sm leading-relaxed text-fog">
-                Poser votre idée en une phrase, valider votre storyboard et voir le vrai montage de Lost Garden.
+                Rejoignez les créateurs IA francophones, partagez vos plans, recevez des retours et démarrez gratuitement.
               </p>
-              <div className="mt-6">
-                <Cta href={FORMATION_PROMO_URL} className="w-full justify-center">
-                  Recevoir la méthode
-                </Cta>
+              <div className="mt-6 flex flex-col gap-2">
+                <a
+                  href="https://formations.frankhoubre.com/a-propos?utm_source=frankhoubre&utm_medium=home&utm_campaign=community"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-primary w-full justify-center"
+                >
+                  <span>Rejoindre gratuitement</span>
+                  <span aria-hidden>→</span>
+                </a>
+                <Link
+                  href={FORMATION_PROMO_URL}
+                  className="text-center text-xs font-medium text-[#424245] underline decoration-black/20 underline-offset-4 transition hover:text-[#0a48c8]"
+                >
+                  Challenge 3 vidéos offert →
+                </Link>
               </div>
             </article>
-            <article className="carte-noir flex flex-col border-amber/35 p-6 sm:p-7">
+            <article className="carte-noir flex flex-col p-6 sm:p-7">
               <p className="meta meta-strong">Catalogue &amp; Packs</p>
-              <h3 className="h-item mt-4 text-cream">Studio Filmmaking IA</h3>
+              <h3 className="h-item mt-4 text-cream">Formations Filmmaking IA</h3>
               <p className="mt-3 flex-1 text-sm leading-relaxed text-fog">
-                Formations à l’unité, Packs Cursus complets et accès au Club Cinéma IA pour progresser de A à Z.
+                Formations à l’unité et Packs Cursus complets pour maîtriser image, vidéo, scénario et réalisation de A à Z.
               </p>
               <div className="mt-6">
                 <a
                   href="https://formations.frankhoubre.com/catalogue?utm_source=frankhoubre&utm_medium=home&utm_campaign=offers"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="btn btn-primary w-full justify-center"
+                  className="btn w-full justify-center"
                 >
                   <span>Voir les offres &amp; packs</span>
                   <span aria-hidden>→</span>
@@ -557,59 +581,7 @@ export default function HomePage() {
       </section>
 
       {/* 05 · Films */}
-      <section className="section border-t border-line" id="projets" aria-labelledby="projets-titre">
-        <div className="container-x">
-          <SectionHeader
-            index="05"
-            kicker="Réalisation"
-            id="projets-titre"
-            title={<>projets de <span className="or">réalisation IA.</span></>}
-            lede="Trois exemples visibles de création IA orientée narration, direction artistique et mise en scène. Le lecteur vidéo ne se charge qu’au clic."
-            aside={<p className="meta">{films.length} films · 2024 – 2026</p>}
-          />
-          <div className="grid-12 mt-14 gap-y-12">
-            <article className="col-span-12 reveal lg:col-span-8">
-              <VideoFacade
-                provider={featuredFilm.provider}
-                videoId={featuredFilm.videoId}
-                title={`${featuredFilm.title} : ${featuredFilm.kind.toLowerCase()} de Frank Houbre`}
-                poster={featuredFilm.poster}
-                posterAlt={`Aperçu vidéo du projet ${featuredFilm.title}`}
-                caption={`01 · ${featuredFilm.kind}`}
-                sizes="(max-width: 1024px) 100vw, 66vw"
-              />
-              <div className="mt-5 grid gap-4 sm:grid-cols-[1fr_auto] sm:items-end">
-                <div>
-                  <h3 className="h-block text-cream">{featuredFilm.title}</h3>
-                  <p className="mt-2 max-w-xl text-sm leading-relaxed text-fog">{featuredFilm.text}</p>
-                </div>
-                <ArrowLink href={featuredFilm.watchHref}>{featuredFilm.watchLabel}</ArrowLink>
-              </div>
-            </article>
-            <div className="col-span-12 grid gap-10 sm:grid-cols-2 lg:col-span-4 lg:grid-cols-1">
-              {otherFilms.map((film, i) => (
-                <article key={film.title} className="reveal" data-delay={(0.1 * (i + 1)).toFixed(1)}>
-                  <VideoFacade
-                    provider={film.provider}
-                    videoId={film.videoId}
-                    title={`${film.title} : ${film.kind.toLowerCase()} de Frank Houbre`}
-                    posterAlt={`Aperçu vidéo du projet ${film.title}`}
-                    caption={`0${i + 2} · ${film.kind}`}
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  />
-                  <div className="mt-4">
-                    <h3 className="h-item text-cream">{film.title}</h3>
-                    <p className="mt-2 text-sm leading-relaxed text-fog">{film.text}</p>
-                    <ArrowLink href={film.watchHref} className="mt-3 text-fog hover:text-cream">
-                      {film.watchLabel}
-                    </ArrowLink>
-                  </div>
-                </article>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
+      <RealisationsSection locale="fr" id="projets" index="05" />
 
       {/* 06 · Citation et diagramme */}
       <section className="band band-navy grain border-t border-line" aria-labelledby="vision-titre">

@@ -19,7 +19,7 @@ export function FilmStrip({ stills, caption, priority = false }: Props) {
     <figure>
       <ul className="grid grid-cols-2 gap-2 sm:gap-3 lg:grid-cols-3">
         {stills.map((s, i) => (
-          <li key={s.src} className="frame frame-grain frame-hover relative aspect-video">
+          <li key={s.src} className="frame frame-hover relative aspect-video">
             <Image
               src={s.src}
               alt={s.alt}
@@ -27,7 +27,6 @@ export function FilmStrip({ stills, caption, priority = false }: Props) {
               priority={priority && i < 3}
               sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 380px"
             />
-            <span className="meta meta-strong absolute bottom-2 right-3 z-[3] text-[9px]">0{i + 1}</span>
           </li>
         ))}
       </ul>

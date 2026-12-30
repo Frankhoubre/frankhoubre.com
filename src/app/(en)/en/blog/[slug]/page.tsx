@@ -193,6 +193,7 @@ export default async function EnBlogArticlePage({ params }: Props) {
               author={{ prefix: ARTICLE_LABELS.en.by, name: person.name, href: "/en/about" }}
               minutesLabel={`${minutes} min read`}
               category={post.frontmatter.category}
+              locale="en"
               thumb={thumb}
               thumbAlt={`Illustration for “${post.frontmatter.title}”`}
               breadcrumb={[

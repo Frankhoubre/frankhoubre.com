@@ -1,12 +1,12 @@
 export const blogCategories = [
-  { slug: "actualite", label: "Actualité" },
-  { slug: "tutoriels", label: "Tutoriels" },
-  { slug: "notes", label: "Notes" },
-  { slug: "business", label: "Business" },
-  { slug: "comparatifs", label: "Comparatifs" },
-  { slug: "postproduction", label: "Postproduction" },
-  { slug: "analyses", label: "Analyses" },
-  { slug: "guides", label: "Guides" },
+  { slug: "actualite", label: "Actualité", enLabel: "News" },
+  { slug: "tutoriels", label: "Tutoriels", enLabel: "Tutorials" },
+  { slug: "notes", label: "Notes", enLabel: "Notes" },
+  { slug: "business", label: "Business", enLabel: "Business" },
+  { slug: "comparatifs", label: "Comparatifs", enLabel: "Comparisons" },
+  { slug: "postproduction", label: "Postproduction", enLabel: "Post-production" },
+  { slug: "analyses", label: "Analyses", enLabel: "Analysis" },
+  { slug: "guides", label: "Guides", enLabel: "Guides" },
 ] as const;
 
 export type BlogCategorySlug = (typeof blogCategories)[number]["slug"];
@@ -19,9 +19,10 @@ export function isBlogCategorySlug(s: string): s is BlogCategorySlug {
   return categorySlugSet.has(s);
 }
 
-export function getCategoryLabel(slug: string): string {
+export function getCategoryLabel(slug: string, locale: "fr" | "en" = "fr"): string {
   const found = blogCategories.find((c) => c.slug === slug);
-  return found?.label ?? slug;
+  if (!found) return slug;
+  return locale === "en" ? found.enLabel : found.label;
 }
 
 function trimTrailingSlash(url: string): string {
@@ -57,6 +58,8 @@ export const socialLinks = [
   { label: "Lost Garden", href: "https://www.lostgarden.world" },
   { label: "Imaginode", href: "https://imaginode.ai" },
   { label: "AI Studios", href: "https://www.skool.com/ai-studios" },
+  { label: "Formations FR", href: "https://formations.frankhoubre.com" },
+  { label: "Courses EN", href: "https://courses.frankhoubre.com" },
   { label: "Business Dynamite", href: "https://businessdynamite.xyz/" },
   { label: "ScreenWeaver", href: "https://screenweaver.ai" },
 ] as const;

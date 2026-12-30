@@ -3,6 +3,7 @@ import { FormationCta } from "@/components/article/FormationCta";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getAllEnPosts } from "@/lib/blog-en";
+import { BlogSidebar } from "@/components/BlogSidebar";
 import { EnBlogGrid, EN_POSTS_PER_PAGE } from "@/components/EnBlogGrid";
 import { JsonLd } from "@/components/JsonLd";
 import { PageHeader } from "@/components/ui/PageHeader";
@@ -79,30 +80,35 @@ export default function EnBlogPage() {
         }
       />
       <div className="container-x section-sm pt-8 sm:pt-10">
-        {posts.length === 0 ? (
-          <div className="border border-line p-8 sm:p-12">
-            <p className="meta">Coming soon</p>
-            <h2 className="h-block mt-4 text-cream">new articles, <span className="or">every day.</span></h2>
-            <p className="mt-3 max-w-xl text-sm leading-relaxed text-fog">
-              The English blog is just getting started. A fresh AI news article
-              lands here daily. In the meantime, the full library lives on the
-              French site.
+        <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_18.5rem] lg:items-start xl:grid-cols-[minmax(0,1fr)_20rem]">
+          <div className="min-w-0">
+            {posts.length === 0 ? (
+              <div className="rounded-2xl border border-line bg-[#f8f7f5] p-8 sm:p-12">
+                <p className="meta">Coming soon</p>
+                <h2 className="h-block mt-4 text-cream">new articles, <span className="or">every day.</span></h2>
+                <p className="mt-3 max-w-xl text-sm leading-relaxed text-fog">
+                  The English blog is just getting started. A fresh AI news article
+                  lands here daily. In the meantime, the full library lives on the
+                  French site.
+                </p>
+                <div className="mt-6">
+                  <Cta href="/blog">Browse the French articles</Cta>
+                </div>
+              </div>
+            ) : (
+              <EnBlogGrid posts={pagePosts} currentPage={1} totalPages={totalPages} columns={2} />
+            )}
+            <FormationCta locale="en" placement="listing" className="mt-16" />
+            <p className="mt-12 border-t border-line pt-6 text-sm text-fog">
+              Want the full library? The{" "}
+              <Link href="/blog" className="link" hrefLang="fr">
+                French blog
+              </Link>{" "}
+              has every article.
             </p>
-            <div className="mt-6">
-              <Cta href="/blog">Browse the French articles</Cta>
-            </div>
           </div>
-        ) : (
-          <EnBlogGrid posts={pagePosts} currentPage={1} totalPages={totalPages} />
-        )}
-        <FormationCta locale="en" placement="listing" className="mt-20" />
-        <p className="mt-16 border-t border-line pt-6 text-sm text-fog">
-          Want the full library? The{" "}
-          <Link href="/blog" className="link" hrefLang="fr">
-            French blog
-          </Link>{" "}
-          has every article.
-        </p>
+          <BlogSidebar locale="en" totalCount={posts.length} />
+        </div>
       </div>
     </>
   );

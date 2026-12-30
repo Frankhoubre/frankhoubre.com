@@ -95,6 +95,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
     nav: [
       { label: "Blog", href: "/blog" },
       { label: "Formations", href: "https://formations.frankhoubre.com/catalogue?utm_source=frankhoubre&utm_medium=nav" },
+      { label: "Communauté", href: "https://formations.frankhoubre.com/a-propos?utm_source=frankhoubre&utm_medium=nav" },
       { label: "Outils", href: "/outils" },
       { label: "À propos", href: "/a-propos" },
       { label: "Prestation", href: "/prestation" },
@@ -115,6 +116,9 @@ export const dictionaries: Record<Locale, Dictionary> = {
   en: {
     nav: [
       { label: "Blog", href: "/en/blog" },
+      { label: "Courses", href: "https://courses.frankhoubre.com/catalog?utm_source=frankhoubre-en&utm_medium=nav" },
+      { label: "Community", href: "https://courses.frankhoubre.com/about?utm_source=frankhoubre-en&utm_medium=nav" },
+      { label: "Resources", href: "/en/resources" },
       { label: "About", href: "/en/about" },
     ],
     switchTo: { label: "FR", href: "/" },

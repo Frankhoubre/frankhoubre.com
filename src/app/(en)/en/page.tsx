@@ -2,6 +2,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/JsonLd";
 import { HomeHero } from "@/components/home/HomeHero";
+import { TrustLogosStrip } from "@/components/home/TrustLogosStrip";
+import { RealisationsSection } from "@/components/home/RealisationsSection";
 import { RevealObserver } from "@/components/motion/RevealObserver";
 import { HomeLatestPostGrid } from "@/components/HomeLatestPostGrid";
 import { Plus } from "@/components/FaqSection";
@@ -11,6 +13,7 @@ import { SectionHeader } from "@/components/ui/SectionHeader";
 import { TechnicalDiagram } from "@/components/ui/TechnicalDiagram";
 import { getAllEnPosts } from "@/lib/blog-en";
 import { homeHeroImages } from "@/lib/home-hero";
+import { HERO_AWARDS, REALISATIONS } from "@/lib/showcase";
 import {
   ORGANIZATION_ID,
   PERSON_ID,
@@ -22,15 +25,24 @@ import { baseUrl, person, siteName } from "@/lib/site";
 
 export const revalidate = 3600;
 
-const enTitle = `${siteName} | AI Filmmaker, AI Trainer & Creative Director`;
+const enTitle = `${siteName} | Free AI Filmmaking Community, Courses & Director`;
 const enDescription =
-  "Frank Houbre teaches creators how to make cinematic AI images, videos and films. Tutorials, real workflows and honest tool analysis.";
+  "Join Frank Houbre's free AI filmmaking community and courses. Real workflows to direct believable AI short films, images and videos.";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "AI filmmaking, image & video, done with a cinematic standard",
+  title: "Free AI filmmaking community, courses & cinematic workflows",
   titleAbsolute: enTitle,
   description: enDescription,
   path: "/en",
+  keywords: [
+    "free AI filmmaking course",
+    "AI filmmaking community",
+    "AI video course",
+    "learn AI filmmaking",
+    "AI short film",
+    "Frank Houbre",
+    "ScreenWeaver",
+  ],
   openGraph: { type: "website", title: enTitle, description: enDescription },
   twitter: { title: enTitle, description: enDescription },
   alternateLanguages: { en: "/en", fr: "/", "x-default": "/" },
@@ -46,6 +58,11 @@ const enFaq = [
     question: "What will I find on this site?",
     answer:
       "Tutorials on AI image and video, honest tool analysis, art direction methods, image-to-video workflows and free tools. The French site carries the full library; the English blog mirrors a growing selection.",
+  },
+  {
+    question: "How can I join the free AI filmmaking community and courses?",
+    answer:
+      "You can join the English AI filmmaking community for free at courses.frankhoubre.com/about to get feedback on your shots, access starter lessons, and unlock the $27 First AI Short Film Starter Kit whenever you are ready.",
   },
   {
     question: "Who is this for?",
@@ -108,6 +125,7 @@ const jsonLd = {
       image: `${baseUrl}${person.image}`,
       nationality: { "@type": "Country", name: "France" },
       knowsLanguage: ["fr", "en"],
+      award: HERO_AWARDS.map((a) => `${a.festival} (${a.rank.en}, ${a.film})`),
       sameAs: [...person.sameAs],
     },
     {
@@ -121,12 +139,48 @@ const jsonLd = {
       about: { "@id": PERSON_ID },
     },
     {
+      "@type": "Course",
+      "@id": `${baseUrl}/en#free-course`,
+      name: "Free AI Filmmaking Community & Starter Courses",
+      description:
+        "Join the free English AI filmmaking community, learn cinematic workflows, and start directing consistent AI short films.",
+      url: "https://courses.frankhoubre.com/about",
+      inLanguage: "en",
+      provider: { "@id": ORGANIZATION_ID },
+      offers: {
+        "@type": "Offer",
+        price: "0",
+        priceCurrency: "USD",
+        category: "Free",
+      },
+    },
+    {
       "@type": "FAQPage",
       "@id": `${baseUrl}/en#faq`,
       mainEntity: enFaq.map((entry) => ({
         "@type": "Question",
         name: entry.question,
         acceptedAnswer: { "@type": "Answer", text: entry.answer },
+      })),
+    },
+    {
+      "@type": "ItemList",
+      "@id": `${baseUrl}/en#filmography`,
+      name: "AI films directed by Frank Houbre",
+      itemListElement: REALISATIONS.map((film, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        item: {
+          "@type": "VideoObject",
+          name: `${film.title} (${film.kind.en})`,
+          description: film.text.en,
+          embedUrl: film.embedUrl,
+          contentUrl: film.watchHref,
+          thumbnailUrl: film.poster.startsWith("http") ? film.poster : `${baseUrl}${film.poster}`,
+          uploadDate: `${film.year}-01-01T00:00:00Z`,
+          ...(film.isoDuration ? { duration: film.isoDuration } : {}),
+          director: { "@id": PERSON_ID },
+        },
       })),
     },
   ],
@@ -147,67 +201,94 @@ export default function EnHomePage() {
         name="Frank Houbre"
         roles="AI filmmaker, AI trainer and creative director."
         intro="I help creators, freelancers, agencies and brands make AI images, videos and films that look believable, with a real method for art direction and production."
-        facts={[`${posts.length} articles in English`, "30 distinctions, 10 of them awards", "Ronces, VOIDBORN, Lost Garden"]}
-        primary={{ label: "Try Imaginode", href: "https://imaginode.ai?utm_source=frankhoubre-en&utm_medium=hero&utm_campaign=home", external: true }}
-        secondary={{ label: "Read the blog", href: "/en/blog" }}
+        locale="en"
+        primary={{
+          label: "Join the free community",
+          href: "https://courses.frankhoubre.com/about?utm_source=frankhoubre-en&utm_medium=hero",
+          external: true,
+        }}
+        secondary={{ label: "Watch the films", href: "#projects" }}
         image={{ src: homeHeroImages.portrait.src, alt: "Frank Houbre, AI filmmaker, smiling in his control room, microphone in hand, reaching out to the camera" }}
       />
+
+      <TrustLogosStrip locale="en" />
 
       {/* Studio Products & Training */}
       <section className="section border-b border-line" aria-labelledby="studio-offers-en">
         <div className="container-x">
-          <p className="meta"><span className="meta-strong">01B</span> &nbsp;/&nbsp; Studio products &amp; training</p>
+          <p className="meta"><span className="meta-strong">01B</span> &nbsp;/&nbsp; Community &amp; training</p>
           <h2 id="studio-offers-en" className="h-section mt-4">
-            tools built for <span className="or">AI filmmakers.</span>
+            learn AI filmmaking <span className="or">with real directors.</span>
           </h2>
           <div className="mt-10 grid gap-5 md:grid-cols-3">
-            <article className="carte-noir flex flex-col p-6 sm:p-7">
-              <p className="meta meta-strong">Multi-model canvas</p>
-              <h3 className="h-item mt-4 text-cream">Imaginode</h3>
+            <article className="carte-noir flex flex-col border-[#0a48c8]/30 bg-[#f8faff] p-6 sm:p-7">
+              <p className="meta meta-amber">Free English community</p>
+              <h3 className="h-item mt-4 text-cream">AI Filmmaking Community</h3>
               <p className="mt-3 flex-1 text-sm leading-relaxed text-fog">
-                Generate and compare top image, video and voice AI models on one node canvas with clear credit pricing.
+                Join international creators for free, share your shots, get feedback and access starter filmmaking lessons.
               </p>
               <div className="mt-6">
                 <a
-                  href="https://imaginode.ai/go/bl-home-a/frankhoubre-en-home"
+                  href="https://courses.frankhoubre.com/about?utm_source=frankhoubre-en&utm_medium=home&utm_campaign=community"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn btn-primary w-full justify-center"
                 >
-                  <span>Try Imaginode</span>
+                  <span>Join for free</span>
                   <span aria-hidden>→</span>
                 </a>
               </div>
             </article>
             <article className="carte-noir flex flex-col p-6 sm:p-7">
-              <p className="meta meta-strong">Script to storyboard</p>
-              <h3 className="h-item mt-4 text-cream">ScreenWeaver</h3>
+              <p className="meta meta-strong">Starter Kit ($27) &amp; Courses</p>
+              <h3 className="h-item mt-4 text-cream">First AI Short Film</h3>
               <p className="mt-3 flex-1 text-sm leading-relaxed text-fog">
-                Turn your script into shot lists, consistent characters and ready-to-render AI film scenes.
+                Step-by-step course to go from script to consistent storyboard and finished AI short film inside ScreenWeaver.
               </p>
-              <div className="mt-6">
+              <div className="mt-6 flex flex-col gap-2">
                 <a
-                  href="https://www.screenweaver.ai/go/bl-home-a/frankhoubre-en-home"
+                  href="https://courses.frankhoubre.com/offers/first-ai-short-film?utm_source=frankhoubre-en&utm_medium=home&utm_campaign=starter-kit"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn w-full justify-center"
                 >
-                  <span>Explore ScreenWeaver</span>
+                  <span>See the Starter Kit</span>
                   <span aria-hidden>→</span>
+                </a>
+                <a
+                  href="https://courses.frankhoubre.com/catalog?utm_source=frankhoubre-en&utm_medium=home&utm_campaign=catalog"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-center text-xs font-medium text-[#424245] underline decoration-black/20 underline-offset-4 transition hover:text-[#0a48c8]"
+                >
+                  Browse full English catalog →
                 </a>
               </div>
             </article>
             <article className="carte-noir flex flex-col p-6 sm:p-7">
-              <p className="meta meta-strong">English resource</p>
-              <h3 className="h-item mt-4 text-cream">Viral AI Videos</h3>
+              <p className="meta meta-strong">Studio tools</p>
+              <h3 className="h-item mt-4 text-cream">Imaginode &amp; ScreenWeaver</h3>
               <p className="mt-3 flex-1 text-sm leading-relaxed text-fog">
-                Step-by-step creative frameworks and real examples for producing short-form AI videos that hold attention.
+                Compare top image and video models on one node canvas, or turn your screenplay into a shot-by-shot storyboard.
               </p>
-              <div className="mt-6">
-                <Link href="/en/viral-ai-videos" className="btn w-full justify-center">
-                  <span>Open Viral AI Videos</span>
+              <div className="mt-6 flex flex-col gap-2">
+                <a
+                  href="https://imaginode.ai/go/bl-home-a/frankhoubre-en-home"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn w-full justify-center"
+                >
+                  <span>Try Imaginode</span>
                   <span aria-hidden>→</span>
-                </Link>
+                </a>
+                <a
+                  href="https://www.screenweaver.ai/go/bl-home-a/frankhoubre-en-home"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-center text-xs font-medium text-[#424245] underline decoration-black/20 underline-offset-4 transition hover:text-[#0a48c8]"
+                >
+                  Explore ScreenWeaver →
+                </a>
               </div>
             </article>
           </div>
@@ -309,11 +390,14 @@ export default function EnHomePage() {
         </div>
       </section>
 
-      {/* 05 · Journal */}
+      {/* 05 · Filmography */}
+      <RealisationsSection locale="en" id="projects" index="05" />
+
+      {/* 06 · Journal */}
       <section className="section border-t border-line" aria-labelledby="latest">
         <div className="container-x">
           <SectionHeader
-            index="05"
+            index="06"
             kicker="Journal"
             id="latest"
             title={<>latest <span className="or">articles.</span></>}

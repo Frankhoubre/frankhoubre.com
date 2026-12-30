@@ -29,7 +29,7 @@ export function ReadingProgressBar() {
       aria-hidden
     >
       <div
-        className="h-full bg-cream transition-[width] duration-150 ease-out"
+        className="h-full bg-[#0a48c8] transition-[width] duration-150 ease-out"
         style={{ width: `${p}%` }}
       />
     </div>

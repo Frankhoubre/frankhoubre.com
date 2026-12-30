@@ -3,8 +3,9 @@ import Link from "next/link";
 import { FormationCta } from "@/components/article/FormationCta";
 import { notFound } from "next/navigation";
 import { BlogList } from "@/components/BlogList";
+import { BlogSidebar } from "@/components/BlogSidebar";
 import { Plus } from "@/components/FaqSection";
-import { getPostsByCategory } from "@/lib/blog";
+import { getAllPosts, getPostsByCategory } from "@/lib/blog";
 import { POSTS_PER_PAGE, toPostSummary } from "@/lib/blog-thumbnail";
 import { JsonLd } from "@/components/JsonLd";
 import { Breadcrumb, PageHeader } from "@/components/ui/PageHeader";
@@ -93,6 +94,12 @@ export default async function BlogCategoryPage({ params }: Props) {
   const { category } = await params;
   if (!isBlogCategorySlug(category)) notFound();
 
+  const allPosts = getAllPosts();
+  const categoryCounts: Record<string, number> = {};
+  for (const post of allPosts) {
+    const c = post.frontmatter.category;
+    categoryCounts[c] = (categoryCounts[c] ?? 0) + 1;
+  }
   const posts = getPostsByCategory(category);
   const label = getCategoryLabel(category);
   const categoryUrl = `${baseUrl}/blog/category/${category}`;
@@ -151,57 +158,67 @@ export default async function BlogCategoryPage({ params }: Props) {
         }
       />
       <div className="container-x section-sm pt-8 sm:pt-10">
-        <BlogList
-          posts={posts.slice(0, POSTS_PER_PAGE).map(toPostSummary)}
-          total={posts.length}
-          initialCategory={category}
-          gridLayout
-        />
+        <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_18.5rem] lg:items-start xl:grid-cols-[minmax(0,1fr)_20rem]">
+          <div className="min-w-0">
+            <BlogList
+              posts={posts.slice(0, POSTS_PER_PAGE).map(toPostSummary)}
+              total={posts.length}
+              initialCategory={category}
+              gridLayout
+              columns={2}
+            />
 
-        {/* Index serveur : la liste ci-dessus (client) ne rend que 9 cartes dans
-            le HTML. Ces liens donnent aux moteurs et aux lecteurs un chemin réel
-            vers chaque article de la catégorie. */}
-        {posts.length > 9 ? (
-          <details className="faq-item mt-20">
-            <summary>
-              <h2 className="text-[inherit] font-[inherit] leading-[inherit] tracking-[inherit]">
-                Tous les articles {label} ({posts.length})
-              </h2>
-              <Plus />
-            </summary>
-            {/* Mise en forme dans `.post-index` (globals.css) : pas de classes
-                répétées sur 200 liens, le HTML reste sous le budget. */}
-            <ul className="post-index">
-              {posts.map((p) => (
-                <li key={p.slug}>
-                  <a href={`/blog/${p.slug}`}>{p.frontmatter.title}</a>
-                </li>
-              ))}
-            </ul>
-          </details>
-        ) : null}
+            {/* Index serveur : la liste ci-dessus (client) ne rend que 9 cartes dans
+                le HTML. Ces liens donnent aux moteurs et aux lecteurs un chemin réel
+                vers chaque article de la catégorie. */}
+            {posts.length > 9 ? (
+              <details className="faq-item mt-20">
+                <summary>
+                  <h2 className="text-[inherit] font-[inherit] leading-[inherit] tracking-[inherit]">
+                    Tous les articles {label} ({posts.length})
+                  </h2>
+                  <Plus />
+                </summary>
+                <ul className="post-index">
+                  {posts.map((p) => (
+                    <li key={p.slug}>
+                      <a href={`/blog/${p.slug}`}>{p.frontmatter.title}</a>
+                    </li>
+                  ))}
+                </ul>
+              </details>
+            ) : null}
 
-        <nav aria-label="Autres catégories du blog" className="mt-12 border-t border-line pt-8">
-          <p className="meta">Autres catégories</p>
-          <ul className="mt-4 flex flex-wrap gap-2">
-            {blogCategories
-              .filter((c) => c.slug !== category)
-              .map((c) => (
-                <li key={c.slug}>
-                  <Link href={`/blog/category/${c.slug}`} className="chip">
-                    {c.label}
+            <nav aria-label="Autres catégories du blog" className="mt-12 border-t border-line pt-8 lg:hidden">
+              <p className="meta">Autres catégories</p>
+              <ul className="mt-4 flex flex-wrap gap-2">
+                {blogCategories
+                  .filter((c) => c.slug !== category)
+                  .map((c) => (
+                    <li key={c.slug}>
+                      <Link href={`/blog/category/${c.slug}`} className="chip">
+                        {c.label}
+                      </Link>
+                    </li>
+                  ))}
+                <li>
+                  <Link href="/blog" className="chip">
+                    Tout le blog
                   </Link>
                 </li>
-              ))}
-            <li>
-              <Link href="/blog" className="chip">
-                Tout le blog
-              </Link>
-            </li>
-          </ul>
-        </nav>
+              </ul>
+            </nav>
 
-        <FormationCta locale="fr" placement="listing" className="mt-16" />
+            <FormationCta locale="fr" placement="listing" className="mt-16" />
+          </div>
+
+          <BlogSidebar
+            locale="fr"
+            activeCategory={category}
+            totalCount={allPosts.length}
+            categoryCounts={categoryCounts}
+          />
+        </div>
       </div>
     </>
   );

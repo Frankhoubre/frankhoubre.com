@@ -14,12 +14,12 @@ export function LevelBadge({ locale, className = "" }: { locale: ResourceLocale;
   const t = LABEL[locale];
   return (
     <p
-      className={`meta inline-flex items-center gap-2.5 rounded-full border border-line-strong bg-black/40 px-3.5 py-2 backdrop-blur-sm ${className}`}
+      className={`level-badge meta inline-flex items-center gap-2.5 rounded-full border border-black/10 bg-white/90 px-3.5 py-2 text-[#424245] backdrop-blur-sm ${className}`}
     >
       <span className="flex items-end gap-[3px]" aria-hidden>
-        <span className="h-2 w-[3px] rounded-sm bg-[color:var(--gold)]" />
-        <span className="h-3 w-[3px] rounded-sm bg-current opacity-30" />
-        <span className="h-4 w-[3px] rounded-sm bg-current opacity-30" />
+        <span className="h-2 w-[3px] rounded-sm bg-[#0a48c8]" />
+        <span className="h-3 w-[3px] rounded-sm bg-current opacity-25" />
+        <span className="h-4 w-[3px] rounded-sm bg-current opacity-25" />
       </span>
       <span>
         {t.level} : <span className="meta-strong">{t.value}</span>

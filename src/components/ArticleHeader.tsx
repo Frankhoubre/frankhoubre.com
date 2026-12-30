@@ -15,6 +15,7 @@ type Props = {
   author?: { prefix: string; name: string; href: string };
   minutesLabel: string;
   category: string;
+  locale?: "fr" | "en";
   categoryHref?: string;
   thumb?: string;
   thumbAlt: string;
@@ -41,6 +42,7 @@ export function ArticleHeader({
   author,
   minutesLabel,
   category,
+  locale = "fr",
   categoryHref,
   thumb,
   thumbAlt,
@@ -53,7 +55,7 @@ export function ArticleHeader({
     <header>
       <Breadcrumb items={breadcrumb} label={breadcrumbLabel} hideCurrentOnMobile />
       <div className="meta mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 sm:mt-8">
-        <Badge category={category} href={categoryHref} plain className={categoryHref ? "tap" : ""} />
+        <Badge category={category} locale={locale} href={categoryHref} plain className={categoryHref ? "tap" : ""} />
         <span className="text-fog/50" aria-hidden>/</span>
         <time dateTime={date}>{dateLabel}</time>
         {modifiedDate && modifiedLabel ? (

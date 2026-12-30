@@ -116,18 +116,17 @@ export default function ViralAiVideosPage() {
             <Suspense fallback={null}>
               <BuzzNotice param="checkout" messages={{ cancelled: c.cancelled, unpaid: c.cancelled }} />
             </Suspense>
-            <p className="meta meta-strong reveal">{c.kicker}</p>
+            <p className="meta meta-strong">{c.kicker}</p>
             <h1
               id="hero-title"
-              className="reveal mt-6 text-[clamp(2rem,4.8vw,4.25rem)] leading-[0.98] text-cream"
-              data-delay="0.1"
+              className="mt-6 text-[clamp(2rem,4.8vw,4.25rem)] leading-[0.98] text-cream"
             >
-              {c.h1a} <span className="text-fog">{c.h1b}</span>
+              {c.h1a} <span className="text-[#93c5fd]">{c.h1b}</span>
             </h1>
-            <p className="lede reveal mt-8 max-w-xl" data-delay="0.2">
+            <p className="lede mt-8 max-w-xl">
               {c.lead}
             </p>
-            <p className="reveal mt-8" data-delay="0.3">
+            <p className="mt-8">
               <BuzzTrackedLink event="click_instagram" href={INSTAGRAM_URL} className="btn">
                 <span>
                   {c.proofCta} · @{INSTAGRAM_HANDLE}
@@ -139,25 +138,24 @@ export default function ViralAiVideosPage() {
 
           <div
             id={CHECKOUT_ID}
-            className="reveal scroll-mt-6 border border-line-strong bg-charcoal/85 p-5 backdrop-blur-md sm:p-7"
-            data-delay="0.25"
+            className="carte-noir scroll-mt-6 p-5 sm:p-7"
           >
             <p className="meta">{c.getTitle}</p>
             <ul className="mt-4 border-t border-line">
               {c.getItems.map((item) => (
-                <li key={item} className="flex gap-3 border-b border-line py-3 text-[14px] leading-relaxed text-stone">
-                  <span className="mt-[0.7em] h-px w-4 shrink-0 bg-fog" aria-hidden />
+                <li key={item} className="flex gap-3 border-b border-line py-3 text-[14px] leading-relaxed text-[#424245]">
+                  <span className="mt-[0.7em] h-px w-4 shrink-0 bg-[#0a48c8]" aria-hidden />
                   <span>{item}</span>
                 </li>
               ))}
             </ul>
             <p className="mt-6 flex items-baseline gap-3">
-              <span className="display text-5xl leading-none text-cream">{BUZZ_PRICE.label}</span>
-              <span className="text-sm text-fog">one-time payment</span>
+              <span className="display text-5xl leading-none text-[#1d1d1f]">{BUZZ_PRICE.label}</span>
+              <span className="text-sm text-[#6e6e73]">one-time payment</span>
             </p>
             <div className="mt-5">{checkout()}</div>
-            <p className="meta mt-3 text-[10px] leading-relaxed text-fog/80">{c.priceNote}</p>
-            <p className="mt-3 text-[11px] leading-relaxed text-fog/70">{c.legal}</p>
+            <p className="meta mt-3 text-[11px] leading-relaxed text-[#6e6e73]">{c.priceNote}</p>
+            <p className="mt-3 text-[11.5px] leading-relaxed text-[#6e6e73]">{c.legal}</p>
           </div>
         </div>
       </CineHero>
