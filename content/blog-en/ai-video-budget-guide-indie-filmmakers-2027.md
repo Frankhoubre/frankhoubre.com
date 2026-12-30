@@ -55,6 +55,9 @@ Never build a film budget off countdown banners or outdated 2025 YouTube reviews
 
 Judge any AI budget by **generated clips per kept shot**: **2.0x to 2.5x** for simple ads, **3.0x** for narrative shorts with acting, and **3.3x+** for serialized micro-dramas. Use **tiered retrying**: burn failed takes at **480p/720p** (`15 cr` to `57 cr`), never at **1080p hero rates** (`141 cr` to `390 cr`).
 
+
+![Sample Indie Production Spend (Incl. 2.5x Retry Tax): Illustrative API-grade budgets using 1.2x video margin + ElevenLabs audio, factoring 2.5 takes per kept shot.](/images/blog/ai-video-budget-guide-indie-filmmakers-2027/schema-1.webp)
+
 ## Budget #1: 30-second commercial spec ad (6 final shots)
 
 Goal: a crisp portfolio spot for a fictional coffee brand or SaaS product, **6 final 5-second shots**, dry voiceover, subtle SFX, and 1 clean instrumental bed.
@@ -82,6 +85,9 @@ Takeaway: a portfolio-ready 30s spec ad costs **€11.14 on API** or **one start
 ## Budget #2: 2-minute festival short film (24 final shots)
 
 Goal: a dramatic narrative film with **24 kept 5-second shots**, consistent lead actors, tense dialogue, custom ambience, and a multi-act score. Retry tax: **3.0x** (**72 video clips generated**).
+
+
+![4 Habits That Cut Your AI Video Retry Tax: How working directors ship more finished minutes on the same monthly credit pool.](/images/blog/ai-video-budget-guide-indie-filmmakers-2027/schema-2.webp)
 
 ### Option A: Disciplined tiered API budget (`Imaginode`, `1 cr = €0.01`)
 

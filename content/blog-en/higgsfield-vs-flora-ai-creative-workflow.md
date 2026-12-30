@@ -40,6 +40,9 @@ One bills in euros excluding VAT from the EU and sells fixed credit bundles pack
 
 Open **FLORA** on December 28, 2026 and you immediately see where it is heading. It no longer pitches itself as just an image-and-video node board. The homepage leads with **"Your creative environment"** and highlights **Ivy**, a Mac desktop app built to work directly across existing design tools (Photoshop, Illustrator, Premiere Pro, After Effects, Figma, Blender, and Notion icons surround the prompt bar) while keeping outputs tied to a brand via **Brand OS (beta)**. Underneath, a quieter link still points straight to the classic FLORA canvas.
 
+
+![Multi-Model Video Suite vs Node-Based Canvas: How Higgsfield and FLORA organize creative work differently from brief to final export.](/images/blog/higgsfield-vs-flora-ai-creative-workflow/schema-1.webp)
+
 <Screenshot src="flora-home-2026-12-28.webp" alt="FLORA homepage on December 28, 2026 featuring the headline Your creative environment, Download Ivy for Mac button, and app icons for Photoshop, Illustrator, Premiere Pro, After Effects, Figma, Blender, and Notion" caption="FLORA on December 28, 2026: pushing hard into creative-suite workflows through its Ivy desktop app and Brand OS beta." source="https://flora.ai" capturedAt="2026-12-28" />
 
 **Higgsfield** takes a director's-console approach instead. Inside **Cinema Studio 4.0**, you are not wiring nodes together. You set five production parameters before typing a word: up to **50 references**, film setup, camera, color palette, and lighting. Type `@` to pull saved characters and locations into the shot, pick resolution (`1080p`), aspect ratio (`16:9`), duration (`5s`), and audio toggle, and read the exact cost right on the yellow button (**80 credits** for that setup).
@@ -87,6 +90,9 @@ Notice the catch on **both** platforms: FLORA's pricing page focuses on shared d
 ## Where each tool wins in real work
 
 I would not use FLORA and Higgsfield interchangeably on a real client job.
+
+
+![Which Workflow Fits Your Filmmaking Stage?: Choose based on whether you need fast final clips, reusable node graphs, or a full script.](/images/blog/higgsfield-vs-flora-ai-creative-workflow/schema-2.webp)
 
 **Pick Higgsfield when:**
 - You are producing **narrative shots, trailers, or paid video ads** and want Cinema Studio 4.0 controls (`@` character references, lighting, camera, color palette) without wiring nodes.

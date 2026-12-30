@@ -30,6 +30,9 @@ For foundational editing habits inside DaVinci Resolve or Premiere Pro, pair thi
 
 On **December 28, 2026**, ElevenLabs' `ElevenCreative` tab groups Text to Speech, Speech to Text, Sound Effects, Voice Design, and Music inside a unified creative suite with a short-term New Year promo banner (**$1 first month on Starter, ending January 12, 2027**).
 
+
+![The 4-Track AI Film Sound Design Pipeline: Great audio turns generated clips into cinema. Build these four stems in exact order.](/images/blog/ai-filmmaking-sound-design-elevenlabs-suno-2027/schema-1.webp)
+
 <Screenshot src="elevenlabs-pricing-2026-12-28.webp" alt="ElevenLabs pricing page captured December 28, 2026 showing ElevenCreative tab, promo banner Get your first month for only 1 dollar Ends January 12, Free 0 dollars, Starter 1 dollar first month then 6 dollars, Creator 11 dollars first month then 22 dollars, and Pro 99 dollars monthly" caption="ElevenLabs ElevenCreative pricing captured December 28, 2026: Starter unlocks commercial rights, Instant Voice Cloning, and Music commercial use for $6/mo regular." source="https://elevenlabs.io/pricing" capturedAt="2026-12-28" />
 
 Here is the full verified tier breakdown on [ElevenLabs](https://try.elevenlabs.io/4zj8lv8ns556) (affiliate link):
@@ -89,6 +92,9 @@ For structured songwriting workflows, see [creating structured songs from A to Z
 ## Pay-as-you-go API audio costs (and inside Runway)
 
 What if you hate adding two more monthly subscriptions just to finish one 90-second festival short? Check the **Imaginode** (`1 credit = €0.01`) and **Runway** verified December 28, 2026 audio rates:
+
+
+![ElevenLabs & Suno Entry Pricing (Dec 28, 2026): Audio subscriptions remain a small fraction of typical video generation spend.](/images/blog/ai-filmmaking-sound-design-elevenlabs-suno-2027/schema-2.webp)
 
 <ComparisonTable caption="Pay-per-use audio rates across Imaginode and Runway (Dec 28, 2026)" checkedOn="2026-12-28">
 

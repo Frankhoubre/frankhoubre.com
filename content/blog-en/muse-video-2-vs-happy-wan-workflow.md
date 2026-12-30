@@ -42,6 +42,9 @@ If you are coming from older Wan tests, read [why Wan 2.7 disappointed compared 
 
 When you are training your eye as an AI director, **turnaround time and cost per mistake** determine how fast you improve. Waiting five minutes to spend `$2.51` on a 4-second 1080p test (like Seedance 2.6 on API) encourages timid, overly cautious prompting.
 
+
+![Muse Video 2 vs HappyWan Prime: 5 s & 30 s Cost: USD base rate benchmarks (Muse $0.08/s 720p audio vs HappyWan $0.068 / $0.14 / $0.28/s).](/images/blog/muse-video-2-vs-happy-wan-workflow/schema-1.webp)
+
 In the **December 17, 2026 Imaginode Gateway probe**, **Meta Muse Video 2** flipped that equation:
 
 - **Synchronous endpoint:** the 4-second 720p test clip returned in **24 seconds** total. That feels close to interactive storyboarding rather than batch rendering.
@@ -72,6 +75,9 @@ Happy Wan also supports **2-second minimum clips** (super useful for snappy mont
 ## Exact API math vs Higgsfield subscription bundles
 
 Let's line up the real dollar cost of generating four common shot lengths on API, then compare against Higgsfield's December 28, 2026 EU subscription grid.
+
+
+![Muse Video 2 vs HappyWan Prime: Limits That Matter: Avoid wasted credits by checking reference rules, duration caps, and output resolution.](/images/blog/muse-video-2-vs-happy-wan-workflow/schema-2.webp)
 
 <ComparisonTable caption="Estimated API cost by shot duration (computed from verified Dec 2026 rates)" checkedOn="2026-12-28">
 

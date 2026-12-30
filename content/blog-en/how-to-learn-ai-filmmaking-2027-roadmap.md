@@ -30,6 +30,9 @@ That is why I teach this in four strict stages. Do not jump to Stage 3 until Sta
 
 Before you touch an image model or a video engine, write a 60-to-90-second scene that actually works on the page. Two characters, one location, one clear conflict, one turn at the end. Nothing epic yet. Do not start with a 15-minute sci-fi trilogy.
 
+
+![The 4-Stage AI Filmmaking Roadmap: Order matters: master structure and continuity before spending credits on high-resolution video.](/images/blog/how-to-learn-ai-filmmaking-2027-roadmap/schema-1.webp)
+
 Your goal in Stage 1 is simple: learn to break a script into **beats and shots** with a reason behind every cut. For each shot, write down four things before generating anything:
 
 1. **Shot size** (wide establishing, medium two-shot, close-up, extreme close-up).
@@ -61,6 +64,9 @@ For a quick side-by-side of which platforms handle strong visual control versus 
 ## Stage 3: AI video engines and shot direction (Weeks 5 to 8)
 
 Only now do you pay for video generations. And remember something crucial: **picking the right video engine is empirical**. Nobody learns it from a Twitter thread. You run the same kind of shot across two or three models and note what each one handles well and where it breaks.
+
+
+![Entry Monthly Tiers to Learn Without Overpaying: Verified Dec 28, 2026 entry prices across core filmmaking tools (currencies as listed).](/images/blog/how-to-learn-ai-filmmaking-2027-roadmap/schema-2.webp)
 
 To understand the current engine landscape before spending credits, read my comparisons on [Kling vs Seedance](/en/blog/kling-vs-seedance), [Google Flow vs Higgsfield](/en/blog/google-flow-vs-higgsfield), and [Higgsfield vs Runway](/en/blog/higgsfield-vs-runway).
 

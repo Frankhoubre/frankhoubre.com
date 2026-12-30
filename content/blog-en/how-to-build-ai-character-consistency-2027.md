@@ -37,6 +37,9 @@ Fix the asset pipeline first, and consistency jumps immediately before you spend
 
 Never generate video shot one until your character passes a clean **still-frame turnaround test**. Aim for **4 to 6 anchor images** generated with **Nano Banana 3** (costing just **6 credits per image** on Runway, or **540 images on Higgsfield Starter €19/mo**):
 
+
+![4-Step Character Consistency System (2027): Lock identity once, then reuse the same visual anchor across every camera angle and lighting shift.](/images/blog/how-to-build-ai-character-consistency-2027/schema-1.webp)
+
 1. **Front neutral portrait (mid-shot, flat soft light):** neutral expression, shoulders visible, plain light-gray background (`#D4D6DA`), zero dramatic rim light or lens flare. This is your **identity anchor**.
 2. **Three-quarter angle (45 degrees left and right):** teaches models ear geometry, jawline depth, nose bridge shape, and hair volume when the actor turns their head.
 3. **Full-body wardrobe sheet (front + back):** locks shoe style, pants break, jacket length, zippers, backpack straps, and exact color hex codes so wide tracking shots match close-ups.
@@ -80,6 +83,9 @@ Why **Kling 4.0** stays my #1 close-up actor model in 2027:
 ## Step 3: Muse Video 2 (20 refs) and stylized Seedance 2.6 (30 refs)
 
 Not every shot in a short film is a tight realistic human close-up. Establishing wide shots, hallway walks, car interiors, crowd scenes, animated worlds, and action beats need **broader environmental memory**. That is where **Meta Muse Video 2** (up to **20 references**) and **Seedance 2.6** (up to **30 references**, for stylized/non-photorealistic human faces) take over.
+
+
+![Model-by-Model Reference Rules (Dec 2026): Check each model's real input constraints before planning a multi-character scene.](/images/blog/how-to-build-ai-character-consistency-2027/schema-2.webp)
 
 ### Using Muse Video 2 cleanly (and dodging `startImageExcludesRefs`)
 

@@ -43,6 +43,9 @@ If you are still deciding on your complete learning sequence before paying for e
 
 Open `runway.com` on December 28, 2026 and the message is unmistakable: *"The generative media platform trusted by the world's top brands, agencies and studios."* Right below the headline sit logos for Legendary, Amazon MGM Studios, Robinhood, and Shutterstock. Runway is no longer pitching itself as a single-model image-to-video app.
 
+
+![What Runway Credits Buy Per Generation (Dec 2026): Official runway.com/pricing unit rates. Standard = 625 cr/mo; Pro = 2,250 cr/mo; Max = 9,500 cr/mo.](/images/blog/higgsfield-vs-runway-ai-filmmaking-2027/schema-1.webp)
+
 <Gallery caption="Runway homepage and individual pricing page captured December 28, 2026">
 <Screenshot src="runway-home-2026-12-28.webp" alt="Runway homepage captured December 28, 2026 featuring The generative media platform trusted by the world's top brands, agencies and studios headline with Legendary, Amazon MGM Studios, Robinhood, and Shutterstock logos" caption="Runway's December 28, 2026 positioning emphasizes enterprise studios, agencies, and multi-tool creative workflows." source="https://runway.com" capturedAt="2026-12-28" />
 <Screenshot src="runway-pricing-2026-12-28.webp" alt="Runway individual pricing page captured December 28, 2026 showing Free 0 dollars (125 credits), Standard 12 dollars annual instead of 15 (625 credits), Pro 28 dollars annual instead of 35 (2,250 credits), and Max 76 dollars annual instead of 95 (9,500 credits with 1-month rollover badge)" caption="Runway individual tiers (Dec 28, 2026): Max stands out with 9,500 credits/mo and an explicit 1-month rollover badge." source="https://runway.com/pricing" capturedAt="2026-12-28" />
@@ -93,6 +96,9 @@ Two warnings matter before hitting "Subscribe":
 ## Head-to-head: 4 tests that actually decide the winner
 
 Forget generic feature checklists. Ask four practical filmmaking questions.
+
+
+![Higgsfield vs Runway vs ScreenWeaver: Where each tool wins for international AI filmmaking students in 2027.](/images/blog/higgsfield-vs-runway-ai-filmmaking-2027/schema-2.webp)
 
 ### 1. Seedance 2.6 and Kling 4.5 costs
 
