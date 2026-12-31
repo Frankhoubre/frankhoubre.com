@@ -60,12 +60,12 @@ export function BlogSidebar({
         </div>
 
         <div className="rounded-2xl border border-[#0a48c8]/20 bg-[#f8faff] p-5">
-          <p className="text-[12px] font-semibold text-[#0a48c8]">Free community · English</p>
+          <p className="text-[12px] font-semibold text-[#0a48c8]">Just launched · English</p>
           <p className="mt-2 text-[15.5px] font-semibold leading-snug text-[#1d1d1f]">
             Free AI Filmmaking Community
           </p>
           <p className="mt-2 text-[13.5px] leading-relaxed text-[#424245]">
-            Join fellow creators, watch the starter course, and build your first AI short film.
+            Make a one-minute film with me in the free first module, share your shots and get feedback. Free for the first 1,000 members.
           </p>
           <div className="mt-4 flex flex-col gap-2">
             <a
@@ -78,12 +78,12 @@ export function BlogSidebar({
               <Arrow />
             </a>
             <a
-              href="https://courses.frankhoubre.com/offers/first-ai-short-film?utm_source=frankhoubre-en&utm_medium=blog-sidebar"
+              href="https://courses.frankhoubre.com/offers/mcp-drama-machine?utm_source=frankhoubre-en&utm_medium=blog-sidebar"
               target="_blank"
               rel="noopener noreferrer"
               className="btn w-full justify-center"
             >
-              <span>Starter Kit ($27)</span>
+              <span>The MCP Drama Machine</span>
               <Arrow />
             </a>
           </div>

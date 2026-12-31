@@ -36,7 +36,7 @@ export function SiteFooter() {
       : "Rejoindre la communauté IA gratuite";
   const ctaSub =
     locale === "en"
-      ? "Free community + starter courses"
+      ? "Just launched: free for the first 1,000 members"
       : "Communauté + 1er cours offerts";
   const ctaKicker = locale === "en" ? "Next step" : "Prochaine étape";
 

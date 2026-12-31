@@ -62,7 +62,7 @@ const enFaq = [
   {
     question: "How can I join the free AI filmmaking community and courses?",
     answer:
-      "You can join the English AI filmmaking community for free at courses.frankhoubre.com/about to get feedback on your shots, access starter lessons, and unlock the $27 First AI Short Film Starter Kit whenever you are ready.",
+      "Join the English AI filmmaking community at courses.frankhoubre.com/about. It opened on December 31, 2026 and is free for the first 1,000 members. The first module is free too, and you get feedback on your shots.",
   },
   {
     question: "Who is this for?",
@@ -222,10 +222,10 @@ export default function EnHomePage() {
           </h2>
           <div className="mt-10 grid gap-5 md:grid-cols-3">
             <article className="carte-noir flex flex-col border-[#0a48c8]/30 bg-[#f8faff] p-6 sm:p-7">
-              <p className="meta meta-amber">Free English community</p>
+              <p className="meta meta-amber">Just launched, December 31</p>
               <h3 className="h-item mt-4 text-cream">AI Filmmaking Community</h3>
               <p className="mt-3 flex-1 text-sm leading-relaxed text-fog">
-                Join international creators for free, share your shots, get feedback and access starter filmmaking lessons.
+                Learn to make films, series and short dramas with AI. Make a one-minute film in the free first module, share your shots and get feedback. Free for the first 1,000 members.
               </p>
               <div className="mt-6">
                 <a
@@ -240,19 +240,19 @@ export default function EnHomePage() {
               </div>
             </article>
             <article className="carte-noir flex flex-col p-6 sm:p-7">
-              <p className="meta meta-strong">Starter Kit ($27) &amp; Courses</p>
-              <h3 className="h-item mt-4 text-cream">First AI Short Film</h3>
+              <p className="meta meta-strong">Full course</p>
+              <h3 className="h-item mt-4 text-cream">The MCP Drama Machine</h3>
               <p className="mt-3 flex-1 text-sm leading-relaxed text-fog">
-                Step-by-step course to go from script to consistent storyboard and finished AI short film inside ScreenWeaver.
+                Make a vertical drama from the first idea to finished episodes, by talking to Claude.
               </p>
               <div className="mt-6 flex flex-col gap-2">
                 <a
-                  href="https://courses.frankhoubre.com/offers/first-ai-short-film?utm_source=frankhoubre-en&utm_medium=home&utm_campaign=starter-kit"
+                  href="https://courses.frankhoubre.com/offers/mcp-drama-machine?utm_source=frankhoubre-en&utm_medium=home&utm_campaign=drama-machine"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn w-full justify-center"
                 >
-                  <span>See the Starter Kit</span>
+                  <span>See the course</span>
                   <span aria-hidden>→</span>
                 </a>
                 <a
