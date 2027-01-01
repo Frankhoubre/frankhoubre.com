@@ -5,8 +5,9 @@ import { getFunnelStore } from "@/lib/funnel/store";
 export const runtime = "nodejs";
 
 function csvCell(v: unknown): string {
-  const s = v == null ? "" : String(v);
-  return /[",;\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+  let s = v == null ? "" : String(v);
+  if (/^[=+\-@\t\r]/.test(s)) s = `'${s}`;
+  return /[",;\n\r\t]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 }
 
 /** Export CSV des inscrits (réservé à la session admin). */

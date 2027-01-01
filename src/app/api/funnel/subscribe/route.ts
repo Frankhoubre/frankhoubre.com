@@ -1,3 +1,4 @@
+import { timingSafeEqual } from "node:crypto";
 import { NextResponse, after, type NextRequest } from "next/server";
 import { z } from "zod";
 import { OPTIN_AB, parseVariant } from "@/lib/funnel/ab";
@@ -9,10 +10,17 @@ import {
   syncResendContact,
   type SequenceStepResult,
 } from "@/lib/funnel/emails";
-import { cleanShort, clientIp, resolveSource } from "@/lib/funnel/request";
+import {
+  cleanShort,
+  clientIp,
+  isDisposableEmail,
+  resolveSource,
+  verifyTurnstileToken,
+} from "@/lib/funnel/request";
 import {
   funnelDateKey,
   getFunnelStore,
+  isPersistentStoreConfigured,
   type SequenceEmailState,
   type Subscriber,
 } from "@/lib/funnel/store";
@@ -32,10 +40,13 @@ const bodySchema = z.object({
   utmMedium: z.string().max(80).optional(),
   utmCampaign: z.string().max(80).optional(),
   utmContent: z.string().max(80).optional(),
+  turnstileToken: z.string().max(4096).optional(),
 });
 
-const RATE_LIMIT = 8;
+const RATE_LIMIT_WINDOW = 3;
 const RATE_WINDOW_S = 15 * 60;
+const RATE_LIMIT_DAY = 8;
+const RATE_DAY_S = 24 * 60 * 60;
 
 /**
  * Inscriptions envoyées par un partenaire serveur (ManyChat, qui pousse les
@@ -50,7 +61,10 @@ function isPartnerRequest(req: NextRequest): boolean {
   const expected = process.env.FUNNEL_PARTNER_KEY;
   if (!expected) return false;
   const given = req.headers.get(PARTNER_KEY_HEADER);
-  return Boolean(given) && given === expected;
+  if (!given) return false;
+  const ba = Buffer.from(given);
+  const bb = Buffer.from(expected);
+  return ba.length === bb.length && timingSafeEqual(ba, bb);
 }
 
 function stepState(st: SequenceStepResult, now: string): SequenceEmailState {
@@ -85,15 +99,29 @@ export async function POST(req: NextRequest) {
     );
   }
   const input = parsed.data;
+  if (isDisposableEmail(input.email)) {
+    return NextResponse.json({ ok: false, error: "disposable_email" }, { status: 400 });
+  }
+  if (process.env.VERCEL_ENV === "production" && !isPersistentStoreConfigured()) {
+    console.error("[funnel] Redis non configuré en production : inscription refusée (fail-closed)");
+    return NextResponse.json({ ok: false, error: "store_unavailable" }, { status: 503 });
+  }
   const store = getFunnelStore();
   const date = funnelDateKey();
   const ip = clientIp(req);
 
   const partner = isPartnerRequest(req);
   if (!partner) {
-    const hits = await store.bump(`subscribe:${ip}`, RATE_WINDOW_S);
-    if (hits > RATE_LIMIT) {
+    const [windowHits, dayHits] = await Promise.all([
+      store.bump(`subscribe:15m:${ip}`, RATE_WINDOW_S),
+      store.bump(`subscribe:1d:${ip}`, RATE_DAY_S),
+    ]);
+    if (windowHits > RATE_LIMIT_WINDOW || dayHits > RATE_LIMIT_DAY) {
       return NextResponse.json({ ok: false, error: "rate_limited" }, { status: 429 });
+    }
+    const turnstileOk = await verifyTurnstileToken(input.turnstileToken, ip);
+    if (!turnstileOk) {
+      return NextResponse.json({ ok: false, error: "captcha_failed" }, { status: 400 });
     }
   }
 

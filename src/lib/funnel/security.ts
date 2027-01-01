@@ -1,19 +1,22 @@
 import { createHmac, timingSafeEqual } from "node:crypto";
 
 /**
- * Secret unique du funnel : signe les liens de désinscription, le cookie
- * admin et le hachage quotidien des visiteurs. FUNNEL_SECRET en priorité,
- * sinon le jeton admin (pour ne pas casser un déploiement minimal).
+ * Secret du funnel : signe les liens de désinscription, les accès payants et
+ * le hachage quotidien des visiteurs. Séparé de FUNNEL_ADMIN_TOKEN.
  */
 function secret(): string {
-  const s = process.env.FUNNEL_SECRET ?? process.env.FUNNEL_ADMIN_TOKEN;
+  const s = process.env.FUNNEL_SECRET;
   if (!s) {
     if (process.env.NODE_ENV === "production") {
-      throw new Error("FUNNEL_SECRET (ou FUNNEL_ADMIN_TOKEN) manquant");
+      throw new Error("FUNNEL_SECRET manquant");
     }
     return "dev-only-funnel-secret";
   }
   return s;
+}
+
+export function isFunnelSecretConfigured(): boolean {
+  return Boolean(process.env.FUNNEL_SECRET) || process.env.NODE_ENV !== "production";
 }
 
 function hmac(value: string): string {
@@ -64,11 +67,11 @@ export function readBuzzAccessToken(token: string): string | null {
   return readSignedToken("buzz", token);
 }
 
-/** Valeur du cookie admin : HMAC du jeton, jamais le jeton lui-même. */
+/** Valeur du cookie admin : HMAC dérivé de FUNNEL_ADMIN_TOKEN (séparé de FUNNEL_SECRET), jamais le jeton lui-même. */
 export function adminCookieValue(): string | null {
   const token = process.env.FUNNEL_ADMIN_TOKEN;
   if (!token) return null;
-  return hmac(`admin:${token}`);
+  return createHmac("sha256", token).update("fh-funnel-admin-cookie:v1").digest("base64url");
 }
 
 export function isAdminTokenValid(candidate: string): boolean {

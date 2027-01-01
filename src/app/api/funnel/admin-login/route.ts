@@ -1,17 +1,28 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { ADMIN_COOKIE } from "@/lib/funnel/admin";
 import { FUNNEL_PATHS } from "@/lib/funnel/config";
+import { clientIp, isAllowedAdminOrigin } from "@/lib/funnel/request";
 import { adminCookieValue, isAdminTokenValid } from "@/lib/funnel/security";
 import { getFunnelStore } from "@/lib/funnel/store";
 
 export const runtime = "nodejs";
 
 export async function POST(req: NextRequest) {
+  if (!isAllowedAdminOrigin(req)) {
+    return NextResponse.json({ error: "forbidden_origin" }, { status: 403 });
+  }
   const form = await req.formData();
-  const token = String(form.get("token") ?? "");
   const target = new URL(FUNNEL_PATHS.admin, req.nextUrl.origin);
 
-  const ip = req.headers.get("x-forwarded-for")?.split(",")[0].trim() ?? "0.0.0.0";
+  if (String(form.get("action") ?? "") === "logout") {
+    const res = NextResponse.redirect(target, 303);
+    res.cookies.set(ADMIN_COOKIE, "", { path: "/", maxAge: 0 });
+    return res;
+  }
+
+  const token = String(form.get("token") ?? "");
+
+  const ip = clientIp(req);
   const attempts = await getFunnelStore().bump(`admin:${ip}`, 15 * 60);
   if (attempts > 10) {
     target.searchParams.set("erreur", "trop-de-tentatives");
@@ -32,15 +43,5 @@ export async function POST(req: NextRequest) {
     secure: process.env.NODE_ENV === "production",
     maxAge: 60 * 60 * 24 * 30,
   });
-  return res;
-}
-
-/** Déconnexion : /api/funnel/admin-login?logout=1 */
-export async function GET(req: NextRequest) {
-  const target = new URL(FUNNEL_PATHS.admin, req.nextUrl.origin);
-  const res = NextResponse.redirect(target, 303);
-  if (req.nextUrl.searchParams.get("logout")) {
-    res.cookies.set(ADMIN_COOKIE, "", { path: "/", maxAge: 0 });
-  }
   return res;
 }

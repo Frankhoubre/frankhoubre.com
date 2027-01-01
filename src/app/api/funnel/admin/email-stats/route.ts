@@ -2,6 +2,7 @@ import { NextResponse, type NextRequest } from "next/server";
 import { isAdminSession } from "@/lib/funnel/admin";
 import { FUNNEL_PATHS } from "@/lib/funnel/config";
 import { OFFER_STEP_KEYS, cancelScheduledEmails, reprogramSequenceStep } from "@/lib/funnel/emails";
+import { isAllowedAdminOrigin } from "@/lib/funnel/request";
 import { getFunnelStore } from "@/lib/funnel/store";
 
 export const runtime = "nodejs";
@@ -13,6 +14,9 @@ export const maxDuration = 300;
  * projet du même compte.
  */
 export async function POST(req: NextRequest) {
+  if (!isAllowedAdminOrigin(req)) {
+    return NextResponse.json({ error: "forbidden_origin" }, { status: 403 });
+  }
   if (!(await isAdminSession())) {
     return NextResponse.json({ error: "unauthorized" }, { status: 401 });
   }

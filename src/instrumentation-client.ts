@@ -10,6 +10,8 @@ Sentry.init({
   // Vie privée (RGPD) : ni IP ni identité des visiteurs, ni cookies, ni corps
   // de requêtes (formulaires, e-mails).
   dataCollection: { userInfo: false, cookies: false, httpBodies: [] },
+  // Uniquement nos propres bundles (évite le bruit des scripts injectés).
+  allowUrls: [/^https:\/\/(www\.)?frankhoubre\.com\//],
   // Bruit des extensions de navigateur (FRANKHOUBRE-1), voir src/lib/sentry-noise.ts.
   ignoreErrors: SENTRY_IGNORE_ERRORS,
   beforeSend: (event) => (isBrowserNoise(event) ? null : event),

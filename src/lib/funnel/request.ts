@@ -10,9 +10,161 @@ export function looksLikeBot(userAgent: string | null): boolean {
 }
 
 export function clientIp(req: NextRequest): string {
+  const vercelFwd = req.headers.get("x-vercel-forwarded-for");
+  if (vercelFwd) return vercelFwd.split(",")[0].trim();
+  const realIp = req.headers.get("x-real-ip")?.trim();
+  if (realIp) return realIp;
   const fwd = req.headers.get("x-forwarded-for");
   if (fwd) return fwd.split(",")[0].trim();
-  return req.headers.get("x-real-ip") ?? "0.0.0.0";
+  return "0.0.0.0";
+}
+
+const DISPOSABLE_EMAIL_DOMAINS = new Set([
+  "9k3r.com",
+  "tanpony.com",
+  "ripelane.com",
+  "guerrillamail.com",
+  "guerrillamail.org",
+  "guerrillamail.net",
+  "guerrillamail.biz",
+  "guerrillamail.de",
+  "guerrillamail.info",
+  "guerrillamailblock.com",
+  "grr.la",
+  "pokemail.net",
+  "spam4.me",
+  "sharklasers.com",
+  "mailinator.com",
+  "mailinator.net",
+  "mailinator2.com",
+  "yopmail.com",
+  "yopmail.fr",
+  "yopmail.net",
+  "10minutemail.com",
+  "10minutemail.net",
+  "10minutemail.org",
+  "trashmail.com",
+  "trashmail.me",
+  "trashmail.net",
+  "trashmail.org",
+  "trashmail.io",
+  "trashmail.at",
+  "tempmail.com",
+  "tempmail.net",
+  "tempmail.org",
+  "temp-mail.org",
+  "temp-mail.io",
+  "tempail.com",
+  "throwaway.email",
+  "throwawaymail.com",
+  "getnada.com",
+  "nada.email",
+  "dispostable.com",
+  "maildrop.cc",
+  "mailnesia.com",
+  "mohmal.com",
+  "fakeinbox.com",
+  "emailondeck.com",
+  "mintemail.com",
+  "mytemp.email",
+  "mailcatch.com",
+  "spamgourmet.com",
+  "burnermail.io",
+  "inboxbear.com",
+  "crazymailing.com",
+  "jetable.org",
+  "courrieltemporaire.com",
+  "ephemail.net",
+  "binkmail.com",
+  "spambox.us",
+  "generator.email",
+  "harakirimail.com",
+  "mailnull.com",
+  "meltmail.com",
+  "spambog.com",
+  "spambog.de",
+  "spambog.ru",
+  "wegwerfmail.de",
+  "wegwerfmail.net",
+  "wegwerfmail.org",
+  "mailtemp.info",
+  "tmpmail.org",
+  "tmpmail.net",
+  "internxt.com",
+  "moakt.com",
+  "moakt.ws",
+  "emailfake.com",
+  "dropmail.me",
+]);
+
+const DISPOSABLE_EMAIL_PATTERNS = [
+  /^guerrillamail\./,
+  /^yopmail\./,
+  /^10minutemail\./,
+  /^trashmail\./,
+  /^tempmail\./,
+  /^temp-mail\./,
+  /\.invalid$/,
+  /\.example$/,
+  /\.test$/,
+  /\.localhost$/,
+];
+
+export function isDisposableEmail(email: string): boolean {
+  const at = email.lastIndexOf("@");
+  if (at === -1) return true;
+  const domain = email.slice(at + 1).trim().toLowerCase().replace(/\.$/, "");
+  if (!domain || !domain.includes(".")) return true;
+  if (DISPOSABLE_EMAIL_DOMAINS.has(domain)) return true;
+  if (DISPOSABLE_EMAIL_PATTERNS.some((re) => re.test(domain))) return true;
+  for (const blocked of DISPOSABLE_EMAIL_DOMAINS) {
+    if (domain.endsWith(`.${blocked}`)) return true;
+  }
+  return false;
+}
+
+/**
+ * Vérifie que l'en-tête Origin (s'il est présent) correspond à l'origine
+ * attendue pour protéger les actions admin POST contre le CSRF.
+ */
+export function isAllowedAdminOrigin(req: NextRequest): boolean {
+  const origin = req.headers.get("origin");
+  if (!origin) return true;
+  let parsed: string;
+  try {
+    parsed = new URL(origin).origin;
+  } catch {
+    return false;
+  }
+  const allowed = new Set<string>([
+    req.nextUrl.origin,
+    "https://frankhoubre.com",
+    "https://www.frankhoubre.com",
+  ]);
+  return allowed.has(parsed);
+}
+
+export async function verifyTurnstileToken(
+  token: string | undefined,
+  remoteIp: string,
+): Promise<boolean> {
+  const secret = process.env.TURNSTILE_SECRET_KEY;
+  if (!secret) return true;
+  if (!token) return false;
+  try {
+    const form = new URLSearchParams({ secret, response: token, remoteip: remoteIp });
+    const res = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: form,
+      signal: AbortSignal.timeout(8000),
+    });
+    if (!res.ok) return false;
+    const data = (await res.json()) as { success?: boolean };
+    return data.success === true;
+  } catch {
+    return false;
+  }
 }
 
 /**

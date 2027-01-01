@@ -92,10 +92,14 @@ export function getSlugs(): string[] {
 }
 
 export function getPathForSlug(slug: string): string | null {
-  const md = path.join(BLOG_DIR, `${slug}.md`);
-  if (fs.existsSync(md)) return md;
-  const mdx = path.join(BLOG_DIR, `${slug}.mdx`);
-  if (fs.existsSync(mdx)) return mdx;
+  if (!slug || slug.includes("/") || slug.includes("\\") || slug.includes("..") || slug.includes("\0")) {
+    return null;
+  }
+  const root = path.resolve(BLOG_DIR);
+  const md = path.resolve(root, `${slug}.md`);
+  if (md.startsWith(root + path.sep) && fs.existsSync(md)) return md;
+  const mdx = path.resolve(root, `${slug}.mdx`);
+  if (mdx.startsWith(root + path.sep) && fs.existsSync(mdx)) return mdx;
   return null;
 }
 

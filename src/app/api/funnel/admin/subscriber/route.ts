@@ -7,6 +7,7 @@ import {
   sendSequenceStep,
   syncResendContact,
 } from "@/lib/funnel/emails";
+import { isAllowedAdminOrigin } from "@/lib/funnel/request";
 import { funnelDateKey, getFunnelStore } from "@/lib/funnel/store";
 
 export const runtime = "nodejs";
@@ -16,6 +17,9 @@ export const runtime = "nodejs";
  * renvoyer l'email d'accès, désinscrire, supprimer (RGPD).
  */
 export async function POST(req: NextRequest) {
+  if (!isAllowedAdminOrigin(req)) {
+    return NextResponse.json({ error: "forbidden_origin" }, { status: 403 });
+  }
   if (!(await isAdminSession())) {
     return NextResponse.json({ error: "unauthorized" }, { status: 401 });
   }

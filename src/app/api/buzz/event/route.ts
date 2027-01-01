@@ -3,7 +3,7 @@ import { z } from "zod";
 import { BUZZ_CLIENT_EVENTS, type BuzzEvent } from "@/lib/buzz/config";
 import { getBuzzStore } from "@/lib/buzz/store";
 import { clientIp, looksLikeBot, resolveSource } from "@/lib/funnel/request";
-import { dailyVisitorHash } from "@/lib/funnel/security";
+import { dailyVisitorHash, isFunnelSecretConfigured } from "@/lib/funnel/security";
 import { funnelDateKey, getFunnelStore } from "@/lib/funnel/store";
 
 export const runtime = "nodejs";
@@ -32,6 +32,8 @@ export async function POST(req: NextRequest) {
   const ip = clientIp(req);
   const hits = await getFunnelStore().bump(`buzz-event:${ip}`, 60);
   if (hits > 120) return new NextResponse(null, { status: 204 });
+
+  if (!isFunnelSecretConfigured()) return new NextResponse(null, { status: 204 });
 
   const date = funnelDateKey();
   const { event, referrer, utmSource, detail } = parsed.data;

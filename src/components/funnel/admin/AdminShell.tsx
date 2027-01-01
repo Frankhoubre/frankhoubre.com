@@ -58,9 +58,12 @@ export function AdminShell({
           <a href="/api/funnel/export" className="nav-link">
             Export CSV
           </a>
-          <a href="/api/funnel/admin-login?logout=1" className="nav-link ml-auto">
-            Se déconnecter
-          </a>
+          <form method="post" action="/api/funnel/admin-login" className="ml-auto">
+            <input type="hidden" name="action" value="logout" />
+            <button type="submit" className="nav-link cursor-pointer">
+              Se déconnecter
+            </button>
+          </form>
         </nav>
         <nav aria-label="Pages du tunnel" className="flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-line py-3">
           <span className="meta">Pages du tunnel</span>

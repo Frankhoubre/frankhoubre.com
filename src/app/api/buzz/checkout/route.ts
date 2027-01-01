@@ -5,6 +5,7 @@ import { getBuzzStore } from "@/lib/buzz/store";
 import { createBuzzCheckoutSession, isStripeConfigured } from "@/lib/buzz/stripe";
 import { cleanShort, clientIp, resolveSource } from "@/lib/funnel/request";
 import { funnelDateKey, getFunnelStore } from "@/lib/funnel/store";
+import { baseUrl } from "@/lib/site";
 
 export const runtime = "nodejs";
 
@@ -49,8 +50,14 @@ export async function POST(req: NextRequest) {
   });
 
   try {
+    const origin =
+      process.env.VERCEL_ENV === "preview"
+        ? req.nextUrl.origin
+        : process.env.NODE_ENV === "production"
+          ? "https://frankhoubre.com"
+          : baseUrl;
     const session = await createBuzzCheckoutSession({
-      origin: req.nextUrl.origin,
+      origin,
       source,
       utmSource: cleanShort(input.utmSource),
       utmMedium: cleanShort(input.utmMedium),
