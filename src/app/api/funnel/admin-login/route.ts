@@ -11,7 +11,15 @@ export async function POST(req: NextRequest) {
   if (!isAllowedAdminOrigin(req)) {
     return NextResponse.json({ error: "forbidden_origin" }, { status: 403 });
   }
-  const form = await req.formData();
+  // Sentry FRANKHOUBRE-7 (1er janvier 2027) : un robot a posté ici un corps
+  // qui n'était pas un formulaire, req.formData() levait une TypeError et la
+  // route répondait 500. Un corps illisible est une requête invalide : 415.
+  let form: FormData;
+  try {
+    form = await req.formData();
+  } catch {
+    return NextResponse.json({ error: "unsupported_media_type" }, { status: 415 });
+  }
   const target = new URL(FUNNEL_PATHS.admin, req.nextUrl.origin);
 
   if (String(form.get("action") ?? "") === "logout") {
